@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Övertorneå.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Övertorneås ordningsföreskrifter",
+          "url": "https://overtornea.se/bygga-bo-miljo/allmanna-lokala-ordningsforeskrifter-for-overtornea-kommun/"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "nej",
+      "kort": "Nej, inte på allmän plats.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Övertorneås ordningsföreskrifter",
+          "url": "https://overtornea.se/bygga-bo-miljo/allmanna-lokala-ordningsforeskrifter-for-overtornea-kommun/"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på lekplatser, badplatser, skolgårdar, motionsspår och idrottsplatser.",
+        "Hundar får inte vara på begravningsplatser och kyrkogårdar.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Övertorneås ordningsföreskrifter",
+          "url": "https://overtornea.se/bygga-bo-miljo/allmanna-lokala-ordningsforeskrifter-for-overtornea-kommun/"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte i tätorterna utan polisens tillstånd. Det gäller även på nyårsafton.",
+      "villkor": [
+        "Regeln gäller inom detaljplanerat område.",
+        "Regeln gäller också precis intill de områdena.",
+        "Alltid förbjudet inom 50 meter från vårdcentralen, några vårdboenden och kommunens kyrkor.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Övertorneås ordningsföreskrifter",
+          "url": "https://overtornea.se/bygga-bo-miljo/allmanna-lokala-ordningsforeskrifter-for-overtornea-kommun/"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på kyrkogårdar, begravningsplatser och idrottsplatser.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Övertorneås ordningsföreskrifter",
+          "url": "https://overtornea.se/bygga-bo-miljo/allmanna-lokala-ordningsforeskrifter-for-overtornea-kommun/"
+        }
+      ]
+    }
+  }
+}

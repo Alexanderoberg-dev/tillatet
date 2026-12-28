@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mora.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Moras ordningsföreskrifter (pdf)",
+          "url": "https://morakommun.se/download/18.406c7f661a01f42c2732bcd6/1787565627163/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Mora och på Noret.",
+      "villkor": [
+        "Även folköl är förbjudet där. Kartan finns i bilaga 1.",
+        "Förbudet gäller också skolor och förskolor.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Moras ordningsföreskrifter (pdf)",
+          "url": "https://morakommun.se/download/18.406c7f661a01f42c2732bcd6/1787565627163/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på lekplatser, badplatser och begravningsplatser, och i centrum vid torghandel.",
+        "I parker och på torg gäller koppel 15 april–15 oktober.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Moras ordningsföreskrifter (pdf)",
+          "url": "https://morakommun.se/download/18.406c7f661a01f42c2732bcd6/1787565627163/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton 21–01 och påskafton och valborg 19–23.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet på kyrkogårdar och inom 200 meter från lasarettet och äldreboenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Moras ordningsföreskrifter (pdf)",
+          "url": "https://morakommun.se/download/18.406c7f661a01f42c2732bcd6/1787565627163/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Moras ordningsföreskrifter (pdf)",
+          "url": "https://morakommun.se/download/18.406c7f661a01f42c2732bcd6/1787565627163/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

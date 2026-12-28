@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sundbyberg.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Sundbybergs ordningsföreskrifter",
+          "url": "https://www.sundbyberg.se/kommun-och-politik/kommunfakta/lokala-ordningsregler-i-sundbyberg"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i delar av centrum och på vissa andra platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller bland annat Hallonbergens centrum, Tuletorget, Tuvan, lekplatser och gångvägarna runt Lötsjön.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Sundbybergs ordningsföreskrifter",
+          "url": "https://www.sundbyberg.se/kommun-och-politik/kommunfakta/lokala-ordningsregler-i-sundbyberg"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Sundbybergs ordningsföreskrifter",
+          "url": "https://www.sundbyberg.se/kommun-och-politik/kommunfakta/lokala-ordningsregler-i-sundbyberg"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Sundbybergs ordningsföreskrifter",
+          "url": "https://www.sundbyberg.se/kommun-och-politik/kommunfakta/lokala-ordningsregler-i-sundbyberg"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på de områden som kommunen har jämställt med offentlig plats.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Sundbybergs ordningsföreskrifter",
+          "url": "https://www.sundbyberg.se/kommun-och-politik/kommunfakta/lokala-ordningsregler-i-sundbyberg"
+        }
+      ]
+    }
+  }
+}

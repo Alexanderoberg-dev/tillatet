@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Partille.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Partilles ordningsföreskrifter (pdf)",
+          "url": "https://www.partille.se/siteassets/kommun--politik/styrdokument/lokala-ordningsforeskrifter-for-partille-kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Partille.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Kartan finns i bilaga G.",
+        "Förbudet gäller också begravningsplatser, idrottsplatser och skolgårdar.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Partilles ordningsföreskrifter (pdf)",
+          "url": "https://www.partille.se/siteassets/kommun--politik/styrdokument/lokala-ordningsforeskrifter-for-partille-kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller i centrala Partille, på Björndammens, Furulunds och Vallhamra torg och på begravningsplatser.",
+        "Hundar får inte vara på lekplatser, eller på Kåsjöbadet och Humlebadet i maj–september.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Partilles ordningsföreskrifter (pdf)",
+          "url": "https://www.partille.se/siteassets/kommun--politik/styrdokument/lokala-ordningsforeskrifter-for-partille-kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorten bara på nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Tiden gäller i Partille, Sävedalen, Furulund, Jonsered och Öjersjö. Kartor finns i bilaga G och J.",
+        "Andra tider krävs polisens tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Partilles ordningsföreskrifter (pdf)",
+          "url": "https://www.partille.se/siteassets/kommun--politik/styrdokument/lokala-ordningsforeskrifter-for-partille-kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Länsstyrelsen upphävde kommunens campingförbud i oktober 2024.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Partilles ordningsföreskrifter (pdf)",
+          "url": "https://www.partille.se/siteassets/kommun--politik/styrdokument/lokala-ordningsforeskrifter-for-partille-kommun.pdf"
+        }
+      ]
+    }
+  }
+}

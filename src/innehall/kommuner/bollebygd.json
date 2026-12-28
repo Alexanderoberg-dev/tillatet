@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Bollebygd.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Bollebygds ordningsföreskrifter (pdf)",
+          "url": "https://www.bollebygd.se/download/18.281d9b4a19eb482ffff11b89/1781513579491/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bollebygds%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på skolgårdar.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller också Skattegårdsparken, Biblioteksparken och Krafthuset.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Bollebygds ordningsföreskrifter (pdf)",
+          "url": "https://www.bollebygd.se/download/18.281d9b4a19eb482ffff11b89/1781513579491/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bollebygds%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på torg, lekplatser och kyrkogårdar.",
+        "Hundar får inte vara på badplatser 1 maj–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Bollebygds ordningsföreskrifter (pdf)",
+          "url": "https://www.bollebygd.se/download/18.281d9b4a19eb482ffff11b89/1781513579491/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bollebygds%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära Bollegården.",
+      "villkor": [
+        "Förbudet gäller inom 100 meter.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Bollebygds ordningsföreskrifter (pdf)",
+          "url": "https://www.bollebygd.se/download/18.281d9b4a19eb482ffff11b89/1781513579491/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bollebygds%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Bollebygds ordningsföreskrifter (pdf)",
+          "url": "https://www.bollebygd.se/download/18.281d9b4a19eb482ffff11b89/1781513579491/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bollebygds%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

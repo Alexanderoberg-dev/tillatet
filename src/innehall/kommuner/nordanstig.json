@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nordanstig.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordanstigs ordningsföreskrifter",
+          "url": "https://nordanstig.se/startsida/sidor/kommun-och-politik/forvaltning/lokala-foreskrifter.html"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i samhällenas centrum och på badplatser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller också idrottsplatser och markerade områden i Bergsjö, Gnarp, Harmånger, Hassela och Mellanfjärden.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordanstigs ordningsföreskrifter",
+          "url": "https://nordanstig.se/startsida/sidor/kommun-och-politik/forvaltning/lokala-foreskrifter.html"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på lekplatser, motionsspår och begravningsplatser och i vissa naturreservat.",
+        "Hundar får inte vara på badplatser 15 maj–15 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordanstigs ordningsföreskrifter",
+          "url": "https://nordanstig.se/startsida/sidor/kommun-och-politik/forvaltning/lokala-foreskrifter.html"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på valborgsmässoafton och nyårsafton, från klockan 21.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet inom 200 meter från sjukhus och vårdinrättningar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordanstigs ordningsföreskrifter",
+          "url": "https://nordanstig.se/startsida/sidor/kommun-och-politik/forvaltning/lokala-foreskrifter.html"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "Camping är också förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordanstigs ordningsföreskrifter",
+          "url": "https://nordanstig.se/startsida/sidor/kommun-och-politik/forvaltning/lokala-foreskrifter.html"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Falun.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Falu kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.falun.se/download/18.dba69b0188f939d6e790daf/1688382010443/Allm%C3%A4nna%20lokala%20f%C3%B6reskrifter(204710).pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Falun.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Kartan finns i bilaga 3.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Falu kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.falun.se/download/18.dba69b0188f939d6e790daf/1688382010443/Allm%C3%A4nna%20lokala%20f%C3%B6reskrifter(204710).pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på skolgårdar, idrottsplatser och motionsspår och i bostadsområden.",
+        "Hundar får inte vara på fotbollsplaner och löparbanor. Kommunens hundrastplatser är undantagna från koppeltvånget."
+      ],
+      "kallor": [
+        {
+          "namn": "Falu kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.falun.se/download/18.dba69b0188f939d6e790daf/1688382010443/Allm%C3%A4nna%20lokala%20f%C3%B6reskrifter(204710).pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på valborgsmässoafton och nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "I de rödmarkerade områdena, vid lasarettets helikopterzon och inom 250 meter från vårdboenden krävs alltid tillstånd. Kartor finns i bilaga 4 och 5.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Falu kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.falun.se/download/18.dba69b0188f939d6e790daf/1688382010443/Allm%C3%A4nna%20lokala%20f%C3%B6reskrifter(204710).pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Falu kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.falun.se/download/18.dba69b0188f939d6e790daf/1688382010443/Allm%C3%A4nna%20lokala%20f%C3%B6reskrifter(204710).pdf"
+        }
+      ]
+    }
+  }
+}

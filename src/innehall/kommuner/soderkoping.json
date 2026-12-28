@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Söderköping.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Söderköpings ordningsföreskrifter (pdf)",
+          "url": "https://www.soderkoping.se/globalassets/documents/06-kommun-och-politik/06-styrande-dokument/foreskrifter/lokala-ordningsforeskrifter-2026-12-01-med-kartor.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Söderköping.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Området går från 100 meter norr om Göta kanal till Erik Dahlbergsgatan (E22) och Storängsområdet.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Söderköpings ordningsföreskrifter (pdf)",
+          "url": "https://www.soderkoping.se/globalassets/documents/06-kommun-och-politik/06-styrande-dokument/foreskrifter/lokala-ordningsforeskrifter-2026-12-01-med-kartor.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på lekplatser och badplatser och vid torghandel.",
+        "I parker och planteringar gäller koppel 1 april–30 september.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Söderköpings ordningsföreskrifter (pdf)",
+          "url": "https://www.soderkoping.se/globalassets/documents/06-kommun-och-politik/06-styrande-dokument/foreskrifter/lokala-ordningsforeskrifter-2026-12-01-med-kartor.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Söderköping.",
+      "villkor": [
+        "Där krävs polisens tillstånd året runt, även på nyårsafton. Området går mellan Göta kanal och Erik Dahlbergsgatan (E22).",
+        "Tillstånd krävs också i andra fall som står i föreskrifterna.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Söderköpings ordningsföreskrifter (pdf)",
+          "url": "https://www.soderkoping.se/globalassets/documents/06-kommun-och-politik/06-styrande-dokument/foreskrifter/lokala-ordningsforeskrifter-2026-12-01-med-kartor.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorterna.",
+      "villkor": [
+        "Camping är förbjuden inom detaljplanerat område, utom på särskilt anordnade platser.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Söderköpings ordningsföreskrifter (pdf)",
+          "url": "https://www.soderkoping.se/globalassets/documents/06-kommun-och-politik/06-styrande-dokument/foreskrifter/lokala-ordningsforeskrifter-2026-12-01-med-kartor.pdf"
+        }
+      ]
+    }
+  }
+}

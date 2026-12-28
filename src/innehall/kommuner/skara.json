@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Skara.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Skaras ordningsföreskrifter",
+          "url": "https://www.skara.se/kommunochpolitik/styrandedokument/foreskrifter/allmannalokalaordningsforeskrifter.1935.html"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Skara och på vissa andra platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller också badplatser, idrottsområden, begravningsplatser, lekplatser, Stadsträdgården och Botan.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Skaras ordningsföreskrifter",
+          "url": "https://www.skara.se/kommunochpolitik/styrandedokument/foreskrifter/allmannalokalaordningsforeskrifter.1935.html"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller alltid i centrala Skara, på idrottsområden och på motionsspår.",
+        "I parker och grönområden gäller koppel 1 mars–20 augusti.",
+        "Hundar får inte vara på badplatser och lekplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Skaras ordningsföreskrifter",
+          "url": "https://www.skara.se/kommunochpolitik/styrandedokument/foreskrifter/allmannalokalaordningsforeskrifter.1935.html"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 11.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiderna gäller i Skara, Ardala, Eggby, Axvall och Varnhem.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Skaras ordningsföreskrifter",
+          "url": "https://www.skara.se/kommunochpolitik/styrandedokument/foreskrifter/allmannalokalaordningsforeskrifter.1935.html"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på anordnade campingplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Skaras ordningsföreskrifter",
+          "url": "https://www.skara.se/kommunochpolitik/styrandedokument/foreskrifter/allmannalokalaordningsforeskrifter.1935.html"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Leksand.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Leksands ordningsföreskrifter (pdf)",
+          "url": "https://leksand.se/download/18.58e0ed1f18bfae8ae2b111e3/1701073030034/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Leksands%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom det markerade området.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Kartan finns i bilaga 2.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Leksands ordningsföreskrifter (pdf)",
+          "url": "https://leksand.se/download/18.58e0ed1f18bfae8ae2b111e3/1701073030034/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Leksands%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på lekplatser, idrottsplatser, kyrkogårdar, badplatser, stationer, motionsspår och i friluftsområden och vid torghandel.",
+        "Hundar får inte vara i skidspår och slalombackar under säsongen, eller bada på kommunens badplatser 1 juni–31 augusti."
+      ],
+      "kallor": [
+        {
+          "namn": "Leksands ordningsföreskrifter (pdf)",
+          "url": "https://leksand.se/download/18.58e0ed1f18bfae8ae2b111e3/1701073030034/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Leksands%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorter och byar bara på nyårsafton 20–01 och valborgsmässoafton 18–24.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Leksands ordningsföreskrifter (pdf)",
+          "url": "https://leksand.se/download/18.58e0ed1f18bfae8ae2b111e3/1701073030034/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Leksands%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom det markerade området.",
+      "villkor": [
+        "Området visas i bilaga 2 till föreskrifterna. Där får du bara campa på iordningställda platser.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Leksands ordningsföreskrifter (pdf)",
+          "url": "https://leksand.se/download/18.58e0ed1f18bfae8ae2b111e3/1701073030034/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Leksands%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

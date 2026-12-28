@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Älmhult.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Älmhults ordningsföreskrifter (pdf)",
+          "url": "https://www.almhult.se/download/18.2727e29417ee2988a5021454/1645024513767/Lokala%20Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Älmhult och på några andra platser.",
+      "villkor": [
+        "Sprit, vin och öl är förbjudet på bland annat Stortorget, i Linnéparken och Björkparken, på Esplanaderna och vid stationen.",
+        "Förbudet gäller också marknadsplatsen i Häradsbäck. Kartor finns i kartbilagan.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Älmhults ordningsföreskrifter (pdf)",
+          "url": "https://www.almhult.se/download/18.2727e29417ee2988a5021454/1645024513767/Lokala%20Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg, cykelvägar och i parker.",
+      "villkor": [
+        "Koppel gäller också på lekplatser, idrottsplatser, motionsspår och flera kyrkogårdar.",
+        "Hundar får inte vara på kommunens badplatser 1 maj–15 september. Resten av året gäller koppel där."
+      ],
+      "kallor": [
+        {
+          "namn": "Älmhults ordningsföreskrifter (pdf)",
+          "url": "https://www.almhult.se/download/18.2727e29417ee2988a5021454/1645024513767/Lokala%20Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 22.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet på kyrkogårdar och vid fem av kommunens boenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Älmhults ordningsföreskrifter (pdf)",
+          "url": "https://www.almhult.se/download/18.2727e29417ee2988a5021454/1645024513767/Lokala%20Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på anvisade platser och tider.",
+        "Det gäller också att sova i bil, husbil eller husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Älmhults ordningsföreskrifter (pdf)",
+          "url": "https://www.almhult.se/download/18.2727e29417ee2988a5021454/1645024513767/Lokala%20Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kil.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Kils ordningsföreskrifter (pdf)",
+          "url": "https://kil.se/download/18.28161b9e18f38463483107ec/1715347596824/lokala_ordningsforeskrifter_kil_forf_627.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Kil.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Kartan finns i bilaga 1.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Kils ordningsföreskrifter (pdf)",
+          "url": "https://kil.se/download/18.28161b9e18f38463483107ec/1715347596824/lokala_ordningsforeskrifter_kil_forf_627.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg och i parker.",
+      "villkor": [
+        "Koppel gäller också på markerade spår och leder på Frykstahöjden.",
+        "På badplatserna Fryksta, Hagudden och Klacksjön gäller koppel i maj–augusti, och då får hundar inte bada där."
+      ],
+      "kallor": [
+        {
+          "namn": "Kils ordningsföreskrifter (pdf)",
+          "url": "https://kil.se/download/18.28161b9e18f38463483107ec/1715347596824/lokala_ordningsforeskrifter_kil_forf_627.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Kils ordningsföreskrifter (pdf)",
+          "url": "https://kil.se/download/18.28161b9e18f38463483107ec/1715347596824/lokala_ordningsforeskrifter_kil_forf_627.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Kils ordningsföreskrifter (pdf)",
+          "url": "https://kil.se/download/18.28161b9e18f38463483107ec/1715347596824/lokala_ordningsforeskrifter_kil_forf_627.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Östersund.",
+      "villkor": [
+        "På Bynäset finns områden där det är förbjudet att elda. Kartan finns i bilaga 2.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Östersunds ordningsföreskrifter (pdf)",
+          "url": "https://www.ostersund.se/download/18.7ea73fc815271422765bcdc0/1783954122455/lokala-foreskrifter_ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Östersund.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Området går från Regementsgatan ner till Storsjön.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Östersunds ordningsföreskrifter (pdf)",
+          "url": "https://www.ostersund.se/download/18.7ea73fc815271422765bcdc0/1783954122455/lokala-foreskrifter_ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på begravningsplatser, elljusspår och motionsspår, i skidbackar och kälkbackar och vid torghandel och evenemang.",
+        "I parker gäller koppel 1 maj–15 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Östersunds ordningsföreskrifter (pdf)",
+          "url": "https://www.ostersund.se/download/18.7ea73fc815271422765bcdc0/1783954122455/lokala-foreskrifter_ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Östersund.",
+      "villkor": [
+        "Där krävs polisens tillstånd. Området går från Rådhusgatan till Storsjön mellan Gränsgatan och Arkivvägen.",
+        "Alltid förbjudet inom 100 meter från sjukhuset och flera vårdboenden.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Östersunds ordningsföreskrifter (pdf)",
+          "url": "https://www.ostersund.se/download/18.7ea73fc815271422765bcdc0/1783954122455/lokala-foreskrifter_ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på anvisade platser och tider."
+      ],
+      "kallor": [
+        {
+          "namn": "Östersunds ordningsföreskrifter (pdf)",
+          "url": "https://www.ostersund.se/download/18.7ea73fc815271422765bcdc0/1783954122455/lokala-foreskrifter_ordningsforeskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

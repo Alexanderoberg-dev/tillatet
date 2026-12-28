@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Lidköping.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Lidköpings ordningsföreskrifter (pdf)",
+          "url": "https://lidkoping.se/download/18.401d361956515ff841174a/1743003484440/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lidk%C3%B6pings%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Områdena visas i bilaga 1.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Lidköpings ordningsföreskrifter (pdf)",
+          "url": "https://lidkoping.se/download/18.401d361956515ff841174a/1743003484440/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lidk%C3%B6pings%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg och gångbanor.",
+      "villkor": [
+        "Koppel gäller också på motionsspår, idrottsplatser, skolgårdar och lekplatser.",
+        "Hundrastgårdar är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Lidköpings ordningsföreskrifter (pdf)",
+          "url": "https://lidkoping.se/download/18.401d361956515ff841174a/1743003484440/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lidk%C3%B6pings%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Lidköpings ordningsföreskrifter (pdf)",
+          "url": "https://lidkoping.se/download/18.401d361956515ff841174a/1743003484440/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lidk%C3%B6pings%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Lidköpings ordningsföreskrifter (pdf)",
+          "url": "https://lidkoping.se/download/18.401d361956515ff841174a/1743003484440/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lidk%C3%B6pings%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

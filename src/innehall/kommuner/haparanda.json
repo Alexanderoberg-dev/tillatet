@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Haparanda.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Haparandas ordningsföreskrifter (pdf)",
+          "url": "https://www.haparanda.se/download/18.31f8a54518fa4be5f649bfbd/1717405050061/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Haparanda%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "nej",
+      "kort": "Nej, inte på någon offentlig plats i kommunen.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna. Även folköl omfattas.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Haparandas ordningsföreskrifter (pdf)",
+          "url": "https://www.haparanda.se/download/18.31f8a54518fa4be5f649bfbd/1717405050061/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Haparanda%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller på all offentlig plats."
+      ],
+      "kallor": [
+        {
+          "namn": "Haparandas ordningsföreskrifter (pdf)",
+          "url": "https://www.haparanda.se/download/18.31f8a54518fa4be5f649bfbd/1717405050061/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Haparanda%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men på vissa platser bara på nyårsafton från klockan 17.00 till 01.00.",
+      "villkor": [
+        "Platserna visas i bilaga 2. Andra tider krävs polisens tillstånd där.",
+        "Alltid förbjudet inom 150 meter från kyrkor, kulturminnen och vårdinrättningar.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Haparandas ordningsföreskrifter (pdf)",
+          "url": "https://www.haparanda.se/download/18.31f8a54518fa4be5f649bfbd/1717405050061/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Haparanda%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte längs Torne älv i Haparanda.",
+      "villkor": [
+        "Förbudet gäller kommunens mark från gränsövergången vid Purratullen till Sundholmen.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Haparandas ordningsföreskrifter (pdf)",
+          "url": "https://www.haparanda.se/download/18.31f8a54518fa4be5f649bfbd/1717405050061/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Haparanda%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

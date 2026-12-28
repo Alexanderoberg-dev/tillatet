@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Alvesta.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Alvestas ordningsföreskrifter (pdf)",
+          "url": "https://www.alvesta.se/wp-content/uploads/2024/12/Alvesta-kommuns-allmanna-lokala-ordningsforeskrifter-galler-fran-2024-12-20.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom ett markerat område i Alvesta.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet inom området på kartan i bilaga 2.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Alvestas ordningsföreskrifter (pdf)",
+          "url": "https://www.alvesta.se/wp-content/uploads/2024/12/Alvesta-kommuns-allmanna-lokala-ordningsforeskrifter-galler-fran-2024-12-20.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte bada på kommunens badplatser 15 maj–15 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Alvestas ordningsföreskrifter (pdf)",
+          "url": "https://www.alvesta.se/wp-content/uploads/2024/12/Alvesta-kommuns-allmanna-lokala-ordningsforeskrifter-galler-fran-2024-12-20.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton.",
+      "villkor": [
+        "Andra dagar krävs polisens tillstånd inom detaljplanerat område.",
+        "Kommunen ville också ha fasta klockslag, men länsstyrelsen har upphävt dem.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Alvestas ordningsföreskrifter (pdf)",
+          "url": "https://www.alvesta.se/wp-content/uploads/2024/12/Alvesta-kommuns-allmanna-lokala-ordningsforeskrifter-galler-fran-2024-12-20.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på anvisade platser."
+      ],
+      "kallor": [
+        {
+          "namn": "Alvestas ordningsföreskrifter (pdf)",
+          "url": "https://www.alvesta.se/wp-content/uploads/2024/12/Alvesta-kommuns-allmanna-lokala-ordningsforeskrifter-galler-fran-2024-12-20.pdf"
+        }
+      ]
+    }
+  }
+}

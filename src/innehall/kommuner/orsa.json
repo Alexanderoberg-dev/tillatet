@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Orsa.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Orsas ordningsföreskrifter (pdf)",
+          "url": "https://orsa.se/download/18.3719204119ae2abf7d16ede/1764840077151/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Orsa%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna.",
+        "Kartan i bilaga 1 visar förbudsområdet i centrala Orsa.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Orsas ordningsföreskrifter (pdf)",
+          "url": "https://orsa.se/download/18.3719204119ae2abf7d16ede/1764840077151/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Orsa%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "I parker och planteringar gäller koppel 15 april–15 oktober."
+      ],
+      "kallor": [
+        {
+          "namn": "Orsas ordningsföreskrifter (pdf)",
+          "url": "https://orsa.se/download/18.3719204119ae2abf7d16ede/1764840077151/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Orsa%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära äldreboenden och på kyrkogårdar.",
+      "villkor": [
+        "Förbudet gäller inom 200 meter från särskilda boenden för äldre.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Orsas ordningsföreskrifter (pdf)",
+          "url": "https://orsa.se/download/18.3719204119ae2abf7d16ede/1764840077151/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Orsa%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Orsas ordningsföreskrifter (pdf)",
+          "url": "https://orsa.se/download/18.3719204119ae2abf7d16ede/1764840077151/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Orsa%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

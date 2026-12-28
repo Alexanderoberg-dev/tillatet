@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vimmerby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Vimmerbys ordningsföreskrifter (pdf)",
+          "url": "https://www.vimmerby.se/download/18.5fc07afd188516723152107c/1676885448824/Lokala%20ordningsf%C3%B6reskrifter%20Vimmerby%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Vimmerby, Södra Vi och Storebro.",
+      "villkor": [
+        "Kartor över områdena finns i bilaga 2–4.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Vimmerbys ordningsföreskrifter (pdf)",
+          "url": "https://www.vimmerby.se/download/18.5fc07afd188516723152107c/1676885448824/Lokala%20ordningsf%C3%B6reskrifter%20Vimmerby%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på torg, skolgårdar, lekplatser, idrottsplatser, campingplatser och motionsspår.",
+        "Koppel gäller i parker och planteringar 1 april–30 september.",
+        "Hundar får inte vara på begravningsplatser och badplatser, utom på hundbad.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Vimmerbys ordningsföreskrifter (pdf)",
+          "url": "https://www.vimmerby.se/download/18.5fc07afd188516723152107c/1676885448824/Lokala%20ordningsf%C3%B6reskrifter%20Vimmerby%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på valborgsmässoafton och nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet på Stora Torget, och inom 100 meter från hälsocentralen, omsorgsboenden, gruppbostäder och kyrkogårdar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Vimmerbys ordningsföreskrifter (pdf)",
+          "url": "https://www.vimmerby.se/download/18.5fc07afd188516723152107c/1676885448824/Lokala%20ordningsf%C3%B6reskrifter%20Vimmerby%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Vimmerbys ordningsföreskrifter (pdf)",
+          "url": "https://www.vimmerby.se/download/18.5fc07afd188516723152107c/1676885448824/Lokala%20ordningsf%C3%B6reskrifter%20Vimmerby%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

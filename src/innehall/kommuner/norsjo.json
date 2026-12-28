@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Norsjö.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Norsjös ordningsföreskrifter (pdf)",
+          "url": "https://norsjo.se/wp-content/uploads/2020/10/lokala-ordningsforeskrifter-dokument.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Kartan finns i bilaga 1.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Norsjös ordningsföreskrifter (pdf)",
+          "url": "https://norsjo.se/wp-content/uploads/2020/10/lokala-ordningsforeskrifter-dokument.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja",
+      "kort": "Ja, om du har kontroll över hunden.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter har inget allmänt koppeltvång.",
+        "Hundar får inte vara på begravningsplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden.",
+        "I naturen ska hunden hållas så att den inte stör vilda djur 1 mars–20 augusti. Naturreservat kan ha koppeltvång."
+      ],
+      "kallor": [
+        {
+          "namn": "Norsjös ordningsföreskrifter (pdf)",
+          "url": "https://norsjo.se/wp-content/uploads/2020/10/lokala-ordningsforeskrifter-dokument.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Norsjös ordningsföreskrifter (pdf)",
+          "url": "https://norsjo.se/wp-content/uploads/2020/10/lokala-ordningsforeskrifter-dokument.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Norsjös ordningsföreskrifter (pdf)",
+          "url": "https://norsjo.se/wp-content/uploads/2020/10/lokala-ordningsforeskrifter-dokument.pdf"
+        }
+      ]
+    }
+  }
+}

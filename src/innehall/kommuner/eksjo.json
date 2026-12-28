@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Eksjö.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Eksjös ordningsföreskrifter (pdf)",
+          "url": "https://eksjo.se/download/18.d58e0d11882855c24894d7/1685350863685/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Eksjö.",
+      "villkor": [
+        "Sprit, vin, starköl och folköl är förbjudet inom centrumringen, det vill säga Järnvägsgatan, Regementsgatan, Grenadjärgatan och Västerlånggatan, och vid Storegårdsgatan.",
+        "Vid Sjöängen gäller förbudet 30 april–30 september.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Eksjös ordningsföreskrifter (pdf)",
+          "url": "https://eksjo.se/download/18.d58e0d11882855c24894d7/1685350863685/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på motionsspår, lekplatser och kyrkogårdar, i parker och vid torghandel.",
+        "På kommunens badplatser gäller koppel, och hundar får inte bada där.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Eksjös ordningsföreskrifter (pdf)",
+          "url": "https://eksjo.se/download/18.d58e0d11882855c24894d7/1685350863685/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Eksjö.",
+      "villkor": [
+        "Förbudet gäller mellan S:t Lars kyrkogård och stationsområdet och mellan Västerlånggatan och Regementsgatan. Kartan finns i bilaga 1.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Eksjös ordningsföreskrifter (pdf)",
+          "url": "https://eksjo.se/download/18.d58e0d11882855c24894d7/1685350863685/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på platser som kommunen har upplåtit för det.",
+        "Det gäller också att sova i bil, husbil eller husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Eksjös ordningsföreskrifter (pdf)",
+          "url": "https://eksjo.se/download/18.d58e0d11882855c24894d7/1685350863685/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

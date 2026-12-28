@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kinda.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Kindas ordningsföreskrifter (pdf)",
+          "url": "https://www.kinda.se/download/18.53ab0bdd16f54d6682e2f95/1577695066147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Kinda%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Kisa.",
+      "villkor": [
+        "Området står i kommunens ordningsföreskrifter.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Kindas ordningsföreskrifter (pdf)",
+          "url": "https://www.kinda.se/download/18.53ab0bdd16f54d6682e2f95/1577695066147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Kinda%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på lekplatser, idrottsplatser, campingplatser, motionsspår, Åsundabadet och Hornåbergs bad och vid torghandel.",
+        "I parker gäller koppel 30 april–30 september.",
+        "Hundar får inte vara på begravningsplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Kindas ordningsföreskrifter (pdf)",
+          "url": "https://www.kinda.se/download/18.53ab0bdd16f54d6682e2f95/1577695066147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Kinda%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiderna gäller inom detaljplanerat område.",
+        "Alltid förbjudet inom 100 meter från särskilda boenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Kindas ordningsföreskrifter (pdf)",
+          "url": "https://www.kinda.se/download/18.53ab0bdd16f54d6682e2f95/1577695066147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Kinda%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Kindas ordningsföreskrifter (pdf)",
+          "url": "https://www.kinda.se/download/18.53ab0bdd16f54d6682e2f95/1577695066147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Kinda%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

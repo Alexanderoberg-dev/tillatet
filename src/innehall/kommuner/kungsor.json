@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kungsör.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Kungsörs ordningsföreskrifter (pdf)",
+          "url": "https://kungsor.se/download/18.380852ed19e4062c657868d/1779200823262/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på vissa andra platser.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Förbudet gäller skolgårdar, idrottsplatser, badplatser och centrala parker och torg. Kartor finns i föreskrifternas bilagor.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Kungsörs ordningsföreskrifter (pdf)",
+          "url": "https://kungsor.se/download/18.380852ed19e4062c657868d/1779200823262/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja",
+      "kort": "Ja, om du har kontroll över hunden.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter har inget allmänt koppeltvång.",
+        "Hundar får inte vara på begravningsplatser, eller på badplatserna Skillingeudd, Botten och Ekudden 1 juni–31 augusti.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden.",
+        "I naturen ska hunden hållas så att den inte stör vilda djur 1 mars–20 augusti. Naturreservat kan ha koppeltvång."
+      ],
+      "kallor": [
+        {
+          "namn": "Kungsörs ordningsföreskrifter (pdf)",
+          "url": "https://kungsor.se/download/18.380852ed19e4062c657868d/1779200823262/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på valborgsmässoafton och nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet inom 100 meter från vårdboenden och vårdcentraler, och vid eldningsförbud.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Kungsörs ordningsföreskrifter (pdf)",
+          "url": "https://kungsor.se/download/18.380852ed19e4062c657868d/1779200823262/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Kungsörs ordningsföreskrifter (pdf)",
+          "url": "https://kungsor.se/download/18.380852ed19e4062c657868d/1779200823262/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

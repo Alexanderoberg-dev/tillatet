@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Borgholm.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Borgholms ordningsföreskrifter (pdf)",
+          "url": "https://www.borgholm.se/wp-content/uploads/2023/03/Allmanna-lokala-ordningsforeskrifter-antagen-av-kommunfullmaktige-2019-11-18-221.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Borgholm och Köpingsvik.",
+      "villkor": [
+        "Förbudet gäller sprit, vin, starköl och starkcider på offentlig plats.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Borgholms ordningsföreskrifter (pdf)",
+          "url": "https://www.borgholm.se/wp-content/uploads/2023/03/Allmanna-lokala-ordningsforeskrifter-antagen-av-kommunfullmaktige-2019-11-18-221.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på torg, idrottsanläggningar och campingplatser, och där hunden kan störa andra.",
+        "Hundar får inte vara på lekplatser och begravningsplatser.",
+        "På EU-klassade badplatser är hundar förbjudna 1 juni–31 augusti, utom på hundbad.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Borgholms ordningsföreskrifter (pdf)",
+          "url": "https://www.borgholm.se/wp-content/uploads/2023/03/Allmanna-lokala-ordningsforeskrifter-antagen-av-kommunfullmaktige-2019-11-18-221.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 20.00 till 01.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet på Borgholms torg.",
+        "Håll minst 25 meters avstånd till bostadshus och 100 meter till äldreboenden, vårdcentraler, lador och stall.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Borgholms ordningsföreskrifter (pdf)",
+          "url": "https://www.borgholm.se/wp-content/uploads/2023/03/Allmanna-lokala-ordningsforeskrifter-antagen-av-kommunfullmaktige-2019-11-18-221.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på platser som kommunen har upplåtit för det.",
+        "Det gäller också att sova i bil, husbil eller husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Borgholms ordningsföreskrifter (pdf)",
+          "url": "https://www.borgholm.se/wp-content/uploads/2023/03/Allmanna-lokala-ordningsforeskrifter-antagen-av-kommunfullmaktige-2019-11-18-221.pdf"
+        }
+      ]
+    }
+  }
+}

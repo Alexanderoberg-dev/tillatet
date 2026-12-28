@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Örnsköldsvik.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Örnsköldsviks ordningsföreskrifter (pdf)",
+          "url": "https://www.ornskoldsvik.se/download/18.23eda783196f62aaa2a6b039/1585816579526/Ordningsf%C3%B6reskrifter%20%C3%96rnsk%C3%B6ldsviks%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Örnsköldsvik.",
+      "villkor": [
+        "Allt utom lättöl är förbjudet där. Kartan finns i bilaga 1.",
+        "Förbudet gäller också vid Folkets park, Gnistan och några andra platser.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Örnsköldsviks ordningsföreskrifter (pdf)",
+          "url": "https://www.ornskoldsvik.se/download/18.23eda783196f62aaa2a6b039/1585816579526/Ordningsf%C3%B6reskrifter%20%C3%96rnsk%C3%B6ldsviks%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg och i parker i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på lekplatser, badplatser, idrottsplatser, begravningsplatser och motionsspår och i skidbackar."
+      ],
+      "kallor": [
+        {
+          "namn": "Örnsköldsviks ordningsföreskrifter (pdf)",
+          "url": "https://www.ornskoldsvik.se/download/18.23eda783196f62aaa2a6b039/1585816579526/Ordningsf%C3%B6reskrifter%20%C3%96rnsk%C3%B6ldsviks%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 19.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiderna gäller på offentlig plats. Alltid förbjudet inom 200 meter från sjukhus och äldreboenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Örnsköldsviks ordningsföreskrifter (pdf)",
+          "url": "https://www.ornskoldsvik.se/download/18.23eda783196f62aaa2a6b039/1585816579526/Ordningsf%C3%B6reskrifter%20%C3%96rnsk%C3%B6ldsviks%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Örnsköldsviks ordningsföreskrifter (pdf)",
+          "url": "https://www.ornskoldsvik.se/download/18.23eda783196f62aaa2a6b039/1585816579526/Ordningsf%C3%B6reskrifter%20%C3%96rnsk%C3%B6ldsviks%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

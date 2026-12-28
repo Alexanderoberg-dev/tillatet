@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Pajala.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Pajalas ordningsföreskrifter (pdf)",
+          "url": "https://www.pajala.se/media/o3pfxkur/allma-nna-lokala-ordningsfo-reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Pajalas ordningsföreskrifter (pdf)",
+          "url": "https://www.pajala.se/media/o3pfxkur/allma-nna-lokala-ordningsfo-reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja",
+      "kort": "Ja, om du har kontroll över hunden.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter har inget allmänt koppeltvång.",
+        "Hundar får inte vara på begravningsplatser.",
+        "Tikar som löper ska vara kopplade på offentlig plats.",
+        "I naturen ska hunden hållas så att den inte stör vilda djur 1 mars–20 augusti. Naturreservat kan ha koppeltvång."
+      ],
+      "kallor": [
+        {
+          "namn": "Pajalas ordningsföreskrifter (pdf)",
+          "url": "https://www.pajala.se/media/o3pfxkur/allma-nna-lokala-ordningsfo-reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära vårdboenden.",
+      "villkor": [
+        "Förbudet gäller inom 200 meter från de vårdboenden och andra platser som föreskrifterna räknar upp.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Pajalas ordningsföreskrifter (pdf)",
+          "url": "https://www.pajala.se/media/o3pfxkur/allma-nna-lokala-ordningsfo-reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser.",
+      "villkor": [
+        "Platserna står i 3 § i föreskrifterna.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Pajalas ordningsföreskrifter (pdf)",
+          "url": "https://www.pajala.se/media/o3pfxkur/allma-nna-lokala-ordningsfo-reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

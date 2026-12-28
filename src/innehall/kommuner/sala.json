@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sala.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Salas ordningsföreskrifter (pdf)",
+          "url": "https://www.sala.se/resources/files/_Nystruktur/Styrdokument/03%20Best%C3%A4mmelser%20och%20lokala%20f%C3%B6reskrifter/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sala%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Sala och i vissa parker.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Förbudet gäller också Stadsparken, Stureparken, Brunnsparken, Swedéns holmar och Vallaskolans skolgård.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Salas ordningsföreskrifter (pdf)",
+          "url": "https://www.sala.se/resources/files/_Nystruktur/Styrdokument/03%20Best%C3%A4mmelser%20och%20lokala%20f%C3%B6reskrifter/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sala%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på lekplatser, badplatser, begravningsplatser, motionsspår, idrottsplatser och campingplatser och i Stadsparken.",
+        "Hundar får inte vara på badplatser 15 maj–15 september.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Salas ordningsföreskrifter (pdf)",
+          "url": "https://www.sala.se/resources/files/_Nystruktur/Styrdokument/03%20Best%C3%A4mmelser%20och%20lokala%20f%C3%B6reskrifter/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sala%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte i tätorterna utan polisens tillstånd. Det gäller även på nyårsafton.",
+      "villkor": [
+        "Alltid förbjudet i centrala Sala och runt sjukhuset. Gatorna står i 21 §.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Salas ordningsföreskrifter (pdf)",
+          "url": "https://www.sala.se/resources/files/_Nystruktur/Styrdokument/03%20Best%C3%A4mmelser%20och%20lokala%20f%C3%B6reskrifter/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sala%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på torg, begravningsplatser, kyrkogårdar och badplatser och i parker.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Salas ordningsföreskrifter (pdf)",
+          "url": "https://www.sala.se/resources/files/_Nystruktur/Styrdokument/03%20Best%C3%A4mmelser%20och%20lokala%20f%C3%B6reskrifter/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sala%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

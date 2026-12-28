@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sollefteå.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Sollefteås ordningsföreskrifter (pdf)",
+          "url": "https://www.solleftea.se/download/18.10f7270b1a12f688cbe577/1792482064697/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter,%20KF%202026-09-28%20%C2%A7%2079.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom hela det detaljplanerade området.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Sollefteås ordningsföreskrifter (pdf)",
+          "url": "https://www.solleftea.se/download/18.10f7270b1a12f688cbe577/1792482064697/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter,%20KF%202026-09-28%20%C2%A7%2079.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på motionsspår och badplatser och i skidbackar.",
+        "Vissa anläggningar har egna regler som är skyltade på platsen."
+      ],
+      "kallor": [
+        {
+          "namn": "Sollefteås ordningsföreskrifter (pdf)",
+          "url": "https://www.solleftea.se/download/18.10f7270b1a12f688cbe577/1792482064697/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter,%20KF%202026-09-28%20%C2%A7%2079.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära vårdboenden och ridskolor.",
+      "villkor": [
+        "Förbudet gäller inom 200 meter från ridskolor, äldreboenden, gruppbostäder och sjukhus.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Sollefteås ordningsföreskrifter (pdf)",
+          "url": "https://www.solleftea.se/download/18.10f7270b1a12f688cbe577/1792482064697/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter,%20KF%202026-09-28%20%C2%A7%2079.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "Camping är också förbjuden på parkeringen på Hallstaberget och vid Bruksån, Övergård och kraftverket i Sollefteå.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Sollefteås ordningsföreskrifter (pdf)",
+          "url": "https://www.solleftea.se/download/18.10f7270b1a12f688cbe577/1792482064697/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter,%20KF%202026-09-28%20%C2%A7%2079.pdf"
+        }
+      ]
+    }
+  }
+}

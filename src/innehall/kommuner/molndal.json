@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mölndal.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Mölndals ordningsföreskrifter (pdf)",
+          "url": "https://www.molndal.se/download/18.7dca557719a7d85cddd4abd/1763451109792/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på några andra platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller bland annat Mölndals centrum, Knutpunkt Mölndal, Jungfruplatsen, Krokslätts torg och Kållereds centrum.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Mölndals ordningsföreskrifter (pdf)",
+          "url": "https://www.molndal.se/download/18.7dca557719a7d85cddd4abd/1763451109792/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller i parker, på begravningsplatser och motionsspår, i Gunnebo kulturreservat och vid torghandel.",
+        "Hundar får inte vara på lekplatser, eller på kommunens friluftsbad 1 april–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Mölndals ordningsföreskrifter (pdf)",
+          "url": "https://www.molndal.se/download/18.7dca557719a7d85cddd4abd/1763451109792/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Mölndals ordningsföreskrifter (pdf)",
+          "url": "https://www.molndal.se/download/18.7dca557719a7d85cddd4abd/1763451109792/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Mölndals ordningsföreskrifter (pdf)",
+          "url": "https://www.molndal.se/download/18.7dca557719a7d85cddd4abd/1763451109792/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

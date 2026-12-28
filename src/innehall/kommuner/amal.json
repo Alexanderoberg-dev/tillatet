@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Åmål.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Åmåls ordningsföreskrifter (pdf)",
+          "url": "https://amal.se/download/18.f11e32b18b848c78592172b/1699261547500/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Åmål.",
+      "villkor": [
+        "Alkohol är förbjudet inom Lunnegatan, Kyrkogatan, Hjeltegatan, Nybrogatan och Bergslagsgatan, vid gamla kyrkan och i parken norr om Åmålsåns utlopp. Kartan finns i bilaga 1.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Åmåls ordningsföreskrifter (pdf)",
+          "url": "https://amal.se/download/18.f11e32b18b848c78592172b/1699261547500/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller i centrala Åmål, parker, på begravningsplatser, campingplatser, idrottsplatser, motionsspår, lekplatser och badplatser och vid torghandel.",
+        "Hundar får inte bada på kommunens badplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Åmåls ordningsföreskrifter (pdf)",
+          "url": "https://amal.se/download/18.f11e32b18b848c78592172b/1699261547500/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 17.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiderna gäller i Åmål, Tösse, Fengersfors, Ånimskog, Edsleskog och Mo.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Åmåls ordningsföreskrifter (pdf)",
+          "url": "https://amal.se/download/18.f11e32b18b848c78592172b/1699261547500/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på allmänna parkeringar, i parker och på kommunens badplatser.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Åmåls ordningsföreskrifter (pdf)",
+          "url": "https://amal.se/download/18.f11e32b18b848c78592172b/1699261547500/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

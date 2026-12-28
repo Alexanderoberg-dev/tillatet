@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Aneby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Anebys ordningsföreskrifter",
+          "url": "https://aneby.se/sidor/boende-miljo-och-trafik/gata-och-trafik/allmanna-lokala-ordningsforeskrifter.html"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Aneby.",
+      "villkor": [
+        "Även cider och folköl är förbjudet där.",
+        "Förbudet gäller också parkeringen vid Folkets Park, Västra parken och Furulid.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Anebys ordningsföreskrifter",
+          "url": "https://aneby.se/sidor/boende-miljo-och-trafik/gata-och-trafik/allmanna-lokala-ordningsforeskrifter.html"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser och badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Anebys ordningsföreskrifter",
+          "url": "https://aneby.se/sidor/boende-miljo-och-trafik/gata-och-trafik/allmanna-lokala-ordningsforeskrifter.html"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte i tätorterna utan polisens tillstånd. Det gäller även på nyårsafton.",
+      "villkor": [
+        "Regeln gäller inom detaljplanerat område.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Anebys ordningsföreskrifter",
+          "url": "https://aneby.se/sidor/boende-miljo-och-trafik/gata-och-trafik/allmanna-lokala-ordningsforeskrifter.html"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "Camping är också förbjuden på kyrkogårdar.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Anebys ordningsföreskrifter",
+          "url": "https://aneby.se/sidor/boende-miljo-och-trafik/gata-och-trafik/allmanna-lokala-ordningsforeskrifter.html"
+        }
+      ]
+    }
+  }
+}

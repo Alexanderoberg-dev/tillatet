@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Säter.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Säters ordningsföreskrifter",
+          "url": "https://sater.se/kommun-demokrati/planer-taxor-och-styrdokument/regler-och-foreskrifter/allmanna-lokala-ordningsforeskrifter-for-saters-kommun/"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Säter.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Karta 1 visar området. Förbudet gäller också de platser som står i 3 §.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Säters ordningsföreskrifter",
+          "url": "https://sater.se/kommun-demokrati/planer-taxor-och-styrdokument/regler-och-foreskrifter/allmanna-lokala-ordningsforeskrifter-for-saters-kommun/"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på lekplatser och motionsspår och i bostadsområden.",
+        "Kommunens hundrastplatser är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Säters ordningsföreskrifter",
+          "url": "https://sater.se/kommun-demokrati/planer-taxor-och-styrdokument/regler-och-foreskrifter/allmanna-lokala-ordningsforeskrifter-for-saters-kommun/"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 20.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "I centrala Säter krävs alltid tillstånd.",
+        "Alltid förbjudet inom 250 meter från äldreboenden, servicehus och sjukvård.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Säters ordningsföreskrifter",
+          "url": "https://sater.se/kommun-demokrati/planer-taxor-och-styrdokument/regler-och-foreskrifter/allmanna-lokala-ordningsforeskrifter-for-saters-kommun/"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Säters ordningsföreskrifter",
+          "url": "https://sater.se/kommun-demokrati/planer-taxor-och-styrdokument/regler-och-foreskrifter/allmanna-lokala-ordningsforeskrifter-for-saters-kommun/"
+        }
+      ]
+    }
+  }
+}

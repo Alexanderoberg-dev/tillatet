@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vallentuna.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Vallentunas ordningsföreskrifter (pdf)",
+          "url": "https://www.vallentuna.se/download/18.9bdfae119ed43867101904e/1782732780658/13.%20Revidering%20av%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Vallentuna%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Kartor finns i bilaga 1 och 2.",
+        "Förbudet gäller också skolor, förskolor, lekplatser och kommunens badplatser.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Vallentunas ordningsföreskrifter (pdf)",
+          "url": "https://www.vallentuna.se/download/18.9bdfae119ed43867101904e/1782732780658/13.%20Revidering%20av%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Vallentuna%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på begravningsplatser, motionsspår och lekplatser och i naturreservat."
+      ],
+      "kallor": [
+        {
+          "namn": "Vallentunas ordningsföreskrifter (pdf)",
+          "url": "https://www.vallentuna.se/download/18.9bdfae119ed43867101904e/1782732780658/13.%20Revidering%20av%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Vallentuna%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på nyårsafton, från klockan 18.00 till 02.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Kartor över områdena finns i bilaga 1–3.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Vallentunas ordningsföreskrifter (pdf)",
+          "url": "https://www.vallentuna.se/download/18.9bdfae119ed43867101904e/1782732780658/13.%20Revidering%20av%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Vallentuna%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på särskilt anordnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Vallentunas ordningsföreskrifter (pdf)",
+          "url": "https://www.vallentuna.se/download/18.9bdfae119ed43867101904e/1782732780658/13.%20Revidering%20av%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Vallentuna%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

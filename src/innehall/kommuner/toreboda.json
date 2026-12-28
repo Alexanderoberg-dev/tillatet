@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Töreboda.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Törebodas ordningsföreskrifter (pdf)",
+          "url": "https://toreboda.se/download/18.43146b941900febd2097d4e/1719495062147/Lokala%20ordningsf%C3%B6reskrifter%20T%C3%B6reboda%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Kartorna finns i föreskrifternas bilagor.",
+        "Förbudet gäller också skolgårdar och idrottsplatserna Töreshov, Mogårdsvallen och Älgarås.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Törebodas ordningsföreskrifter (pdf)",
+          "url": "https://toreboda.se/download/18.43146b941900febd2097d4e/1719495062147/Lokala%20ordningsf%C3%B6reskrifter%20T%C3%B6reboda%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Töreboda, Moholm och Älgarås.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser eller på Hedvigabadet, Korssjön, Sågebacken och Åsen.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Törebodas ordningsföreskrifter (pdf)",
+          "url": "https://toreboda.se/download/18.43146b941900febd2097d4e/1719495062147/Lokala%20ordningsf%C3%B6reskrifter%20T%C3%B6reboda%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "I centrala Töreboda krävs alltid tillstånd.",
+        "Alltid förbjudet inom 150 meter från Björkängens vårdcentrum, Krabbängsgården och Älgarås servicehus.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Törebodas ordningsföreskrifter (pdf)",
+          "url": "https://toreboda.se/download/18.43146b941900febd2097d4e/1719495062147/Lokala%20ordningsf%C3%B6reskrifter%20T%C3%B6reboda%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Törebodas ordningsföreskrifter (pdf)",
+          "url": "https://toreboda.se/download/18.43146b941900febd2097d4e/1719495062147/Lokala%20ordningsf%C3%B6reskrifter%20T%C3%B6reboda%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

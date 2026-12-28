@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Askersund.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Askersunds ordningsföreskrifter (pdf)",
+          "url": "https://www.askersund.se/download/18.428d32a1188bdbd0a9f13f3e/1688109642744/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Askersunds%20kommun"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Askersund och på badplatser.",
+      "villkor": [
+        "Drycker över 2,8 procent är förbjudna där.",
+        "Förbudet gäller också bland annat Borgmästarholmen, Stadsparken, Hagaparken och idrottsplatsen.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Askersunds ordningsföreskrifter (pdf)",
+          "url": "https://www.askersund.se/download/18.428d32a1188bdbd0a9f13f3e/1688109642744/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Askersunds%20kommun"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på torg, lekplatser, campingplatser och motionsspår, i hamnen och i parker.",
+        "Hundar får inte vara på kommunens badplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Askersunds ordningsföreskrifter (pdf)",
+          "url": "https://www.askersund.se/download/18.428d32a1188bdbd0a9f13f3e/1688109642744/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Askersunds%20kommun"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte utan polisens tillstånd. Det gäller även på nyårsafton.",
+      "villkor": [
+        "Regeln gäller på offentlig plats. På annan mark krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Askersunds ordningsföreskrifter (pdf)",
+          "url": "https://www.askersund.se/download/18.428d32a1188bdbd0a9f13f3e/1688109642744/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Askersunds%20kommun"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på iordningställd campingplats."
+      ],
+      "kallor": [
+        {
+          "namn": "Askersunds ordningsföreskrifter (pdf)",
+          "url": "https://www.askersund.se/download/18.428d32a1188bdbd0a9f13f3e/1688109642744/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Askersunds%20kommun"
+        }
+      ]
+    }
+  }
+}

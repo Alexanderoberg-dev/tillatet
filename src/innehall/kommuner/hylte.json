@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hylte.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Hyltes ordningsföreskrifter (pdf)",
+          "url": "https://www.hylte.se/download/18.8cccb0a187da6d9bebc8e/1683033170373/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Hylte%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum i Hyltebruk, Torup och Unnaryd.",
+      "villkor": [
+        "Förbudet gäller också Hästskoparken och skateparken i Hyltebruk, Gästabudsparken i Torup och inom 100 meter från förskolor.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Hyltes ordningsföreskrifter (pdf)",
+          "url": "https://www.hylte.se/download/18.8cccb0a187da6d9bebc8e/1683033170373/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Hylte%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på motionsspår, lekparker, badplatser och begravningsplatser.",
+        "Hundar får inte vara på badplatser 15 maj–15 september, utom på hundbad."
+      ],
+      "kallor": [
+        {
+          "namn": "Hyltes ordningsföreskrifter (pdf)",
+          "url": "https://www.hylte.se/download/18.8cccb0a187da6d9bebc8e/1683033170373/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Hylte%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, fram till klockan 03.00 dagen efter.",
+      "villkor": [
+        "Andra dagar krävs polisens tillstånd i hela kommunen.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Hyltes ordningsföreskrifter (pdf)",
+          "url": "https://www.hylte.se/download/18.8cccb0a187da6d9bebc8e/1683033170373/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Hylte%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på platser som kommunen har upplåtit för det.",
+        "Det gäller också att sova i bil, husbil eller husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Hyltes ordningsföreskrifter (pdf)",
+          "url": "https://www.hylte.se/download/18.8cccb0a187da6d9bebc8e/1683033170373/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Hylte%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

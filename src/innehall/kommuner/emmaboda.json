@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Emmaboda.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Emmabodas ordningsföreskrifter (pdf)",
+          "url": "https://www.emmaboda.se/download/18.706319d31766726e9003670/1608649112736/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Emmaboda%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Emmaboda.",
+      "villkor": [
+        "Sprit, vin och öl är förbjudet på torget och i flera kvarter runt Rådhusgatan, Storgatan och Järnvägsgatan. Kartan finns sist i föreskrifterna."
+      ],
+      "kallor": [
+        {
+          "namn": "Emmabodas ordningsföreskrifter (pdf)",
+          "url": "https://www.emmaboda.se/download/18.706319d31766726e9003670/1608649112736/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Emmaboda%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller i parker och planteringar 1 april–30 september.",
+        "Koppel gäller också på badplatser och på torget i Emmaboda vid torghandel.",
+        "Hundar får inte vara på lekplatser och begravningsplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Emmabodas ordningsföreskrifter (pdf)",
+          "url": "https://www.emmaboda.se/download/18.706319d31766726e9003670/1608649112736/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Emmaboda%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 17.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Emmabodas ordningsföreskrifter (pdf)",
+          "url": "https://www.emmaboda.se/download/18.706319d31766726e9003670/1608649112736/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Emmaboda%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte vid ER-sjön eller i parker.",
+      "villkor": [
+        "Förbudet gäller också kyrkogårdar och begravningsplatser.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Emmabodas ordningsföreskrifter (pdf)",
+          "url": "https://www.emmaboda.se/download/18.706319d31766726e9003670/1608649112736/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Emmaboda%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vara.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Vara kommuns ordningsföreskrifter",
+          "url": "https://www.vara.se/kommunochpolitik/varorganisationochverksamhet/planerochstyrandedokument/foreskrifter/allmannalokalaordningsforeskrifterforvarakommun.1954.html"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i skolor, lekparker och markerade områden.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Kartan finns i bilaga 1.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Vara kommuns ordningsföreskrifter",
+          "url": "https://www.vara.se/kommunochpolitik/varorganisationochverksamhet/planerochstyrandedokument/foreskrifter/allmannalokalaordningsforeskrifterforvarakommun.1954.html"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på motionsspår och i närheten av dem.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Vara kommuns ordningsföreskrifter",
+          "url": "https://www.vara.se/kommunochpolitik/varorganisationochverksamhet/planerochstyrandedokument/foreskrifter/allmannalokalaordningsforeskrifterforvarakommun.1954.html"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inget som smäller i tätorterna.",
+      "villkor": [
+        "Fyrverkerier som smäller eller låter störande är förbjudna inom detaljplanerat område.",
+        "Läs hela paragrafen om undantag i föreskrifterna.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Vara kommuns ordningsföreskrifter",
+          "url": "https://www.vara.se/kommunochpolitik/varorganisationochverksamhet/planerochstyrandedokument/foreskrifter/allmannalokalaordningsforeskrifterforvarakommun.1954.html"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Vara kommuns ordningsföreskrifter",
+          "url": "https://www.vara.se/kommunochpolitik/varorganisationochverksamhet/planerochstyrandedokument/foreskrifter/allmannalokalaordningsforeskrifterforvarakommun.1954.html"
+        }
+      ]
+    }
+  }
+}

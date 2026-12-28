@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kumla.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Kumlas ordningsföreskrifter (pdf)",
+          "url": "https://www.kumla.se/download/18.5ab4cfec167b3781bd614d26/1554198309669/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom vissa områden.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Platserna står i bilaga A. Även öl är förbjudet inom området på kartan i bilaga B.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Kumlas ordningsföreskrifter (pdf)",
+          "url": "https://www.kumla.se/download/18.5ab4cfec167b3781bd614d26/1554198309669/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på begravningsplatser, lekplatser, campingplatser och motionsspår och vid torghandel.",
+        "I parker gäller koppel 1 april–31 oktober.",
+        "Hundar får inte vara på Djupadalsbadet och Hästhagsbrottet.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Kumlas ordningsföreskrifter (pdf)",
+          "url": "https://www.kumla.se/download/18.5ab4cfec167b3781bd614d26/1554198309669/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte utan polisens tillstånd. Det gäller även på nyårsafton.",
+      "villkor": [
+        "Regeln gäller på offentlig plats. På annan mark krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Kumlas ordningsföreskrifter (pdf)",
+          "url": "https://www.kumla.se/download/18.5ab4cfec167b3781bd614d26/1554198309669/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på iordningställd campingplats."
+      ],
+      "kallor": [
+        {
+          "namn": "Kumlas ordningsföreskrifter (pdf)",
+          "url": "https://www.kumla.se/download/18.5ab4cfec167b3781bd614d26/1554198309669/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

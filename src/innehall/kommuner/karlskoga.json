@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Karlskoga.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlskogas ordningsföreskrifter (pdf)",
+          "url": "https://karlskoga.se/download/18.771a738818fdbbb223925b3/1737107276585/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Karlskoga%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Kartorna finns i bilaga A och B.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlskogas ordningsföreskrifter (pdf)",
+          "url": "https://karlskoga.se/download/18.771a738818fdbbb223925b3/1737107276585/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Karlskoga%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på badstränder, lekplatser och skidspår. Hundbad och hundrastplatser är undantagna från koppeltvånget."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlskogas ordningsföreskrifter (pdf)",
+          "url": "https://karlskoga.se/download/18.771a738818fdbbb223925b3/1737107276585/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Karlskoga%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte utan polisens tillstånd. Det gäller även på nyårsafton.",
+      "villkor": [
+        "Regeln gäller på offentlig plats. På annan mark krävs tillstånd om det finns risk för skada eller störning.",
+        "Alltid förbjudet inom 100 meter från lasarettet och 50 meter från äldre- och omsorgsboenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlskogas ordningsföreskrifter (pdf)",
+          "url": "https://karlskoga.se/download/18.771a738818fdbbb223925b3/1737107276585/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Karlskoga%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Undantag är kommunens ställplatser och platser med tillfälligt tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlskogas ordningsföreskrifter (pdf)",
+          "url": "https://karlskoga.se/download/18.771a738818fdbbb223925b3/1737107276585/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Karlskoga%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

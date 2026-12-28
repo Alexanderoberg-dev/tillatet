@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Lidingö.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Lidingös ordningsföreskrifter (pdf)",
+          "url": "https://docweb.evolution.lidingo.se/api/download/dbb8f08d-5f17-4ca7-8061-b666e68e9446/db351e4a-67c0-4c27-889a-1280378e072c"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på skolområden och lekplatser.",
+      "villkor": [
+        "Kartor finns i föreskrifternas bilagor.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Lidingös ordningsföreskrifter (pdf)",
+          "url": "https://docweb.evolution.lidingo.se/api/download/dbb8f08d-5f17-4ca7-8061-b666e68e9446/db351e4a-67c0-4c27-889a-1280378e072c"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på torg, i parker och i naturreservat.",
+      "villkor": [
+        "Koppel gäller också på lekplatser och bollplaner.",
+        "På vissa platser är hundar förbjudna. De står i 3 §. För badplatser gäller det 1 maj–30 september.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Lidingös ordningsföreskrifter (pdf)",
+          "url": "https://docweb.evolution.lidingo.se/api/download/dbb8f08d-5f17-4ca7-8061-b666e68e9446/db351e4a-67c0-4c27-889a-1280378e072c"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 21.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet på kyrkogårdar och inom 200 meter från vårdboenden och ridhus.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Lidingös ordningsföreskrifter (pdf)",
+          "url": "https://docweb.evolution.lidingo.se/api/download/dbb8f08d-5f17-4ca7-8061-b666e68e9446/db351e4a-67c0-4c27-889a-1280378e072c"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Lidingös ordningsföreskrifter (pdf)",
+          "url": "https://docweb.evolution.lidingo.se/api/download/dbb8f08d-5f17-4ca7-8061-b666e68e9446/db351e4a-67c0-4c27-889a-1280378e072c"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ludvika.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Ludvikas ordningsföreskrifter (pdf)",
+          "url": "https://dokumentwebb.ludvika.se/api/download/0b17284e-ccb1-4092-bdea-36bae830749b/8c47f05e-d418-40f9-a31a-e99cf80aee22"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Ludvika och på några andra platser.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Kartor finns i föreskrifternas bilagor.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Ludvikas ordningsföreskrifter (pdf)",
+          "url": "https://dokumentwebb.ludvika.se/api/download/0b17284e-ccb1-4092-bdea-36bae830749b/8c47f05e-d418-40f9-a31a-e99cf80aee22"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på lekplatser, skolgårdar, motionsspår och badplatser och i bostadsområden.",
+        "Hundar får inte vara på badplatserna i bilaga 5. Badplatser med hundområde står i bilaga 6."
+      ],
+      "kallor": [
+        {
+          "namn": "Ludvikas ordningsföreskrifter (pdf)",
+          "url": "https://dokumentwebb.ludvika.se/api/download/0b17284e-ccb1-4092-bdea-36bae830749b/8c47f05e-d418-40f9-a31a-e99cf80aee22"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte utan polisens tillstånd. Det gäller även på nyårsafton.",
+      "villkor": [
+        "Regeln gäller på offentlig plats. På annan mark krävs tillstånd om det finns risk för skada eller störning.",
+        "Alltid förbjudet inom 200 meter från lasarettet och de boenden som står i 18 §, och på gågatan på Storgatan.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Ludvikas ordningsföreskrifter (pdf)",
+          "url": "https://dokumentwebb.ludvika.se/api/download/0b17284e-ccb1-4092-bdea-36bae830749b/8c47f05e-d418-40f9-a31a-e99cf80aee22"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "Camping är också förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Ludvikas ordningsföreskrifter (pdf)",
+          "url": "https://dokumentwebb.ludvika.se/api/download/0b17284e-ccb1-4092-bdea-36bae830749b/8c47f05e-d418-40f9-a31a-e99cf80aee22"
+        }
+      ]
+    }
+  }
+}

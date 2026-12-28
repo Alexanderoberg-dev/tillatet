@@ -1,0 +1,73 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Surahammar.",
+      "villkor": [
+        "På badplatserna får du inte grilla klockan 10–16 under tiden 1 juni–31 augusti.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Surahammars ordningsföreskrifter (pdf)",
+          "url": "https://surahammar.se/download/18.7353d1b51757f917addd08d0/1606774230359/Ordningsf%C3%B6reskrifter%20final%20inkl.bilagor.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i markerade områden.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Förbudet gäller också Campingbadet, Bratthedens badplats, Virsbobadet och Seglingsberg. Kartor finns i föreskrifternas bilagor.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Surahammars ordningsföreskrifter (pdf)",
+          "url": "https://surahammar.se/download/18.7353d1b51757f917addd08d0/1606774230359/Ordningsf%C3%B6reskrifter%20final%20inkl.bilagor.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Surahammar, Ramnäs och Virsbo.",
+      "villkor": [
+        "Koppel gäller också på motionsspår.",
+        "Hundar får inte vara på lekplatser och badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Surahammars ordningsföreskrifter (pdf)",
+          "url": "https://surahammar.se/download/18.7353d1b51757f917addd08d0/1606774230359/Ordningsf%C3%B6reskrifter%20final%20inkl.bilagor.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på nyårsafton, från klockan 15.00 till 03.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Surahammars ordningsföreskrifter (pdf)",
+          "url": "https://surahammar.se/download/18.7353d1b51757f917addd08d0/1606774230359/Ordningsf%C3%B6reskrifter%20final%20inkl.bilagor.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Surahammars ordningsföreskrifter (pdf)",
+          "url": "https://surahammar.se/download/18.7353d1b51757f917addd08d0/1606774230359/Ordningsf%C3%B6reskrifter%20final%20inkl.bilagor.pdf"
+        }
+      ]
+    }
+  }
+}

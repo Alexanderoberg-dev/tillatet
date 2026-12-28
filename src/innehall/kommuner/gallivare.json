@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Gällivare.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Gällivares ordningsföreskrifter (pdf)",
+          "url": "https://gallivare.se/download/18.79a301f518851710d0a37894/1685437202236/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20G%C3%A4llivare%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Gällivare och Malmberget.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller också hembygdsområdet och Sandvikens badplats. Kartan finns i bilaga 1.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Gällivares ordningsföreskrifter (pdf)",
+          "url": "https://gallivare.se/download/18.79a301f518851710d0a37894/1685437202236/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20G%C3%A4llivare%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Det gäller Gällivare, Malmberget och Koskullskulle. Kartan finns i bilaga 2.",
+        "Hundar får vara på begravningsplatser i koppel."
+      ],
+      "kallor": [
+        {
+          "namn": "Gällivares ordningsföreskrifter (pdf)",
+          "url": "https://gallivare.se/download/18.79a301f518851710d0a37894/1685437202236/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20G%C3%A4llivare%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 20.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiderna gäller i centrala Gällivare, Malmberget och Koskullskulle.",
+        "I Sandvikens naturområde och Tippsta friluftsområde behövs inte kommunens tider.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Gällivares ordningsföreskrifter (pdf)",
+          "url": "https://gallivare.se/download/18.79a301f518851710d0a37894/1685437202236/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20G%C3%A4llivare%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Gällivares ordningsföreskrifter (pdf)",
+          "url": "https://gallivare.se/download/18.79a301f518851710d0a37894/1685437202236/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20G%C3%A4llivare%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

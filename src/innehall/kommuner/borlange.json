@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Borlänge.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Borlänges ordningsföreskrifter (pdf)",
+          "url": "https://www.borlange.se/download/18.20aacbc18f164239df2a270/1715598839714/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20inom%20Borl%C3%A4nge%20kommun%202024-04-23.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i parker och på vissa andra platser.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller också skolgårdar, begravningsplatser, stationer, anläggningar för lek och idrott och områdena i bilaga 1–8.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Borlänges ordningsföreskrifter (pdf)",
+          "url": "https://www.borlange.se/download/18.20aacbc18f164239df2a270/1715598839714/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20inom%20Borl%C3%A4nge%20kommun%202024-04-23.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på lekplatser, skolgårdar och motionsspår och i bostadsområden.",
+        "Kommunens hundrastplatser är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Borlänges ordningsföreskrifter (pdf)",
+          "url": "https://www.borlange.se/download/18.20aacbc18f164239df2a270/1715598839714/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20inom%20Borl%C3%A4nge%20kommun%202024-04-23.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 18.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "I centrum, Folkets park, på Domnarvsvallen och några torg krävs alltid tillstånd.",
+        "Alltid förbjudet på kyrkogårdar och vid sjukhus.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Borlänges ordningsföreskrifter (pdf)",
+          "url": "https://www.borlange.se/download/18.20aacbc18f164239df2a270/1715598839714/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20inom%20Borl%C3%A4nge%20kommun%202024-04-23.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Borlänges ordningsföreskrifter (pdf)",
+          "url": "https://www.borlange.se/download/18.20aacbc18f164239df2a270/1715598839714/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20inom%20Borl%C3%A4nge%20kommun%202024-04-23.pdf"
+        }
+      ]
+    }
+  }
+}

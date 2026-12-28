@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ekerö.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Ekerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ekero.se/download/18.14996cea17a75d9ebf616a85/1749817531908/KFS%2011_3%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Eker%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Ekerö centrum och på Drottningholm.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Kartor finns i bilaga 1 och 4.",
+        "Förbudet gäller också idrottsplatser, skolor, förskolor och kommunens badplatser.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Ekerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ekero.se/download/18.14996cea17a75d9ebf616a85/1749817531908/KFS%2011_3%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Eker%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser 15 maj–15 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Ekerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ekero.se/download/18.14996cea17a75d9ebf616a85/1749817531908/KFS%2011_3%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Eker%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 23.00 till 01.30 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Ekerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ekero.se/download/18.14996cea17a75d9ebf616a85/1749817531908/KFS%2011_3%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Eker%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på särskilt anordnade områden.",
+        "Camping är förbjuden på badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Ekerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ekero.se/download/18.14996cea17a75d9ebf616a85/1749817531908/KFS%2011_3%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Eker%C3%B6%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

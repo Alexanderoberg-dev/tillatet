@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Bräcke.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Bräckes ordningsföreskrifter (pdf)",
+          "url": "https://www.bracke.se/download/18.2bed32d019a7ba0d70439a9f/1764672630107/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Bräcke.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller också stationsområdet och Bräcke Lekland.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Bräckes ordningsföreskrifter (pdf)",
+          "url": "https://www.bracke.se/download/18.2bed32d019a7ba0d70439a9f/1764672630107/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja",
+      "kort": "Ja, om du har kontroll över hunden.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter har inget allmänt koppeltvång.",
+        "I naturen ska hunden hållas så att den inte stör vilda djur 1 mars–20 augusti. Naturreservat kan ha koppeltvång."
+      ],
+      "kallor": [
+        {
+          "namn": "Bräckes ordningsföreskrifter (pdf)",
+          "url": "https://www.bracke.se/download/18.2bed32d019a7ba0d70439a9f/1764672630107/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Bräckes ordningsföreskrifter (pdf)",
+          "url": "https://www.bracke.se/download/18.2bed32d019a7ba0d70439a9f/1764672630107/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Bräckes ordningsföreskrifter (pdf)",
+          "url": "https://www.bracke.se/download/18.2bed32d019a7ba0d70439a9f/1764672630107/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

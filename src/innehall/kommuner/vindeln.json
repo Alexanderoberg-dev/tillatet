@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vindeln.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Vindelns ordningsföreskrifter (pdf)",
+          "url": "https://www.vindeln.se/download/18.5c1f318317a0e4516a21f94/1625033014445/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%202007.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på några platser i Vindeln.",
+      "villkor": [
+        "Sprit, vin, starköl och folköl är förbjudet i Kommunalhusparken, Ökbäcksparken och vid buss- och järnvägsstationen.",
+        "Förbudet gäller också precis intill offentliga nöjestillställningar.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Vindelns ordningsföreskrifter (pdf)",
+          "url": "https://www.vindeln.se/download/18.5c1f318317a0e4516a21f94/1625033014445/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%202007.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på campingplatser, skidspår och motionsslingor, i parker och skidbackar och vid torghandel och evenemang.",
+        "Hundar får inte vara på badplatser, begravningsplatser och i lekparker.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Vindelns ordningsföreskrifter (pdf)",
+          "url": "https://www.vindeln.se/download/18.5c1f318317a0e4516a21f94/1625033014445/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%202007.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Vindelns ordningsföreskrifter (pdf)",
+          "url": "https://www.vindeln.se/download/18.5c1f318317a0e4516a21f94/1625033014445/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%202007.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du behöver kommunens godkännande."
+      ],
+      "kallor": [
+        {
+          "namn": "Vindelns ordningsföreskrifter (pdf)",
+          "url": "https://www.vindeln.se/download/18.5c1f318317a0e4516a21f94/1625033014445/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%202007.pdf"
+        }
+      ]
+    }
+  }
+}

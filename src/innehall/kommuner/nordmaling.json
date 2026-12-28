@@ -1,0 +1,80 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nordmaling.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordmalings ordningsföreskrifter (pdf)",
+          "url": "https://nordmaling.se/download/18.475be63c1797613112670f/1622193646612/ALLM%C3%84NNA%20LOKALA%20ORDNINGSF%C3%96RESKRIFTER.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Nordmaling.",
+      "villkor": [
+        "Även folköl är förbjudet där.",
+        "Alkohol är också förbjudet precis intill offentliga nöjestillställningar.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordmalings ordningsföreskrifter (pdf)",
+          "url": "https://nordmaling.se/download/18.475be63c1797613112670f/1622193646612/ALLM%C3%84NNA%20LOKALA%20ORDNINGSF%C3%96RESKRIFTER.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på kommunens motionsspår hela året.",
+        "15 maj–15 september gäller koppel också i centrum och på de platser som står i 3 §.",
+        "Hundar får inte vara på begravningsplatser, badplatser och skidspår om inget annat är skyltat.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordmalings ordningsföreskrifter (pdf)",
+          "url": "https://nordmaling.se/download/18.475be63c1797613112670f/1622193646612/ALLM%C3%84NNA%20LOKALA%20ORDNINGSF%C3%96RESKRIFTER.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig i tätbebyggt område.",
+      "villkor": [
+        "Utanför tätorterna är det tillåtet på påskafton, valborgsmässoafton och nyårsafton.",
+        "Andra tider krävs polisens tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordmalings ordningsföreskrifter (pdf)",
+          "url": "https://nordmaling.se/download/18.475be63c1797613112670f/1622193646612/ALLM%C3%84NNA%20LOKALA%20ORDNINGSF%C3%96RESKRIFTER.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "Camping är också förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordmalings ordningsföreskrifter (pdf)",
+          "url": "https://nordmaling.se/download/18.475be63c1797613112670f/1622193646612/ALLM%C3%84NNA%20LOKALA%20ORDNINGSF%C3%96RESKRIFTER.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hammarö.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Hammarös ordningsföreskrifter (pdf)",
+          "url": "https://hammaro.se/download/18.950325c198caefa6295165/1756110373796/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Hammar%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och vid idrottsplatser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller också Lillängstorget, Mörmo IP, Lunnevi IP, ishallen, Mörmohallen och Hammarhallarna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Hammarös ordningsföreskrifter (pdf)",
+          "url": "https://hammaro.se/download/18.950325c198caefa6295165/1756110373796/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Hammar%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på badplatser, och hundar får inte bada där.",
+        "Hundar får inte vara på begravningsplatser och kyrkogårdar.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Hammarös ordningsföreskrifter (pdf)",
+          "url": "https://hammaro.se/download/18.950325c198caefa6295165/1756110373796/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Hammar%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära två vårdboenden.",
+      "villkor": [
+        "Förbudet gäller inom 200 meter från Björkhagsgården och Djupängen.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Hammarös ordningsföreskrifter (pdf)",
+          "url": "https://hammaro.se/download/18.950325c198caefa6295165/1756110373796/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Hammar%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Hammarös ordningsföreskrifter (pdf)",
+          "url": "https://hammaro.se/download/18.950325c198caefa6295165/1756110373796/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Hammar%C3%B6%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

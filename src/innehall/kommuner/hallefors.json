@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hällefors.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Hällefors ordningsföreskrifter (pdf)",
+          "url": "https://www.hellefors.se/download/18.598dea8817ce9bd7e57d2b6/1636713958424/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A4llefors%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna. Även folköl omfattas. Områdena står i föreskrifternas bilaga.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Hällefors ordningsföreskrifter (pdf)",
+          "url": "https://www.hellefors.se/download/18.598dea8817ce9bd7e57d2b6/1636713958424/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A4llefors%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Hällefors ordningsföreskrifter (pdf)",
+          "url": "https://www.hellefors.se/download/18.598dea8817ce9bd7e57d2b6/1636713958424/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A4llefors%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på valborgsmässoafton 19–23 och nyårsafton 21–01.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Inom 200 meter från sjukhem, begravningsplatser och kyrkogårdar krävs alltid tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Hällefors ordningsföreskrifter (pdf)",
+          "url": "https://www.hellefors.se/download/18.598dea8817ce9bd7e57d2b6/1636713958424/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A4llefors%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara enligt allemansrätten.",
+      "villkor": [
+        "Du får tälta enstaka nätter i naturen, men inte på offentlig plats, i industriområden eller i områden för annan rekreation.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Hällefors ordningsföreskrifter (pdf)",
+          "url": "https://www.hellefors.se/download/18.598dea8817ce9bd7e57d2b6/1636713958424/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A4llefors%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

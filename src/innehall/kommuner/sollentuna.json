@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "nej",
+      "kort": "Nej, bara på platser som är iordningställda för grillning.",
+      "villkor": [
+        "Regeln gäller på offentliga platser, även i parker."
+      ],
+      "kallor": [
+        {
+          "namn": "Sollentunas ordningsföreskrifter (pdf)",
+          "url": "https://www.sollentuna.se/globalassets/kommun-och-politik/sa-styrs-sollentuna/sollentuna-forfattningssamling-sfs/lokala-ordningsforeskrifter/allmanna-lokala-ordningsforeskrifter-for-sollentuna-kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte vid stationer, torg och centrum.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller bland annat Sollentuna centrum, Häggvik, Edsberg och Norrviken. Kartorna börjar med 6.1.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Sollentunas ordningsföreskrifter (pdf)",
+          "url": "https://www.sollentuna.se/globalassets/kommun-och-politik/sa-styrs-sollentuna/sollentuna-forfattningssamling-sfs/lokala-ordningsforeskrifter/allmanna-lokala-ordningsforeskrifter-for-sollentuna-kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på motionsspår, lekplatser, bollplaner och badplatser.",
+        "Hundar får inte vara på Rösjöbadet, i Sollentuna centrum eller i skidspår.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Sollentunas ordningsföreskrifter (pdf)",
+          "url": "https://www.sollentuna.se/globalassets/kommun-och-politik/sa-styrs-sollentuna/sollentuna-forfattningssamling-sfs/lokala-ordningsforeskrifter/allmanna-lokala-ordningsforeskrifter-for-sollentuna-kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 23.00 till 01.30 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet inom 200 meter från bland annat sjukhuset, Sollentuna centrum, polisstationen och Malmparken.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Sollentunas ordningsföreskrifter (pdf)",
+          "url": "https://www.sollentuna.se/globalassets/kommun-och-politik/sa-styrs-sollentuna/sollentuna-forfattningssamling-sfs/lokala-ordningsforeskrifter/allmanna-lokala-ordningsforeskrifter-for-sollentuna-kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Sollentunas ordningsföreskrifter (pdf)",
+          "url": "https://www.sollentuna.se/globalassets/kommun-och-politik/sa-styrs-sollentuna/sollentuna-forfattningssamling-sfs/lokala-ordningsforeskrifter/allmanna-lokala-ordningsforeskrifter-for-sollentuna-kommun.pdf"
+        }
+      ]
+    }
+  }
+}

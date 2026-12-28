@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Karlsborg.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlsborgs ordningsföreskrifter (pdf)",
+          "url": "https://www.karlsborg.se/globalassets/documents/politiskt-beslutade-styrdokument/bygga-bo-och-miljo/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna. Även folköl omfattas.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlsborgs ordningsföreskrifter (pdf)",
+          "url": "https://www.karlsborg.se/globalassets/documents/politiskt-beslutade-styrdokument/bygga-bo-och-miljo/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar är tillåtna på kommunens badplatser, men i koppel och inte på bryggorna.",
+        "Skyltar visar var hunden får bada."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlsborgs ordningsföreskrifter (pdf)",
+          "url": "https://www.karlsborg.se/globalassets/documents/politiskt-beslutade-styrdokument/bygga-bo-och-miljo/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton och nyårsafton, från klockan 20.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet inom 100 meter från äldreboenden, begravningsplatser och kyrkogårdar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlsborgs ordningsföreskrifter (pdf)",
+          "url": "https://www.karlsborg.se/globalassets/documents/politiskt-beslutade-styrdokument/bygga-bo-och-miljo/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du behöver polisens tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlsborgs ordningsföreskrifter (pdf)",
+          "url": "https://www.karlsborg.se/globalassets/documents/politiskt-beslutade-styrdokument/bygga-bo-och-miljo/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "nej",
+      "kort": "Nej, bara på kommunens grillplatser.",
+      "villkor": [
+        "Kommunen har iordningställda grillplatser, bland annat på Klockargårdsängen och vid badplatserna."
+      ],
+      "kallor": [
+        {
+          "namn": "Ödeshögs ordningsföreskrifter",
+          "url": "https://www.odeshog.se/kommunochpolitik/kommunfakta/reglerochstyrandedokument/ordningsregler.4.2939d52f17dc1ece08065af4.html"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja",
+      "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
+      "villkor": [
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Ödeshögs ordningsföreskrifter",
+          "url": "https://www.odeshog.se/kommunochpolitik/kommunfakta/reglerochstyrandedokument/ordningsregler.4.2939d52f17dc1ece08065af4.html"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på lekplatser och badplatser. Fler platser med koppel står i bilaga A.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Ödeshögs ordningsföreskrifter",
+          "url": "https://www.odeshog.se/kommunochpolitik/kommunfakta/reglerochstyrandedokument/ordningsregler.4.2939d52f17dc1ece08065af4.html"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton.",
+      "villkor": [
+        "Tiden är klockan 18–24 på påskafton och valborgsmässoafton, och klockan 18–02 på nyårsafton.",
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet inom 100 meter från vårdhem och serviceboenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Ödeshögs ordningsföreskrifter",
+          "url": "https://www.odeshog.se/kommunochpolitik/kommunfakta/reglerochstyrandedokument/ordningsregler.4.2939d52f17dc1ece08065af4.html"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på kommunens mark i tätorterna.",
+        "Förbudet gäller också idrottsanläggningar, badplatser och begravningsplatser.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Ödeshögs ordningsföreskrifter",
+          "url": "https://www.odeshog.se/kommunochpolitik/kommunfakta/reglerochstyrandedokument/ordningsregler.4.2939d52f17dc1ece08065af4.html"
+        }
+      ]
+    }
+  }
+}

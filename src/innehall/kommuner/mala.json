@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Malå.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Malås ordningsföreskrifter (pdf)",
+          "url": "https://www.mala.se/media/b3ujjbsn/lokala-ordningsforeskrifter-kf-161024-1.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom det markerade området.",
+      "villkor": [
+        "Även folköl är förbjudet där. Kartan finns i bilaga 2.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Malås ordningsföreskrifter (pdf)",
+          "url": "https://www.mala.se/media/b3ujjbsn/lokala-ordningsforeskrifter-kf-161024-1.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på kommunens motionsspår.",
+        "Hundar får inte vara på begravningsplatser och kommunens lekplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Malås ordningsföreskrifter (pdf)",
+          "url": "https://www.mala.se/media/b3ujjbsn/lokala-ordningsforeskrifter-kf-161024-1.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Malås ordningsföreskrifter (pdf)",
+          "url": "https://www.mala.se/media/b3ujjbsn/lokala-ordningsforeskrifter-kf-161024-1.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara enligt allemansrätten.",
+      "villkor": [
+        "All annan camping måste ske på kommunens campingplatser.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Malås ordningsföreskrifter (pdf)",
+          "url": "https://www.mala.se/media/b3ujjbsn/lokala-ordningsforeskrifter-kf-161024-1.pdf"
+        }
+      ]
+    }
+  }
+}

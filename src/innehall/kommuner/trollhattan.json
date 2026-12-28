@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Trollhättan.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Trollhättans ordningsföreskrifter (pdf)",
+          "url": "https://www.trollhattan.se/File/Download?contentRef=204693"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Trollhättan och på några andra platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller också Kanalöarna, Hjulkvarnelund, Innovatumområdet, Vårvik, Överby och några begravningsplatser. Kartor finns i bilaga 2 och 3.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Trollhättans ordningsföreskrifter (pdf)",
+          "url": "https://www.trollhattan.se/File/Download?contentRef=204693"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller i centrum, vid Kronogårdstorg, Granngården och Sylte center, på begravningsplatser, på anläggningar för lek och idrott och på stadens badplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Trollhättans ordningsföreskrifter (pdf)",
+          "url": "https://www.trollhattan.se/File/Download?contentRef=204693"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 15.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiderna gäller i Trollhättan, Sjuntorp, Upphärad, Åsaka, Velanda och Norra Björke.",
+        "Inom 200 meter från lasarettet och äldreboenden krävs alltid tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Trollhättans ordningsföreskrifter (pdf)",
+          "url": "https://www.trollhattan.se/File/Download?contentRef=204693"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, bara på iordningställda platser.",
+      "villkor": [
+        "Husbilar får också stå på särskilt anvisad plats."
+      ],
+      "kallor": [
+        {
+          "namn": "Trollhättans ordningsföreskrifter (pdf)",
+          "url": "https://www.trollhattan.se/File/Download?contentRef=204693"
+        }
+      ]
+    }
+  }
+}

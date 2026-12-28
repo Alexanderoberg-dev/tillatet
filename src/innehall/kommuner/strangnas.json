@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Strängnäs.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Strängnäs ordningsföreskrifter (pdf)",
+          "url": "https://www.strangnas.se/download/18.309cecf919752f11e6d19962/1749650414033/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Str%C3%A4ngn%C3%A4s%20kommun,%20med%20bilagor.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på vissa andra platser.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Förbudet gäller också skolor, idrottsplatser, lekplatser, badplatser, resecentrum och Läggesta station. Kartor finns i bilaga 3.",
+        "I maj–september får du dricka öl och vin klockan 11–13 och 17–22 inom de områden som visas i bilaga 3.1 och 3.2.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Strängnäs ordningsföreskrifter (pdf)",
+          "url": "https://www.strangnas.se/download/18.309cecf919752f11e6d19962/1749650414033/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Str%C3%A4ngn%C3%A4s%20kommun,%20med%20bilagor.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på motionsspår och begravningsplatser.",
+        "Hundar får inte vara på badplatser 15 maj–15 september.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Strängnäs ordningsföreskrifter (pdf)",
+          "url": "https://www.strangnas.se/download/18.309cecf919752f11e6d19962/1749650414033/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Str%C3%A4ngn%C3%A4s%20kommun,%20med%20bilagor.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på valborgsmässoafton och nyårsafton, från klockan 20.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiden gäller i områden med sammanhållen bebyggelse.",
+        "Alltid förbjudet i de äldsta delarna av Strängnäs och Mariefred. Inom 200 meter från vårdboenden krävs alltid tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Strängnäs ordningsföreskrifter (pdf)",
+          "url": "https://www.strangnas.se/download/18.309cecf919752f11e6d19962/1749650414033/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Str%C3%A4ngn%C3%A4s%20kommun,%20med%20bilagor.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Strängnäs ordningsföreskrifter (pdf)",
+          "url": "https://www.strangnas.se/download/18.309cecf919752f11e6d19962/1749650414033/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Str%C3%A4ngn%C3%A4s%20kommun,%20med%20bilagor.pdf"
+        }
+      ]
+    }
+  }
+}

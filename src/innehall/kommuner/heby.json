@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Heby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Hebys ordningsföreskrifter (pdf)",
+          "url": "https://www.heby.se/download/18.22db72cd186a1c6dd122b9e5/1794556044990/HebyFS%202021_23%20Allm%C3%A4n%20lokal%20ordningsstadga%20f%C3%B6r%20Heby%20kommun%20uppdaterad%20med%20L%C3%A4nsstyrelsens%20upph%C3%A4velser.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Heby och på många andra platser.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller bland annat i Östervåla, vid Morgongåva station, i Sågparken i Tärnsjö och på sju badplatser och idrottsplatser.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Hebys ordningsföreskrifter (pdf)",
+          "url": "https://www.heby.se/download/18.22db72cd186a1c6dd122b9e5/1794556044990/HebyFS%202021_23%20Allm%C3%A4n%20lokal%20ordningsstadga%20f%C3%B6r%20Heby%20kommun%20uppdaterad%20med%20L%C3%A4nsstyrelsens%20upph%C3%A4velser.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Hebys ordningsföreskrifter (pdf)",
+          "url": "https://www.heby.se/download/18.22db72cd186a1c6dd122b9e5/1794556044990/HebyFS%202021_23%20Allm%C3%A4n%20lokal%20ordningsstadga%20f%C3%B6r%20Heby%20kommun%20uppdaterad%20med%20L%C3%A4nsstyrelsens%20upph%C3%A4velser.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Hebys ordningsföreskrifter (pdf)",
+          "url": "https://www.heby.se/download/18.22db72cd186a1c6dd122b9e5/1794556044990/HebyFS%202021_23%20Allm%C3%A4n%20lokal%20ordningsstadga%20f%C3%B6r%20Heby%20kommun%20uppdaterad%20med%20L%C3%A4nsstyrelsens%20upph%C3%A4velser.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Hebys ordningsföreskrifter (pdf)",
+          "url": "https://www.heby.se/download/18.22db72cd186a1c6dd122b9e5/1794556044990/HebyFS%202021_23%20Allm%C3%A4n%20lokal%20ordningsstadga%20f%C3%B6r%20Heby%20kommun%20uppdaterad%20med%20L%C3%A4nsstyrelsens%20upph%C3%A4velser.pdf"
+        }
+      ]
+    }
+  }
+}

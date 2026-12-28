@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Färgelanda.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Färgelandas ordningsföreskrifter (pdf)",
+          "url": "https://fargelanda.se/media/3viguzzr/allmanna-lokala-ordningsforeskrifter-for-fargelanda-kommun-2022.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Färgelanda och Högsäter.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller också begravningsplatser. Områdets gator står i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Färgelandas ordningsföreskrifter (pdf)",
+          "url": "https://fargelanda.se/media/3viguzzr/allmanna-lokala-ordningsforeskrifter-for-fargelanda-kommun-2022.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på lekplatser, badplatser, motionsspår och vid torghandel.",
+        "Hundar får inte rastas på begravningsplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Färgelandas ordningsföreskrifter (pdf)",
+          "url": "https://fargelanda.se/media/3viguzzr/allmanna-lokala-ordningsforeskrifter-for-fargelanda-kommun-2022.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte nära hus och kyrkogårdar i tätorterna.",
+      "villkor": [
+        "Inom 25 meter från bostadshus i tätort krävs polisens tillstånd, utom på påskafton klockan 18–24 och nyårsafton klockan 18.00–01.00.",
+        "Inom 150 meter från äldreboenden, begravningsplatser och kyrkogårdar krävs alltid tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Färgelandas ordningsföreskrifter (pdf)",
+          "url": "https://fargelanda.se/media/3viguzzr/allmanna-lokala-ordningsforeskrifter-for-fargelanda-kommun-2022.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på platser som kommunen har upplåtit för det."
+      ],
+      "kallor": [
+        {
+          "namn": "Färgelandas ordningsföreskrifter (pdf)",
+          "url": "https://fargelanda.se/media/3viguzzr/allmanna-lokala-ordningsforeskrifter-for-fargelanda-kommun-2022.pdf"
+        }
+      ]
+    }
+  }
+}

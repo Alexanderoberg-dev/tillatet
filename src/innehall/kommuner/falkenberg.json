@@ -1,0 +1,82 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Falkenberg.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Falkenbergs ordningsföreskrifter (pdf)",
+          "url": "https://kommun.falkenberg.se/media/evolution/1c8ac2ec-71a9-4070-b3c5-1e98ba13cfbe/69ff86e7-8b0e-4852-9c89-75fd5df779e0.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom vissa områden.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna inom områdena på kartan i bilaga 2:1.",
+        "Vecka 28, 29 och 30 gäller förbudet ett större område. Det visas i bilaga 2:2."
+      ],
+      "kallor": [
+        {
+          "namn": "Falkenbergs ordningsföreskrifter (pdf)",
+          "url": "https://kommun.falkenberg.se/media/evolution/1c8ac2ec-71a9-4070-b3c5-1e98ba13cfbe/69ff86e7-8b0e-4852-9c89-75fd5df779e0.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller i parker, på idrottsplatser, kyrkogårdar och elljusspår, vid torghandel och på Vallarna och Slätten.",
+        "Hundar får inte vara på stränder och badplatser 15 maj–15 september, utom i hundbadzonerna. Där gäller koppel.",
+        "Hundar får inte vara på lekplatser, eller i Badhusparken och Rosariet mer än för att passera.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Falkenbergs ordningsföreskrifter (pdf)",
+          "url": "https://kommun.falkenberg.se/media/evolution/1c8ac2ec-71a9-4070-b3c5-1e98ba13cfbe/69ff86e7-8b0e-4852-9c89-75fd5df779e0.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i bebyggda områden utan polisens tillstånd.",
+      "villkor": [
+        "Tillstånd krävs där för alla fyrverkerier med 18-årsgräns. Det finns inget undantag för nyårsafton.",
+        "Alltid förbjudet inom 200 meter från Vårdcentralen Falkenberg och tio äldreboenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Falkenbergs ordningsföreskrifter (pdf)",
+          "url": "https://kommun.falkenberg.se/media/evolution/1c8ac2ec-71a9-4070-b3c5-1e98ba13cfbe/69ff86e7-8b0e-4852-9c89-75fd5df779e0.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats eller på stränderna. Du får bara campa på anvisade platser.",
+      "villkor": [
+        "I vissa områden gäller förbudet hela året, i andra 15 maj–15 september. Kartor finns i bilaga 7.",
+        "Det gäller tält, bil, husvagn, husbil och att sova under bar himmel."
+      ],
+      "kallor": [
+        {
+          "namn": "Falkenbergs kommun om regler på stränder",
+          "url": "https://kommun.falkenberg.se/kultur-och-fritid/idrott-motion-och-friluftsliv/strander-och-badplatser/ordningsregler-for-strander-och-insjobad"
+        },
+        {
+          "namn": "Falkenbergs ordningsföreskrifter (pdf)",
+          "url": "https://kommun.falkenberg.se/media/evolution/1c8ac2ec-71a9-4070-b3c5-1e98ba13cfbe/69ff86e7-8b0e-4852-9c89-75fd5df779e0.pdf"
+        }
+      ]
+    }
+  }
+}

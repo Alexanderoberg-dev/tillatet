@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Danderyd.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Danderyds ordningsföreskrifter (pdf)",
+          "url": "https://www.danderyd.se/globalassets/globala-filer/kommun-och-politik/forfattningssamling_ny/ordningsregler/lokala-ordningsforeskrifter-for-danderyds-kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på torgen och på vissa andra platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller Nora torg, torgen vid Mörby centrum, Stocksunds torg, Djursholms torg och de områden som står i 3 §.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Danderyds ordningsföreskrifter (pdf)",
+          "url": "https://www.danderyd.se/globalassets/globala-filer/kommun-och-politik/forfattningssamling_ny/ordningsregler/lokala-ordningsforeskrifter-for-danderyds-kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på motionsspår och ridspår.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Danderyds ordningsföreskrifter (pdf)",
+          "url": "https://www.danderyd.se/globalassets/globala-filer/kommun-och-politik/forfattningssamling_ny/ordningsregler/lokala-ordningsforeskrifter-for-danderyds-kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på valborgsmässoafton och nyårsafton, från klockan 16.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet inom 200 meter från Danderyds sjukhus, Mörby centrum och flera äldreboenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Danderyds ordningsföreskrifter (pdf)",
+          "url": "https://www.danderyd.se/globalassets/globala-filer/kommun-och-politik/forfattningssamling_ny/ordningsregler/lokala-ordningsforeskrifter-for-danderyds-kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Danderyds ordningsföreskrifter (pdf)",
+          "url": "https://www.danderyd.se/globalassets/globala-filer/kommun-och-politik/forfattningssamling_ny/ordningsregler/lokala-ordningsforeskrifter-for-danderyds-kommun.pdf"
+        }
+      ]
+    }
+  }
+}

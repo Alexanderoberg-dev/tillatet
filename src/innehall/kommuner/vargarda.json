@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vårgårda.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Vårgårdas ordningsföreskrifter (pdf)",
+          "url": "https://www.vargarda.se/download/18.5d8782c5187124ebe7456db/1685619789797/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A5rg%C3%A5rda%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Vårgårda.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller bland annat Parkgatan med Järnvägsparken, Folkets Park, Kungsgatan, Drottninggatan, Centrumhuset och Murartorget.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Vårgårdas ordningsföreskrifter (pdf)",
+          "url": "https://www.vargarda.se/download/18.5d8782c5187124ebe7456db/1685619789797/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A5rg%C3%A5rda%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på begravningsplatser och lekplatser.",
+        "Hundar får inte vara på badplatser 15 april–30 september.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Vårgårdas ordningsföreskrifter (pdf)",
+          "url": "https://www.vargarda.se/download/18.5d8782c5187124ebe7456db/1685619789797/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A5rg%C3%A5rda%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 17.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiderna gäller på offentlig plats.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Vårgårdas ordningsföreskrifter (pdf)",
+          "url": "https://www.vargarda.se/download/18.5d8782c5187124ebe7456db/1685619789797/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A5rg%C3%A5rda%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Vårgårdas ordningsföreskrifter (pdf)",
+          "url": "https://www.vargarda.se/download/18.5d8782c5187124ebe7456db/1685619789797/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A5rg%C3%A5rda%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Fagersta.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Fagerstas ordningsföreskrifter (pdf)",
+          "url": "https://fagersta.se/download/18.7f0158e4176840aa3311b7dd/1608706077941/Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Fagersta och Västanfors.",
+      "villkor": [
+        "Även folköl är förbjudet där. Gatorna står i 11 § i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Fagerstas ordningsföreskrifter (pdf)",
+          "url": "https://fagersta.se/download/18.7f0158e4176840aa3311b7dd/1608706077941/Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller på all offentlig plats."
+      ],
+      "kallor": [
+        {
+          "namn": "Fagerstas ordningsföreskrifter (pdf)",
+          "url": "https://fagersta.se/download/18.7f0158e4176840aa3311b7dd/1608706077941/Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton 22–02 och påskafton och valborg 20–24.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Fagerstas ordningsföreskrifter (pdf)",
+          "url": "https://fagersta.se/download/18.7f0158e4176840aa3311b7dd/1608706077941/Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Fagerstas ordningsföreskrifter (pdf)",
+          "url": "https://fagersta.se/download/18.7f0158e4176840aa3311b7dd/1608706077941/Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

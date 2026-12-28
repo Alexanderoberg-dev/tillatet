@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Värnamo.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Värnamos ordningsföreskrifter (pdf)",
+          "url": "https://evodokweb2.varnamo.se/api/download/b5f31a88-0156-47c6-9c45-124401ae7ceb/e464ba79-096a-4616-bb05-7860bfd4fad3"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Värnamo.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Kartan finns i bilaga 1.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Värnamos ordningsföreskrifter (pdf)",
+          "url": "https://evodokweb2.varnamo.se/api/download/b5f31a88-0156-47c6-9c45-124401ae7ceb/e464ba79-096a-4616-bb05-7860bfd4fad3"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Värnamo.",
+      "villkor": [
+        "Koppel gäller också på begravningsplatser.",
+        "På badplatser gäller koppel 15 maj–31 augusti, och då får hundar inte bada där.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Värnamos ordningsföreskrifter (pdf)",
+          "url": "https://evodokweb2.varnamo.se/api/download/b5f31a88-0156-47c6-9c45-124401ae7ceb/e464ba79-096a-4616-bb05-7860bfd4fad3"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Värnamo.",
+      "villkor": [
+        "I centrum krävs polisens tillstånd. Vid sjukhuset är det alltid förbjudet.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Värnamos ordningsföreskrifter (pdf)",
+          "url": "https://evodokweb2.varnamo.se/api/download/b5f31a88-0156-47c6-9c45-124401ae7ceb/e464ba79-096a-4616-bb05-7860bfd4fad3"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på kommunens badplatser.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Värnamos ordningsföreskrifter (pdf)",
+          "url": "https://evodokweb2.varnamo.se/api/download/b5f31a88-0156-47c6-9c45-124401ae7ceb/e464ba79-096a-4616-bb05-7860bfd4fad3"
+        }
+      ]
+    }
+  }
+}

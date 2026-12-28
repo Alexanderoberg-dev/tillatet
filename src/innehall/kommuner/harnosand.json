@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Härnösand.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Härnösands ordningsföreskrifter (pdf)",
+          "url": "https://harnosand.se/download/18.580e43d7163221b2781b6d84/1602671300354/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20H%C3%A4rn%C3%B6sands%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Härnösand.",
+      "villkor": [
+        "Förbudet gäller bland annat Mellanholmen och Stadsparken. Kartan finns i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Härnösands ordningsföreskrifter (pdf)",
+          "url": "https://harnosand.se/download/18.580e43d7163221b2781b6d84/1602671300354/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20H%C3%A4rn%C3%B6sands%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Kommunens hundrastplatser är undantagna.",
+        "Hundar får inte rastas på begravningsplatser och kyrkogårdar.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Härnösands ordningsföreskrifter (pdf)",
+          "url": "https://harnosand.se/download/18.580e43d7163221b2781b6d84/1602671300354/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20H%C3%A4rn%C3%B6sands%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Smällare och bomber är alltid förbjudna i Härnösands tätort.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Härnösands ordningsföreskrifter (pdf)",
+          "url": "https://harnosand.se/download/18.580e43d7163221b2781b6d84/1602671300354/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20H%C3%A4rn%C3%B6sands%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Härnösands ordningsföreskrifter (pdf)",
+          "url": "https://harnosand.se/download/18.580e43d7163221b2781b6d84/1602671300354/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20H%C3%A4rn%C3%B6sands%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

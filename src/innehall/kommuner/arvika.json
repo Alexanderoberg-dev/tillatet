@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Arvika.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Arvikas ordningsföreskrifter",
+          "url": "https://www.arvika.se/kommunochpolitik/planerochstyrandedokument/forfattningssamling/bestammelser/ordningsforeskrifter.2482.html"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom det markerade området.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Området visas i bilaga 3.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Arvikas ordningsföreskrifter",
+          "url": "https://www.arvika.se/kommunochpolitik/planerochstyrandedokument/forfattningssamling/bestammelser/ordningsforeskrifter.2482.html"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg och i parker.",
+      "villkor": [
+        "Koppel gäller också på lekplatser och motionsspåren Vik, Prästängen, Styckåsen och Ingestrand.",
+        "Hundar får inte vara på kommunens badplatser 1 maj–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Arvikas ordningsföreskrifter",
+          "url": "https://www.arvika.se/kommunochpolitik/planerochstyrandedokument/forfattningssamling/bestammelser/ordningsforeskrifter.2482.html"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Arvika centrum och nära vilthägn.",
+      "villkor": [
+        "Där krävs polisens tillstånd. Kartan finns i bilaga 7.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Arvikas ordningsföreskrifter",
+          "url": "https://www.arvika.se/kommunochpolitik/planerochstyrandedokument/forfattningssamling/bestammelser/ordningsforeskrifter.2482.html"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom det markerade området.",
+      "villkor": [
+        "Området visas i bilaga 4 till föreskrifterna.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Arvikas ordningsföreskrifter",
+          "url": "https://www.arvika.se/kommunochpolitik/planerochstyrandedokument/forfattningssamling/bestammelser/ordningsforeskrifter.2482.html"
+        }
+      ]
+    }
+  }
+}

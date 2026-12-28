@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kalix.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Kalix ordningsföreskrifter (pdf)",
+          "url": "https://www.kalix.se/globalassets/politik-och-styrning/kommunstyrelsen/ny-katalog/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Kalix och Töre.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Gatorna står i föreskrifterna. Fler platser kan finnas där.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Kalix ordningsföreskrifter (pdf)",
+          "url": "https://www.kalix.se/globalassets/politik-och-styrning/kommunstyrelsen/ny-katalog/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på de offentliga platser som står i 3 § i föreskrifterna.",
+        "Hundar får inte vara på begravningsplatser, lekplatser och badplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Kalix ordningsföreskrifter (pdf)",
+          "url": "https://www.kalix.se/globalassets/politik-och-styrning/kommunstyrelsen/ny-katalog/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa offentliga platser.",
+      "villkor": [
+        "På platserna i 3 § krävs polisens tillstånd året runt.",
+        "Alltid förbjudet inom 200 meter från sjukhuset och vård- och omsorgsboenden.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Kalix ordningsföreskrifter (pdf)",
+          "url": "https://www.kalix.se/globalassets/politik-och-styrning/kommunstyrelsen/ny-katalog/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Kalix ordningsföreskrifter (pdf)",
+          "url": "https://www.kalix.se/globalassets/politik-och-styrning/kommunstyrelsen/ny-katalog/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

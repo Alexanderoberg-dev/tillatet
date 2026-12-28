@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Högsby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Högsbys ordningsföreskrifter (pdf)",
+          "url": "https://hogsby.se/wp-content/uploads/Lokala_ordningsfoereskrifter_40523.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte runt Tegelbruket i Högsby.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet inom cirka 200 meter från Tegelbruket.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Högsbys ordningsföreskrifter (pdf)",
+          "url": "https://hogsby.se/wp-content/uploads/Lokala_ordningsfoereskrifter_40523.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i samhällena.",
+      "villkor": [
+        "I Högsby, Berga, Fågelfors, Ruda och Fagerhult gäller koppel på gator, torg, gångbanor, lekplatser, skolgårdar och grönområden.",
+        "Hundar får inte vara på begravningsplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Högsbys ordningsföreskrifter (pdf)",
+          "url": "https://hogsby.se/wp-content/uploads/Lokala_ordningsfoereskrifter_40523.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, fram till klockan 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Högsbys ordningsföreskrifter (pdf)",
+          "url": "https://hogsby.se/wp-content/uploads/Lokala_ordningsfoereskrifter_40523.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Högsbys ordningsföreskrifter (pdf)",
+          "url": "https://hogsby.se/wp-content/uploads/Lokala_ordningsfoereskrifter_40523.pdf"
+        }
+      ]
+    }
+  }
+}

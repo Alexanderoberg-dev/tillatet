@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Lindesberg.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Lindesbergs ordningsföreskrifter (pdf)",
+          "url": "https://www.lindesberg.se/download/18.7fd2599f15f7bce516c2896/1555319550848/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Lindesberg och Frövi.",
+      "villkor": [
+        "Även öl är förbjudet där. Kartor finns i bilaga 2 och 3.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Lindesbergs ordningsföreskrifter (pdf)",
+          "url": "https://www.lindesberg.se/download/18.7fd2599f15f7bce516c2896/1555319550848/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på allmänna badplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Lindesbergs ordningsföreskrifter (pdf)",
+          "url": "https://www.lindesberg.se/download/18.7fd2599f15f7bce516c2896/1555319550848/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 18.00 till 02.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Smällare och bomber är alltid förbjudna i tätorten.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Lindesbergs ordningsföreskrifter (pdf)",
+          "url": "https://www.lindesberg.se/download/18.7fd2599f15f7bce516c2896/1555319550848/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
+        "Där behöver du polisens tillstånd.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Lindesbergs ordningsföreskrifter (pdf)",
+          "url": "https://www.lindesberg.se/download/18.7fd2599f15f7bce516c2896/1555319550848/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

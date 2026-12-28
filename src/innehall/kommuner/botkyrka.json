@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Botkyrka.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Botkyrkas ordningsföreskrifter (pdf)",
+          "url": "https://www.botkyrka.se/download/18.64f428a2196867af55611dd/1746026145751/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Botkyrka%20kommun.PDF"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Kartan finns i bilaga 1.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Botkyrkas ordningsföreskrifter (pdf)",
+          "url": "https://www.botkyrka.se/download/18.64f428a2196867af55611dd/1746026145751/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Botkyrka%20kommun.PDF"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätbebyggda områden.",
+      "villkor": [
+        "Koppel gäller också i parker och på torg, skolgårdar, idrottsplatser, motionsspår, lekplatser och badplatser.",
+        "Hundar får inte vara i vattnet, på sanden eller på bryggor vid badplatser, utom på hundbad.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Botkyrkas ordningsföreskrifter (pdf)",
+          "url": "https://www.botkyrka.se/download/18.64f428a2196867af55611dd/1746026145751/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Botkyrka%20kommun.PDF"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
+      "villkor": [
+        "Där krävs polisens tillstånd året runt, även på nyårsafton. Kartan finns i bilaga 2.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Botkyrkas ordningsföreskrifter (pdf)",
+          "url": "https://www.botkyrka.se/download/18.64f428a2196867af55611dd/1746026145751/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Botkyrka%20kommun.PDF"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden i parker, naturområden och på badplatser på offentlig plats.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Botkyrkas ordningsföreskrifter (pdf)",
+          "url": "https://www.botkyrka.se/download/18.64f428a2196867af55611dd/1746026145751/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Botkyrka%20kommun.PDF"
+        }
+      ]
+    }
+  }
+}

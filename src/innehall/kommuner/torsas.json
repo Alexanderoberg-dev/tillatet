@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Torsås.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Torsås ordningsföreskrifter (pdf)",
+          "url": "https://www.torsas.se/wp-content/uploads/allmanna_lokala_ordningsforeskrifter_2010-1.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Torsås.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet på torget, längs Allfargatan och en del av Kalmarvägen, och på grönområdet vid Postgatan och Badhusgatan.",
+        "Förbudet gäller också skolans område och lekplatser.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Torsås ordningsföreskrifter (pdf)",
+          "url": "https://www.torsas.se/wp-content/uploads/allmanna_lokala_ordningsforeskrifter_2010-1.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på motionsslingor.",
+        "Hundar får inte vara på badstränder, lekplatser, begravningsplatser, idrottsplatser eller campingplatser, om det inte är särskilt tillåtet.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Torsås ordningsföreskrifter (pdf)",
+          "url": "https://www.torsas.se/wp-content/uploads/allmanna_lokala_ordningsforeskrifter_2010-1.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 20.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Håll minst 25 meters avstånd till bostadshus.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Torsås ordningsföreskrifter (pdf)",
+          "url": "https://www.torsas.se/wp-content/uploads/allmanna_lokala_ordningsforeskrifter_2010-1.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Torsås ordningsföreskrifter (pdf)",
+          "url": "https://www.torsas.se/wp-content/uploads/allmanna_lokala_ordningsforeskrifter_2010-1.pdf"
+        }
+      ]
+    }
+  }
+}

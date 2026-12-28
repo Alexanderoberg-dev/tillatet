@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Lerum, Floda och Gråbo.",
+      "villkor": [
+        "På offentliga platser där får du bara grilla på anvisad plats.",
+        "På idrottsplatser får du använda egen grill under ordnade former, men inte på konstgräs.",
+        "På andra platser gäller allemansrätten och aktuella eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Lerums ordningsföreskrifter (pdf)",
+          "url": "https://lerum.se/download/18.76f7f0a518bfb1743a55a6e/1700834550523/Lokal%20ordningsf%C3%B6reskrift.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Lerum, Floda och Gråbo.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Kartor finns i föreskrifternas bilaga.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Lerums ordningsföreskrifter (pdf)",
+          "url": "https://lerum.se/download/18.76f7f0a518bfb1743a55a6e/1700834550523/Lokal%20ordningsf%C3%B6reskrift.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på lekplatser, idrottsplatser och begravningsplatser och vid torghandel.",
+        "Hundar får inte vara på badplatser 1 maj–31 augusti, utom i koppel vid Hjällsnäs och på anvisad plats vid Aspen. Resten av året gäller koppel där."
+      ],
+      "kallor": [
+        {
+          "namn": "Lerums ordningsföreskrifter (pdf)",
+          "url": "https://lerum.se/download/18.76f7f0a518bfb1743a55a6e/1700834550523/Lokal%20ordningsf%C3%B6reskrift.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte utan polisens tillstånd eller godkännande.",
+      "villkor": [
+        "Alltid förbjudet på kommunens idrottsplatser.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Lerums ordningsföreskrifter (pdf)",
+          "url": "https://lerum.se/download/18.76f7f0a518bfb1743a55a6e/1700834550523/Lokal%20ordningsf%C3%B6reskrift.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Lerums ordningsföreskrifter (pdf)",
+          "url": "https://lerum.se/download/18.76f7f0a518bfb1743a55a6e/1700834550523/Lokal%20ordningsf%C3%B6reskrift.pdf"
+        }
+      ]
+    }
+  }
+}

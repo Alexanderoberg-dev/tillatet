@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tidaholm.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Tidaholms ordningsföreskrifter (pdf)",
+          "url": "https://www.tidaholm.se/download/18.1c83b21019ed479869363ba/1781733591071/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom det markerade området.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller lekplatser, parker, torg, parkeringar, idrottsplatser och badplatser på kartan i bilaga 1.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Tidaholms ordningsföreskrifter (pdf)",
+          "url": "https://www.tidaholm.se/download/18.1c83b21019ed479869363ba/1781733591071/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på motionsspår.",
+        "Hundar får inte vara på badplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Tidaholms ordningsföreskrifter (pdf)",
+          "url": "https://www.tidaholm.se/download/18.1c83b21019ed479869363ba/1781733591071/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i Tidaholms stad.",
+      "villkor": [
+        "Där krävs polisens tillstånd året runt, även på nyårsafton.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Tidaholms ordningsföreskrifter (pdf)",
+          "url": "https://www.tidaholm.se/download/18.1c83b21019ed479869363ba/1781733591071/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Tidaholms ordningsföreskrifter (pdf)",
+          "url": "https://www.tidaholm.se/download/18.1c83b21019ed479869363ba/1781733591071/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

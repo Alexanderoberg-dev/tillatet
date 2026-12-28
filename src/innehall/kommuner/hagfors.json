@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hagfors.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Hagfors ordningsföreskrifter",
+          "url": "https://www.hagfors.se/kommun-och-politik/trygg-och-saker/lokala-ordningsforeskrifter-"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Hagfors.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Kartan finns i bilaga 6.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Hagfors ordningsföreskrifter",
+          "url": "https://www.hagfors.se/kommun-och-politik/trygg-och-saker/lokala-ordningsforeskrifter-"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg och i parker.",
+      "villkor": [
+        "Koppel gäller också på lekplatser.",
+        "På badplatser gäller koppel 1 juni–31 augusti, och då får hundar inte bada där."
+      ],
+      "kallor": [
+        {
+          "namn": "Hagfors ordningsföreskrifter",
+          "url": "https://www.hagfors.se/kommun-och-politik/trygg-och-saker/lokala-ordningsforeskrifter-"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton.",
+      "villkor": [
+        "Då är bara mindre mängder tillåtna. Det gäller i Hagfors, Ekshärad, Råda, Sunnemo och Uddeholm.",
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet inom 200 meter från vårdcentralen och vårdboenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Hagfors ordningsföreskrifter",
+          "url": "https://www.hagfors.se/kommun-och-politik/trygg-och-saker/lokala-ordningsforeskrifter-"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på iordningställd campingplats."
+      ],
+      "kallor": [
+        {
+          "namn": "Hagfors ordningsföreskrifter",
+          "url": "https://www.hagfors.se/kommun-och-politik/trygg-och-saker/lokala-ordningsforeskrifter-"
+        }
+      ]
+    }
+  }
+}

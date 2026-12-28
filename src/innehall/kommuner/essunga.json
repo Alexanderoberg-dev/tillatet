@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Essunga.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Essungas ordningsföreskrifter (pdf)",
+          "url": "https://www.essunga.se/download/18.4d092e01759507d7512674/1604589311826/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Essunga%20kommun%20med%20bilaga%20(karta)%20fastst%C3%A4lld%20130527%20-%20SE.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom det markerade området.",
+      "villkor": [
+        "Området visas på kartan i föreskrifternas bilaga.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Essungas ordningsföreskrifter (pdf)",
+          "url": "https://www.essunga.se/download/18.4d092e01759507d7512674/1604589311826/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Essunga%20kommun%20med%20bilaga%20(karta)%20fastst%C3%A4lld%20130527%20-%20SE.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på motionsspår och i närheten av dem.",
+        "Hundar får inte vara på begravningsplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Essungas ordningsföreskrifter (pdf)",
+          "url": "https://www.essunga.se/download/18.4d092e01759507d7512674/1604589311826/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Essunga%20kommun%20med%20bilaga%20(karta)%20fastst%C3%A4lld%20130527%20-%20SE.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inget som smäller i tätorterna.",
+      "villkor": [
+        "Fyrverkerier som smäller eller låter störande är förbjudna inom detaljplanerat område.",
+        "Undantag gäller på påskafton, valborgsmässoafton och nyårsafton fram till klockan 01.00.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Essungas ordningsföreskrifter (pdf)",
+          "url": "https://www.essunga.se/download/18.4d092e01759507d7512674/1604589311826/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Essunga%20kommun%20med%20bilaga%20(karta)%20fastst%C3%A4lld%20130527%20-%20SE.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Essungas ordningsföreskrifter (pdf)",
+          "url": "https://www.essunga.se/download/18.4d092e01759507d7512674/1604589311826/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Essunga%20kommun%20med%20bilaga%20(karta)%20fastst%C3%A4lld%20130527%20-%20SE.pdf"
+        }
+      ]
+    }
+  }
+}

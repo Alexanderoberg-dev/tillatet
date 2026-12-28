@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Alingsås.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Alingsås ordningsföreskrifter (pdf)",
+          "url": "https://www.alingsas.se/wp-content/uploads/2021/05/Allmanna-lokala-ordningsforeskrifter-for-Alingsas-kommun-antagna-av-kommunfullmaktige-28-april-2021.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser i Alingsås.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller bland annat längs Säveån och i Nolhaga park, Alingsåsparken och Lövekulle.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Alingsås ordningsföreskrifter (pdf)",
+          "url": "https://www.alingsas.se/wp-content/uploads/2021/05/Allmanna-lokala-ordningsforeskrifter-for-Alingsas-kommun-antagna-av-kommunfullmaktige-28-april-2021.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller innanför Ringgatorna och på lekplatser och begravningsplatser.",
+        "1 april–30 september gäller koppel också i parker och på campingplatser och badplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Alingsås ordningsföreskrifter (pdf)",
+          "url": "https://www.alingsas.se/wp-content/uploads/2021/05/Allmanna-lokala-ordningsforeskrifter-for-Alingsas-kommun-antagna-av-kommunfullmaktige-28-april-2021.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i stadskärnan eller nära lasarettet.",
+      "villkor": [
+        "Förbudet gäller inom 100 meter från lasarettet.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Alingsås ordningsföreskrifter (pdf)",
+          "url": "https://www.alingsas.se/wp-content/uploads/2021/05/Allmanna-lokala-ordningsforeskrifter-for-Alingsas-kommun-antagna-av-kommunfullmaktige-28-april-2021.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Alingsås ordningsföreskrifter (pdf)",
+          "url": "https://www.alingsas.se/wp-content/uploads/2021/05/Allmanna-lokala-ordningsforeskrifter-for-Alingsas-kommun-antagna-av-kommunfullmaktige-28-april-2021.pdf"
+        }
+      ]
+    }
+  }
+}

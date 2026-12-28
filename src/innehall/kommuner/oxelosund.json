@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Oxelösund.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Oxelösunds ordningsföreskrifter (pdf)",
+          "url": "https://www.oxelosund.se/download/18.4c269b111a01f5f254a2abda/1787754030894/Lokala%20ordningsf%C3%B6reskrifter,%20med%20till%C3%A4gg%20f%C3%B6r%20J%C3%A4rntorget.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på några andra platser.",
+      "villkor": [
+        "Drycker över 2,8 procent är förbjudna i centrum, på Järntorget, i Järnvägsparken, på Ramdalens idrottsplats och på skolområden.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Oxelösunds ordningsföreskrifter (pdf)",
+          "url": "https://www.oxelosund.se/download/18.4c269b111a01f5f254a2abda/1787754030894/Lokala%20ordningsf%C3%B6reskrifter,%20med%20till%C3%A4gg%20f%C3%B6r%20J%C3%A4rntorget.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på gator, torg, elljusspåret på Jogersö, skolområden, lekplatser och begravningsplatser.",
+        "På badplatser gäller koppel i juni–september."
+      ],
+      "kallor": [
+        {
+          "namn": "Oxelösunds ordningsföreskrifter (pdf)",
+          "url": "https://www.oxelosund.se/download/18.4c269b111a01f5f254a2abda/1787754030894/Lokala%20ordningsf%C3%B6reskrifter,%20med%20till%C3%A4gg%20f%C3%B6r%20J%C3%A4rntorget.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorten bara på nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Regeln gäller inom detaljplanerat område.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Oxelösunds ordningsföreskrifter (pdf)",
+          "url": "https://www.oxelosund.se/download/18.4c269b111a01f5f254a2abda/1787754030894/Lokala%20ordningsf%C3%B6reskrifter,%20med%20till%C3%A4gg%20f%C3%B6r%20J%C3%A4rntorget.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men högst en natt.",
+      "villkor": [
+        "Vill du stanna längre måste du campa på en iordningställd campingplats.",
+        "Det gäller tält, husvagn, husbil och bil.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Oxelösunds ordningsföreskrifter (pdf)",
+          "url": "https://www.oxelosund.se/download/18.4c269b111a01f5f254a2abda/1787754030894/Lokala%20ordningsf%C3%B6reskrifter,%20med%20till%C3%A4gg%20f%C3%B6r%20J%C3%A4rntorget.pdf"
+        }
+      ]
+    }
+  }
+}

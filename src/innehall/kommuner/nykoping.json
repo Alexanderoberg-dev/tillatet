@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nyköping.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Nyköpings ordningsföreskrifter (pdf)",
+          "url": "https://www.nykoping.se/globalassets/nykoping.se/dokument/styrande-dokument/reglerande/allmana-lokala-ordningsforeskrifter-for-nykopings-kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Nyköping och på några andra platser.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Kartan finns i bilaga 3A.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Nyköpings ordningsföreskrifter (pdf)",
+          "url": "https://www.nykoping.se/globalassets/nykoping.se/dokument/styrande-dokument/reglerande/allmana-lokala-ordningsforeskrifter-for-nykopings-kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller i parker och på lekplatser, badplatser och kyrkogårdar.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Nyköpings ordningsföreskrifter (pdf)",
+          "url": "https://www.nykoping.se/globalassets/nykoping.se/dokument/styrande-dokument/reglerande/allmana-lokala-ordningsforeskrifter-for-nykopings-kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Nyköping.",
+      "villkor": [
+        "Alltid förbjudet på Västra och Östra Storgatan, Stora torget och järnvägsstationen, vid lasarettet och på Skavsta. Kartan finns i bilaga 1.",
+        "I resten av centrum krävs polisens tillstånd. Kartan finns i bilaga 2.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Nyköpings ordningsföreskrifter (pdf)",
+          "url": "https://www.nykoping.se/globalassets/nykoping.se/dokument/styrande-dokument/reglerande/allmana-lokala-ordningsforeskrifter-for-nykopings-kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, bara vid Strandstuguviken, Örstig och på anvisad plats vid Västra hamnsidan.",
+      "villkor": [
+        "Regeln gäller tält, husbil och husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Nyköpings ordningsföreskrifter (pdf)",
+          "url": "https://www.nykoping.se/globalassets/nykoping.se/dokument/styrande-dokument/reglerande/allmana-lokala-ordningsforeskrifter-for-nykopings-kommun.pdf"
+        }
+      ]
+    }
+  }
+}

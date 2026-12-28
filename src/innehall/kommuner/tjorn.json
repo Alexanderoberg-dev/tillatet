@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tjörn.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Tjörns ordningsföreskrifter (pdf)",
+          "url": "https://www.tjorn.se/download/18.3158a566194d327e080d8dc4/1774347716446/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tj%C3%B6rns%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Skärhamn, Kållekärr och Myggenäs.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller också skolgårdar, lekplatser och kyrkogårdar. Kartor finns i bilaga 1–6.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Tjörns ordningsföreskrifter (pdf)",
+          "url": "https://www.tjorn.se/download/18.3158a566194d327e080d8dc4/1774347716446/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tj%C3%B6rns%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller vid färjelägena, på torget i Skärhamn och i centrum i Kållekärr och Myggenäs.",
+        "Hundar får inte vara på lekplatser, skolgårdar och begravningsplatser, eller på badplatser 1 maj–31 augusti.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Tjörns ordningsföreskrifter (pdf)",
+          "url": "https://www.tjorn.se/download/18.3158a566194d327e080d8dc4/1774347716446/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tj%C3%B6rns%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära äldreboenden.",
+      "villkor": [
+        "Förbudet gäller inom 100 meter från kommunens äldreboenden.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Tjörns ordningsföreskrifter (pdf)",
+          "url": "https://www.tjorn.se/download/18.3158a566194d327e080d8dc4/1774347716446/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tj%C3%B6rns%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på badplatser, kyrkogårdar, lekplatser och skolgårdar och på utpekade platser i Skärhamn, Kållekärr och Myggenäs.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Tjörns ordningsföreskrifter (pdf)",
+          "url": "https://www.tjorn.se/download/18.3158a566194d327e080d8dc4/1774347716446/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tj%C3%B6rns%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Orust.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Orusts ordningsföreskrifter (pdf)",
+          "url": "https://www.orust.se/download/18.1c4985fe183bfdb97a25c9/1665396994108/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Orust%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Henån och Svanesund.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller också skolor, lekplatser och begravningsplatser. Kartor finns i bilaga 4–7.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Orusts ordningsföreskrifter (pdf)",
+          "url": "https://www.orust.se/download/18.1c4985fe183bfdb97a25c9/1665396994108/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Orust%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på torget och i hamnen i Henån, på lekplatser och vid färjelägena i Tuvesvik, Käringön och Gullholmen."
+      ],
+      "kallor": [
+        {
+          "namn": "Orusts ordningsföreskrifter (pdf)",
+          "url": "https://www.orust.se/download/18.1c4985fe183bfdb97a25c9/1665396994108/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Orust%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära äldreboenden.",
+      "villkor": [
+        "Förbudet gäller inom 200 meter från Kaprifolgården, Gullvivan, Ängsviken, Fyrklövern och Strandgården.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Orusts ordningsföreskrifter (pdf)",
+          "url": "https://www.orust.se/download/18.1c4985fe183bfdb97a25c9/1665396994108/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Orust%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Orusts ordningsföreskrifter (pdf)",
+          "url": "https://www.orust.se/download/18.1c4985fe183bfdb97a25c9/1665396994108/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Orust%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

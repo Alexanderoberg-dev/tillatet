@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Munkedal.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Munkedals ordningsföreskrifter (pdf)",
+          "url": "https://www.munkedal.se/download/18.3509bc7c15cb1372cddc772f/1497873277595/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%202012.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i samhällenas centrum och på badplatser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller centrala Munkedal, Dingle, Hällevadsholm och Hedekas, Örekilsparken, stationen, kyrkogårdar och kommunens badplatser.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Munkedals ordningsföreskrifter (pdf)",
+          "url": "https://www.munkedal.se/download/18.3509bc7c15cb1372cddc772f/1497873277595/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%202012.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i samhällena.",
+      "villkor": [
+        "Koppel gäller i Munkedal, Dingle, Hällevadsholm och Hedekas, i parker och på torg, motionsspår och badplatser.",
+        "Hundar får inte vara på lekplatser eller precis vid badet på badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Munkedals ordningsföreskrifter (pdf)",
+          "url": "https://www.munkedal.se/download/18.3509bc7c15cb1372cddc772f/1497873277595/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%202012.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I samhällena bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 15.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiderna gäller i Munkedal, Dingle, Hällevadsholm och Hedekas.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Munkedals ordningsföreskrifter (pdf)",
+          "url": "https://www.munkedal.se/download/18.3509bc7c15cb1372cddc772f/1497873277595/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%202012.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden i Örekilsparken och på badplatserna Gårvik, Saltkällan, Kolstorpssjön och Stenarsbön.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Munkedals ordningsföreskrifter (pdf)",
+          "url": "https://www.munkedal.se/download/18.3509bc7c15cb1372cddc772f/1497873277595/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%202012.pdf"
+        }
+      ]
+    }
+  }
+}

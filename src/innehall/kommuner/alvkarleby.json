@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Älvkarleby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvkarlebys ordningsföreskrifter (pdf)",
+          "url": "https://www.alvkarleby.se/download/18.148cd9a117d9efedf49a67/1683800461840/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Skutskärs centrum och på vissa andra platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller också skolgårdar, idrottsplatser och stationerna. Kartan finns i bilaga 2.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvkarlebys ordningsföreskrifter (pdf)",
+          "url": "https://www.alvkarleby.se/download/18.148cd9a117d9efedf49a67/1683800461840/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på idrottsplatser, motionsspår och campingplatser, i parker och vid torghandel.",
+        "Hundar får inte vara på begravningsplatser, skolgårdar och lekplatser, eller på badplatser 15 maj–15 september utom på hundbad.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvkarlebys ordningsföreskrifter (pdf)",
+          "url": "https://www.alvkarleby.se/download/18.148cd9a117d9efedf49a67/1683800461840/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvkarlebys ordningsföreskrifter (pdf)",
+          "url": "https://www.alvkarleby.se/download/18.148cd9a117d9efedf49a67/1683800461840/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på anvisade platser."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvkarlebys ordningsföreskrifter (pdf)",
+          "url": "https://www.alvkarleby.se/download/18.148cd9a117d9efedf49a67/1683800461840/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

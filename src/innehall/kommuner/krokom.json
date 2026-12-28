@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Krokom.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Krokoms ordningsföreskrifter (pdf)",
+          "url": "https://www.krokom.se/download/18.7fea38b016b54d5cf6dc1704/1581077303536/kommunledningsforvaltning-allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Krokom, Föllinge, Nälden och Änge.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Förbudet gäller också skolgårdar och lekparker.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Krokoms ordningsföreskrifter (pdf)",
+          "url": "https://www.krokom.se/download/18.7fea38b016b54d5cf6dc1704/1581077303536/kommunledningsforvaltning-allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på motionsslingor, skidspår, lekplatser, badplatser och begravningsplatser, i skidbackar och kälkbackar och vid offentliga evenemang."
+      ],
+      "kallor": [
+        {
+          "namn": "Krokoms ordningsföreskrifter (pdf)",
+          "url": "https://www.krokom.se/download/18.7fea38b016b54d5cf6dc1704/1581077303536/kommunledningsforvaltning-allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte i tätorterna utan polisens tillstånd. Det gäller även på nyårsafton.",
+      "villkor": [
+        "Regeln gäller inom detaljplanerat område.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Krokoms ordningsföreskrifter (pdf)",
+          "url": "https://www.krokom.se/download/18.7fea38b016b54d5cf6dc1704/1581077303536/kommunledningsforvaltning-allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på anvisade platser."
+      ],
+      "kallor": [
+        {
+          "namn": "Krokoms ordningsföreskrifter (pdf)",
+          "url": "https://www.krokom.se/download/18.7fea38b016b54d5cf6dc1704/1581077303536/kommunledningsforvaltning-allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

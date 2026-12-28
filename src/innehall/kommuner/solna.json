@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "nej",
+      "kort": "Nej, bara på platser som är iordningställda för grillning.",
+      "villkor": [
+        "Regeln gäller på offentliga platser, även i parker."
+      ],
+      "kallor": [
+        {
+          "namn": "Solnas ordningsföreskrifter (pdf)",
+          "url": "https://www.solna.se/download/18.d0f0f45191975c9554e9203/1748600431083/Solna%20stads%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom vissa områden.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Området går bland annat från Solna station förbi Strawberry Arena till Råsunda och Solnavägen. Hela listan står i 13 §.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Solnas ordningsföreskrifter (pdf)",
+          "url": "https://www.solna.se/download/18.d0f0f45191975c9554e9203/1748600431083/Solna%20stads%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på motionsspår.",
+        "Hundrastgårdar är undantagna.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Solnas ordningsföreskrifter (pdf)",
+          "url": "https://www.solna.se/download/18.d0f0f45191975c9554e9203/1748600431083/Solna%20stads%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Solnas ordningsföreskrifter (pdf)",
+          "url": "https://www.solna.se/download/18.d0f0f45191975c9554e9203/1748600431083/Solna%20stads%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på särskilt anordnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Solnas ordningsföreskrifter (pdf)",
+          "url": "https://www.solna.se/download/18.d0f0f45191975c9554e9203/1748600431083/Solna%20stads%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

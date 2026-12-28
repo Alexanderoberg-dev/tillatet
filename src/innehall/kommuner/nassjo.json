@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nässjö.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Nässjös ordningsföreskrifter (pdf)",
+          "url": "https://nassjo.se/download/18.61dbeb4317ddd5cd047eb55/1678710918025/Allm%C3%A4nna%20och%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på vissa andra platser.",
+      "villkor": [
+        "Även folköl är förbjudet där.",
+        "Förbudet gäller också skolgårdar, lekplatser, idrottsplatser, badplatser, järnvägsområden och begravningsplatser.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Nässjös ordningsföreskrifter (pdf)",
+          "url": "https://nassjo.se/download/18.61dbeb4317ddd5cd047eb55/1678710918025/Allm%C3%A4nna%20och%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller på all offentlig plats.",
+        "Hundar får inte vara på kommunens badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Nässjös ordningsföreskrifter (pdf)",
+          "url": "https://nassjo.se/download/18.61dbeb4317ddd5cd047eb55/1678710918025/Allm%C3%A4nna%20och%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton och påskafton, från klockan 18.00 till 12.00 dagen efter.",
+      "villkor": [
+        "Tiderna gäller inom detaljplanerade områden. Andra tider krävs polisens tillstånd där.",
+        "Alltid förbjudet i centrala Nässjö.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Nässjös ordningsföreskrifter (pdf)",
+          "url": "https://nassjo.se/download/18.61dbeb4317ddd5cd047eb55/1678710918025/Allm%C3%A4nna%20och%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Nässjös ordningsföreskrifter (pdf)",
+          "url": "https://nassjo.se/download/18.61dbeb4317ddd5cd047eb55/1678710918025/Allm%C3%A4nna%20och%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

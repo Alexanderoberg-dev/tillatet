@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Östhammar.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Östhammars ordningsföreskrifter (pdf)",
+          "url": "https://www.osthammar.se/globalassets/dokument/ordningsregler-och-foreskrifter/lokala-ordningsforeskrifter-for-osthammars-kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorternas centrum.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller i Alunda, Gimo, Östhammar, Österbybruk och Öregrund. Kartor finns i bilaga 1–5.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Östhammars ordningsföreskrifter (pdf)",
+          "url": "https://www.osthammar.se/globalassets/dokument/ordningsregler-och-foreskrifter/lokala-ordningsforeskrifter-for-osthammars-kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "På kommunens badplatser är hundar välkomna i koppel, men de får inte bada där 1 maj–30 september.",
+        "Föreskrifterna har inget allmänt koppeltvång, men du måste ha kontroll över hunden."
+      ],
+      "kallor": [
+        {
+          "namn": "Östhammars ordningsföreskrifter (pdf)",
+          "url": "https://www.osthammar.se/globalassets/dokument/ordningsregler-och-foreskrifter/lokala-ordningsforeskrifter-for-osthammars-kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 17.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiderna gäller på offentlig plats.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Östhammars ordningsföreskrifter (pdf)",
+          "url": "https://www.osthammar.se/globalassets/dokument/ordningsregler-och-foreskrifter/lokala-ordningsforeskrifter-for-osthammars-kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men i tätorterna bara på vissa platser.",
+      "villkor": [
+        "Inom detaljplanerat område får du bara campa på utpekade platser i Hargshamn, Östhammar, Österbybruk, Öregrund, Sunnanö och på Gräsö. Kartor finns i bilaga 6–11.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Östhammars ordningsföreskrifter (pdf)",
+          "url": "https://www.osthammar.se/globalassets/dokument/ordningsregler-och-foreskrifter/lokala-ordningsforeskrifter-for-osthammars-kommun.pdf"
+        }
+      ]
+    }
+  }
+}

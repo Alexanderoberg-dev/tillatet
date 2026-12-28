@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Salem.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Salems ordningsföreskrifter (pdf)",
+          "url": "https://salem.se/download/18.595b75f9192bd275685e136f/1730894268387/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Salems%20kommun%20lst%20antagen%20version%201.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Salems centrum och på vissa andra platser.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller bland annat vissa bryggor och idrottsplatser. Kartor finns i föreskrifternas bilagor.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Salems ordningsföreskrifter (pdf)",
+          "url": "https://salem.se/download/18.595b75f9192bd275685e136f/1730894268387/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Salems%20kommun%20lst%20antagen%20version%201.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Salems centrum och Rönninge centrum.",
+      "villkor": [
+        "Koppel gäller också på idrottsplatser och motionsspår.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Salems ordningsföreskrifter (pdf)",
+          "url": "https://salem.se/download/18.595b75f9192bd275685e136f/1730894268387/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Salems%20kommun%20lst%20antagen%20version%201.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Salems ordningsföreskrifter (pdf)",
+          "url": "https://salem.se/download/18.595b75f9192bd275685e136f/1730894268387/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Salems%20kommun%20lst%20antagen%20version%201.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Salems ordningsföreskrifter (pdf)",
+          "url": "https://salem.se/download/18.595b75f9192bd275685e136f/1730894268387/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Salems%20kommun%20lst%20antagen%20version%201.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker på Gotland.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Region Gotlands ordningsföreskrifter",
+          "url": "https://dokument.gotland.se/IntegrationService.svc/doc/content/14319"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Visby och på vissa andra platser.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller också i bland annat Hemse. Kartor finns i föreskrifternas bilagor.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Region Gotlands ordningsföreskrifter",
+          "url": "https://dokument.gotland.se/IntegrationService.svc/doc/content/14319"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på begravningsplatser och kyrkogårdar och i Almedalen, Botaniska trädgården och Östercentrum galleria.",
+        "I andra parker gäller koppel 1 maj–30 september.",
+        "Hundar får inte vara på lekplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Region Gotlands ordningsföreskrifter",
+          "url": "https://dokument.gotland.se/IntegrationService.svc/doc/content/14319"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Visby innerstad.",
+      "villkor": [
+        "Där krävs polisens tillstånd. Alltid förbjudet inom 100 meter från domkyrkan och i Östercentrum galleria.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Region Gotlands ordningsföreskrifter",
+          "url": "https://dokument.gotland.se/IntegrationService.svc/doc/content/14319"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara övernatta utomhus på platser som är upplåtna för det."
+      ],
+      "kallor": [
+        {
+          "namn": "Region Gotlands ordningsföreskrifter",
+          "url": "https://dokument.gotland.se/IntegrationService.svc/doc/content/14319"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Storfors.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Storfors ordningsföreskrifter",
+          "url": "https://storfors.se/kommunochpolitik/lagarochregler.1020.html"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Platserna står i bilaga 2.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Storfors ordningsföreskrifter",
+          "url": "https://storfors.se/kommunochpolitik/lagarochregler.1020.html"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på badplatser, lekplatser, skolgårdar och vandringsleder och vid Skidklubbens stuga.",
+        "Hundar får inte bada på kommunens badplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Storfors ordningsföreskrifter",
+          "url": "https://storfors.se/kommunochpolitik/lagarochregler.1020.html"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte stora pjäser i tätorten.",
+      "villkor": [
+        "För de största fyrverkerierna krävs alltid polisens tillstånd.",
+        "Alltid förbjudet inom 100 meter från Hälsans hus och Hammargården.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Storfors ordningsföreskrifter",
+          "url": "https://storfors.se/kommunochpolitik/lagarochregler.1020.html"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på iordningställd campingplats."
+      ],
+      "kallor": [
+        {
+          "namn": "Storfors ordningsföreskrifter",
+          "url": "https://storfors.se/kommunochpolitik/lagarochregler.1020.html"
+        }
+      ]
+    }
+  }
+}

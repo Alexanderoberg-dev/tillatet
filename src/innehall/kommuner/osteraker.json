@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Österåker.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Österåkers ordningsföreskrifter (pdf)",
+          "url": "https://www.osteraker.se/download/18.40523b741958b6adf7414bc6/1750787790428/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%96ster%C3%A5kers%20kommun%20-%20%C3%96FS%202025-15.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Kartan finns i bilaga 1. Förbudet gäller också skolor och förskolor.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Österåkers ordningsföreskrifter (pdf)",
+          "url": "https://www.osteraker.se/download/18.40523b741958b6adf7414bc6/1750787790428/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%96ster%C3%A5kers%20kommun%20-%20%C3%96FS%202025-15.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på begravningsplatser, motionsspår och i naturreservat.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Österåkers ordningsföreskrifter (pdf)",
+          "url": "https://www.osteraker.se/download/18.40523b741958b6adf7414bc6/1750787790428/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%96ster%C3%A5kers%20kommun%20-%20%C3%96FS%202025-15.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton 23.30–00.30 och påskafton och valborg 21–22.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet vid flera äldreboenden. De visas i bilaga 1.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Österåkers ordningsföreskrifter (pdf)",
+          "url": "https://www.osteraker.se/download/18.40523b741958b6adf7414bc6/1750787790428/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%96ster%C3%A5kers%20kommun%20-%20%C3%96FS%202025-15.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Österåkers ordningsföreskrifter (pdf)",
+          "url": "https://www.osteraker.se/download/18.40523b741958b6adf7414bc6/1750787790428/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%96ster%C3%A5kers%20kommun%20-%20%C3%96FS%202025-15.pdf"
+        }
+      ]
+    }
+  }
+}

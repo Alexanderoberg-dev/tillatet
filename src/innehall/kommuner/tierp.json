@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tierp.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Tierps ordningsföreskrifter (pdf)",
+          "url": "https://www.tierp.se/download/18.4994e36715fb74f4b501b7b8/1683622686885/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tierps%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i samhällenas centrum.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Förbudet gäller bland annat i Tierp, Söderfors, Örbyhus, Karlholmsbruk och Skärplinge. Kartor finns i bilagorna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Tierps ordningsföreskrifter (pdf)",
+          "url": "https://www.tierp.se/download/18.4994e36715fb74f4b501b7b8/1683622686885/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tierps%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på idrottsplatser och campingplatser och vid torghandel.",
+        "Hundar får inte vara på badplatser, skolgårdar och kyrkogårdar. Undantag är markerade områden på badplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Tierps ordningsföreskrifter (pdf)",
+          "url": "https://www.tierp.se/download/18.4994e36715fb74f4b501b7b8/1683622686885/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tierps%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära Tierps vårdcentrum.",
+      "villkor": [
+        "Förbudet gäller inom 200 meter.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Tierps ordningsföreskrifter (pdf)",
+          "url": "https://www.tierp.se/download/18.4994e36715fb74f4b501b7b8/1683622686885/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tierps%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men i fritidsområden bara på platser och tider som kommunen har bestämt.",
+      "villkor": [
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Tierps ordningsföreskrifter (pdf)",
+          "url": "https://www.tierp.se/download/18.4994e36715fb74f4b501b7b8/1683622686885/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tierps%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

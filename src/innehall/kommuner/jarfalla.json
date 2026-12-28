@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "nej",
+      "kort": "Nej, bara på platser som är iordningställda för grillning.",
+      "villkor": [
+        "Regeln gäller på all offentlig plats, även i parker."
+      ],
+      "kallor": [
+        {
+          "namn": "Järfällas ordningsföreskrifter (pdf)",
+          "url": "https://www.jarfalla.se/download/18.3145e4e9197a1e4c8a729daa/1751022943163/lokala-ordningsforeskrifter-for-jarfalla-kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i kommundelarnas centrum.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller bland annat i Kallhäll och Viksjö. Alla områden står i 13 § i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Järfällas ordningsföreskrifter (pdf)",
+          "url": "https://www.jarfalla.se/download/18.3145e4e9197a1e4c8a729daa/1751022943163/lokala-ordningsforeskrifter-for-jarfalla-kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller hela året, utom i hundrastgårdar.",
+        "Hundar får inte vara på Görvälns griftegård och Järfälla kyrkogård, eller på Görvälnsbadet, Bonäsbadet och Kallhällsbadet 1 maj–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Järfällas ordningsföreskrifter (pdf)",
+          "url": "https://www.jarfalla.se/download/18.3145e4e9197a1e4c8a729daa/1751022943163/lokala-ordningsforeskrifter-for-jarfalla-kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i kommundelarnas centrum.",
+      "villkor": [
+        "Där krävs polisens tillstånd året runt, även på nyårsafton.",
+        "Alltid förbjudet inom 100 meter från sjukhus och vård- och omsorgsboenden.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Järfällas ordningsföreskrifter (pdf)",
+          "url": "https://www.jarfalla.se/download/18.3145e4e9197a1e4c8a729daa/1751022943163/lokala-ordningsforeskrifter-for-jarfalla-kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Järfällas ordningsföreskrifter (pdf)",
+          "url": "https://www.jarfalla.se/download/18.3145e4e9197a1e4c8a729daa/1751022943163/lokala-ordningsforeskrifter-for-jarfalla-kommun.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vänersborg.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Vänersborgs ordningsföreskrifter (pdf)",
+          "url": "https://vanersborg.se/download/18.2dd6c761182cd70c41fa291e/1663311582898/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Vänersborg.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Kartan finns i bilaga 1. Fler områden kan finnas i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Vänersborgs ordningsföreskrifter (pdf)",
+          "url": "https://vanersborg.se/download/18.2dd6c761182cd70c41fa291e/1663311582898/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på lekplatser, badplatser och motionsspår och vid torghandel.",
+        "Hundar får inte rastas på begravningsplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Vänersborgs ordningsföreskrifter (pdf)",
+          "url": "https://vanersborg.se/download/18.2dd6c761182cd70c41fa291e/1663311582898/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte nära hus och kyrkogårdar i tätorterna.",
+      "villkor": [
+        "Nära bostadshus i tätort krävs polisens tillstånd. Avstånd och undantag står i 22 § i föreskrifterna.",
+        "Inom 150 meter från äldreboenden, begravningsplatser och kyrkogårdar krävs alltid tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Vänersborgs ordningsföreskrifter (pdf)",
+          "url": "https://vanersborg.se/download/18.2dd6c761182cd70c41fa291e/1663311582898/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, bara på iordningställda campingplatser.",
+      "villkor": [
+        "Husbilar får också stå på särskilt anvisade platser."
+      ],
+      "kallor": [
+        {
+          "namn": "Vänersborgs ordningsföreskrifter (pdf)",
+          "url": "https://vanersborg.se/download/18.2dd6c761182cd70c41fa291e/1663311582898/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

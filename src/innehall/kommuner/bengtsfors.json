@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Bengtsfors.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Bengtsfors ordningsföreskrifter (pdf)",
+          "url": "https://evoldocs.bengtsfors.se/api/download/6b6fc869-861b-4c36-8faa-bbcd68403b05/88d9ea54-32ca-4a69-a045-396d95dd11e3?api-version=1.0"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på vissa andra platser.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller bland annat Centralparken, Sågudden, bussterminalen och Storgatan, och skolor, lekplatser, badplatser och idrottsplatser.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Bengtsfors ordningsföreskrifter (pdf)",
+          "url": "https://evoldocs.bengtsfors.se/api/download/6b6fc869-861b-4c36-8faa-bbcd68403b05/88d9ea54-32ca-4a69-a045-396d95dd11e3?api-version=1.0"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på motionsspår.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter har inget allmänt koppeltvång."
+      ],
+      "kallor": [
+        {
+          "namn": "Bengtsfors ordningsföreskrifter (pdf)",
+          "url": "https://evoldocs.bengtsfors.se/api/download/6b6fc869-861b-4c36-8faa-bbcd68403b05/88d9ea54-32ca-4a69-a045-396d95dd11e3?api-version=1.0"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära sjukhuset och äldreboenden.",
+      "villkor": [
+        "Förbudet gäller inom 100 meter från Dalslands sjukhus och äldreboenden.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Bengtsfors ordningsföreskrifter (pdf)",
+          "url": "https://evoldocs.bengtsfors.se/api/download/6b6fc869-861b-4c36-8faa-bbcd68403b05/88d9ea54-32ca-4a69-a045-396d95dd11e3?api-version=1.0"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Bengtsfors ordningsföreskrifter (pdf)",
+          "url": "https://evoldocs.bengtsfors.se/api/download/6b6fc869-861b-4c36-8faa-bbcd68403b05/88d9ea54-32ca-4a69-a045-396d95dd11e3?api-version=1.0"
+        }
+      ]
+    }
+  }
+}

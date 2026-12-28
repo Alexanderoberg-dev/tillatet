@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ulricehamn.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Ulricehamns ordningsföreskrifter (pdf)",
+          "url": "https://www.ulricehamn.se/download/18.4b24d4e19753bee473d515/1741851777845/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Ulricehamn.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller också lekplatser, begravningsplatser, Stadsparken, Ekhagen och flera badplatser.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Ulricehamns ordningsföreskrifter (pdf)",
+          "url": "https://www.ulricehamn.se/download/18.4b24d4e19753bee473d515/1741851777845/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får vara på badplatser i koppel, men inte bada där.",
+        "Hundar får inte vara i preparerade skidspår."
+      ],
+      "kallor": [
+        {
+          "namn": "Ulricehamns ordningsföreskrifter (pdf)",
+          "url": "https://www.ulricehamn.se/download/18.4b24d4e19753bee473d515/1741851777845/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 16.00 till 03.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiderna gäller på offentlig plats. I den centrala stadskärnan krävs alltid tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Ulricehamns ordningsföreskrifter (pdf)",
+          "url": "https://www.ulricehamn.se/download/18.4b24d4e19753bee473d515/1741851777845/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på anordnade campingplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Ulricehamns ordningsföreskrifter (pdf)",
+          "url": "https://www.ulricehamn.se/download/18.4b24d4e19753bee473d515/1741851777845/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

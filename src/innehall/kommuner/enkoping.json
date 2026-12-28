@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Enköping.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Enköpings ordningsföreskrifter (pdf)",
+          "url": "https://enkoping.se/download/18.56eff72d16e7b27e86a4740a/1770033800953/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på vissa andra platser.",
+      "villkor": [
+        "Drycker över 2,5 procent är förbjudna där.",
+        "Förbudet gäller också Alstabadet, Bredsandsbadet, Fjärdhundrabadet, Koffsanbadet och idrottsplatser.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Enköpings ordningsföreskrifter (pdf)",
+          "url": "https://enkoping.se/download/18.56eff72d16e7b27e86a4740a/1770033800953/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 1 maj–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Enköpings ordningsföreskrifter (pdf)",
+          "url": "https://enkoping.se/download/18.56eff72d16e7b27e86a4740a/1770033800953/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 21.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "I centrala Enköping och inom 200 meter från lasarettet krävs alltid tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Enköpings ordningsföreskrifter (pdf)",
+          "url": "https://enkoping.se/download/18.56eff72d16e7b27e86a4740a/1770033800953/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på anvisade platser."
+      ],
+      "kallor": [
+        {
+          "namn": "Enköpings ordningsföreskrifter (pdf)",
+          "url": "https://enkoping.se/download/18.56eff72d16e7b27e86a4740a/1770033800953/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

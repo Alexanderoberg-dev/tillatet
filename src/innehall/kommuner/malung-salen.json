@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Malung-Sälen.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Malung-Sälens ordningsföreskrifter (pdf)",
+          "url": "https://malung-salen.se/download/18.6f59eb1b19fd5a1d0cc8e85f/1786541409842/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller kyrkogårdar, skolgårdar, idrottsplatser, lekplatser, Grönlandsparken i Malung och Bullsjöns badplats. Campingplatser är undantagna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Malung-Sälens ordningsföreskrifter (pdf)",
+          "url": "https://malung-salen.se/download/18.6f59eb1b19fd5a1d0cc8e85f/1786541409842/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på skolgårdar, lekplatser, motionsspår och allmänna vägar och i tätbebyggda områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Malung-Sälens ordningsföreskrifter (pdf)",
+          "url": "https://malung-salen.se/download/18.6f59eb1b19fd5a1d0cc8e85f/1786541409842/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte utan polisens tillstånd. Det gäller även på nyårsafton.",
+      "villkor": [
+        "Regeln gäller på offentlig plats. På annan mark krävs tillstånd om det finns risk för skada eller störning.",
+        "Alltid förbjudet på kyrkogårdar och vid vårdboenden, vårdcentraler, polis, räddningstjänst och ambulans.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Malung-Sälens ordningsföreskrifter (pdf)",
+          "url": "https://malung-salen.se/download/18.6f59eb1b19fd5a1d0cc8e85f/1786541409842/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på platser som kommunen har anvisat."
+      ],
+      "kallor": [
+        {
+          "namn": "Malung-Sälens ordningsföreskrifter (pdf)",
+          "url": "https://malung-salen.se/download/18.6f59eb1b19fd5a1d0cc8e85f/1786541409842/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

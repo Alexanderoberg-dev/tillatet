@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Bollnäs.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Bollnäs ordningsföreskrifter",
+          "url": "https://bollnas.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Bollnäs centrum och Karlslundsparken.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Förbudet gäller också Karlslundsbadet och alla kyrkogårdar.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Bollnäs ordningsföreskrifter",
+          "url": "https://bollnas.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Bollnäs, Arbrå och Kilafors.",
+      "villkor": [
+        "Hundar får inte vara på kyrkogårdar."
+      ],
+      "kallor": [
+        {
+          "namn": "Bollnäs ordningsföreskrifter",
+          "url": "https://bollnas.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 21.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Alltid förbjudet inom 200 meter från förskolor, skolor, vårdboenden, kyrkogårdar, stall och andra platser med djur.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Bollnäs ordningsföreskrifter",
+          "url": "https://bollnas.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på Långnäs.",
+      "villkor": [
+        "Där får du bara campa på markerade områden mot avgift.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Bollnäs ordningsföreskrifter",
+          "url": "https://bollnas.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    }
+  }
+}

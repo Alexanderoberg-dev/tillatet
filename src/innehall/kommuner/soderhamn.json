@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Söderhamn.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Söderhamns ordningsföreskrifter (pdf)",
+          "url": "https://www.soderhamn.se/download/18.bc7807e19a7bbdec8733e0a/1764658128712/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20S%C3%B6derhamns%20kommun%20SKFS%2002:2025:01.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Söderhamn.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Kartor finns i bilaga 1A och 1B.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Söderhamns ordningsföreskrifter (pdf)",
+          "url": "https://www.soderhamn.se/download/18.bc7807e19a7bbdec8733e0a/1764658128712/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20S%C3%B6derhamns%20kommun%20SKFS%2002:2025:01.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Hunden ska vara kopplad eller under sådan uppsikt att den inte kan skrämma eller skada någon.",
+        "I lekparker gäller alltid koppel.",
+        "Hundar får inte vara på begravningsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Söderhamns ordningsföreskrifter (pdf)",
+          "url": "https://www.soderhamn.se/download/18.bc7807e19a7bbdec8733e0a/1764658128712/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20S%C3%B6derhamns%20kommun%20SKFS%2002:2025:01.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på valborgsmässoafton och nyårsafton, från klockan 18.00 till 02.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiden gäller inom detaljplanerat område.",
+        "Alltid förbjudet inom 200 meter från sjukhus och vårdinrättningar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Söderhamns ordningsföreskrifter (pdf)",
+          "url": "https://www.soderhamn.se/download/18.bc7807e19a7bbdec8733e0a/1764658128712/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20S%C3%B6derhamns%20kommun%20SKFS%2002:2025:01.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Söderhamns ordningsföreskrifter (pdf)",
+          "url": "https://www.soderhamn.se/download/18.bc7807e19a7bbdec8733e0a/1764658128712/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20S%C3%B6derhamns%20kommun%20SKFS%2002:2025:01.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ljungby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Ljungbys ordningsföreskrifter",
+          "url": "https://www.ljungby.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Ljungby.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet i ett område mellan bland annat Helsingborgsvägen, Skånegatan och Märta Ljungbergsvägen, på Gamla Torget och i kvarteret Fritiden.",
+        "Förbudet gäller också alla kyrkogårdar och begravningsplatser i kommunen.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Ljungbys ordningsföreskrifter",
+          "url": "https://www.ljungby.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller i centrala Ljungby och på lekplatser, badplatser, idrottsplatser, campingplatser, skolgårdar och kyrkogårdar.",
+        "Hundar får inte vara på Salutorget i Ljungby under torghandel och marknad.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Ljungbys ordningsföreskrifter",
+          "url": "https://www.ljungby.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 18.00 till 03.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats i tätorterna.",
+        "Alltid förbjudet i ett område runt Stora torg i Ljungby. Kartan finns i bilaga 4.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Ljungbys ordningsföreskrifter",
+          "url": "https://www.ljungby.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Undantag gäller platser som är avsedda för camping.",
+        "Förbudet gäller också badplatser och idrottsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Ljungbys ordningsföreskrifter",
+          "url": "https://www.ljungby.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Piteå.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Piteås ordningsföreskrifter (pdf)",
+          "url": "https://www.pitea.se/BOKHYLLAN/Styrande%20dokument/9.%20Regler%20-%20F%C3%B6reskrift%20och%20Best%C3%A4mmelse/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna.",
+        "På Pite havsbad är hyrda campingplatser och områdena vid stugorna undantagna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Piteås ordningsföreskrifter (pdf)",
+          "url": "https://www.pitea.se/BOKHYLLAN/Styrande%20dokument/9.%20Regler%20-%20F%C3%B6reskrift%20och%20Best%C3%A4mmelse/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på motionsspåren Grisberget, Strömlida, Klubbgärdsberget och Furuberget.",
+        "I hundrastgården på Norrstrand får hunden vara lös.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Piteås ordningsföreskrifter (pdf)",
+          "url": "https://www.pitea.se/BOKHYLLAN/Styrande%20dokument/9.%20Regler%20-%20F%C3%B6reskrift%20och%20Best%C3%A4mmelse/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära sjukhuset och äldreboenden.",
+      "villkor": [
+        "Förbudet gäller inom 200 meter från Piteå sjukhus och äldreboenden, och i galleriorna.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Piteås ordningsföreskrifter (pdf)",
+          "url": "https://www.pitea.se/BOKHYLLAN/Styrande%20dokument/9.%20Regler%20-%20F%C3%B6reskrift%20och%20Best%C3%A4mmelse/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorterna.",
+      "villkor": [
+        "Förbudet gäller också Sandängesstranden och norra sidan av Pitsund.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Piteås ordningsföreskrifter (pdf)",
+          "url": "https://www.pitea.se/BOKHYLLAN/Styrande%20dokument/9.%20Regler%20-%20F%C3%B6reskrift%20och%20Best%C3%A4mmelse/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kramfors.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Kramfors ordningsföreskrifter (pdf)",
+          "url": "https://www.kramfors.se/download/18.6462cb621623df1197732af4/1522247709316/Lokal-ordningsf%C3%B6reskrift-2018.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorternas centrum.",
+      "villkor": [
+        "Även folköl är förbjudet där.",
+        "Det gäller i Kramfors, Bollstabruk, Nyland, Ullånger, Docksta och Nordingrå.",
+        "I hela kommunen gäller förbudet begravningsplatser, idrottsplatser, lekplatser och skolområden.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Kramfors ordningsföreskrifter (pdf)",
+          "url": "https://www.kramfors.se/download/18.6462cb621623df1197732af4/1522247709316/Lokal-ordningsf%C3%B6reskrift-2018.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på motionsspår.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Kramfors ordningsföreskrifter (pdf)",
+          "url": "https://www.kramfors.se/download/18.6462cb621623df1197732af4/1522247709316/Lokal-ordningsf%C3%B6reskrift-2018.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära vårdboenden.",
+      "villkor": [
+        "Förbudet gäller inom 200 meter från de vårdboenden och andra platser som föreskrifterna räknar upp.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Förbudet gäller också vid ridskolor och Dannero travbana.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Kramfors ordningsföreskrifter (pdf)",
+          "url": "https://www.kramfors.se/download/18.6462cb621623df1197732af4/1522247709316/Lokal-ordningsf%C3%B6reskrift-2018.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Kramfors ordningsföreskrifter (pdf)",
+          "url": "https://www.kramfors.se/download/18.6462cb621623df1197732af4/1522247709316/Lokal-ordningsf%C3%B6reskrift-2018.pdf"
+        }
+      ]
+    }
+  }
+}

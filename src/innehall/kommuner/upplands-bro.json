@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Upplands-Bro.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Upplands-Bros ordningsföreskrifter (pdf)",
+          "url": "https://www.upplands-bro.se/download/18.5ae23df7197627cb70f1665/1749809280202/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Upplands-Bro%20kommun"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Bro och Kungsängen och vid Tibble torg.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller också kyrkogårdar, idrottsplatser, lekplatser och skolgårdar.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Upplands-Bros ordningsföreskrifter (pdf)",
+          "url": "https://www.upplands-bro.se/download/18.5ae23df7197627cb70f1665/1749809280202/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Upplands-Bro%20kommun"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser, skolgårdar, lekplatser och badplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Upplands-Bros ordningsföreskrifter (pdf)",
+          "url": "https://www.upplands-bro.se/download/18.5ae23df7197627cb70f1665/1749809280202/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Upplands-Bro%20kommun"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på valborgsmässoafton och nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Undantaget gäller inte på platserna i 3 §, till exempel badplatser och lekplatser.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Upplands-Bros ordningsföreskrifter (pdf)",
+          "url": "https://www.upplands-bro.se/download/18.5ae23df7197627cb70f1665/1749809280202/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Upplands-Bro%20kommun"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Upplands-Bros ordningsföreskrifter (pdf)",
+          "url": "https://www.upplands-bro.se/download/18.5ae23df7197627cb70f1665/1749809280202/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Upplands-Bro%20kommun"
+        }
+      ]
+    }
+  }
+}

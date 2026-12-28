@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sandviken.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Sandvikens ordningsföreskrifter",
+          "url": "https://sandviken.se/kommunochpolitik/lokalaforeskrifterochstyrdokument/lokalaordningsforeskrifter.516.html"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Sandviken och på några andra platser.",
+      "villkor": [
+        "Sprit, vin, starköl och stark cider är förbjudet där.",
+        "Förbudet gäller också resecentrum och idrottsanläggningar som Jernvallen. Kartor finns i bilagorna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Sandvikens ordningsföreskrifter",
+          "url": "https://sandviken.se/kommunochpolitik/lokalaforeskrifterochstyrdokument/lokalaordningsforeskrifter.516.html"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg och gångbanor i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på begravningsplatser, motionsspår och badplatser, i Stadsparken och Jansasparken och i Högbo bruk.",
+        "Hundar får inte vara på lekplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Sandvikens ordningsföreskrifter",
+          "url": "https://sandviken.se/kommunochpolitik/lokalaforeskrifterochstyrdokument/lokalaordningsforeskrifter.516.html"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Sandvikens ordningsföreskrifter",
+          "url": "https://sandviken.se/kommunochpolitik/lokalaforeskrifterochstyrdokument/lokalaordningsforeskrifter.516.html"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men högst en natt.",
+      "villkor": [
+        "Att övernatta mer än en natt med tält, husvagn eller husbil är bara tillåtet på anvisad plats.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Sandvikens ordningsföreskrifter",
+          "url": "https://sandviken.se/kommunochpolitik/lokalaforeskrifterochstyrdokument/lokalaordningsforeskrifter.516.html"
+        }
+      ]
+    }
+  }
+}

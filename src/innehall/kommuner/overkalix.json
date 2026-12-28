@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Överkalix.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Överkalix ordningsföreskrifter (pdf)",
+          "url": "https://www.overkalix.se/media/z4oowail/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna. Även folköl omfattas.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Överkalix ordningsföreskrifter (pdf)",
+          "url": "https://www.overkalix.se/media/z4oowail/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på lekplatser, i parker och på de platser som står i 3 §.",
+        "Hundar får inte vara på kyrkogårdar, begravningsplatser och lekplatser, eller på badplatser 1 maj–30 september.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Överkalix ordningsföreskrifter (pdf)",
+          "url": "https://www.overkalix.se/media/z4oowail/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte i tätorterna utan polisens tillstånd. Det gäller även på nyårsafton.",
+      "villkor": [
+        "Regeln gäller inom detaljplanerat område.",
+        "Den gäller också på de platser som står i 3 §.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Överkalix ordningsföreskrifter (pdf)",
+          "url": "https://www.overkalix.se/media/z4oowail/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
+        "Förbudet gäller också badplatser som saknar särskilt område för camping.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Överkalix ordningsföreskrifter (pdf)",
+          "url": "https://www.overkalix.se/media/z4oowail/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

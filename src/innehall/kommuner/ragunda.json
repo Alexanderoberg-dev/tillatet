@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ragunda.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Ragundas ordningsföreskrifter (pdf)",
+          "url": "https://www.ragunda.se/download/18.1d2806cb1877920d953c621/1681738964556/Lokala%20ordningsfo%CC%88reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Stugun, Bispgården och Hammarstrand.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Kartan finns i bilagan.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Ragundas ordningsföreskrifter (pdf)",
+          "url": "https://www.ragunda.se/download/18.1d2806cb1877920d953c621/1681738964556/Lokala%20ordningsfo%CC%88reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller i parker och planteringar.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Ragundas ordningsföreskrifter (pdf)",
+          "url": "https://www.ragunda.se/download/18.1d2806cb1877920d953c621/1681738964556/Lokala%20ordningsfo%CC%88reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära vårdboenden och bensinstationer.",
+      "villkor": [
+        "Förbudet gäller inom 150 meter från Björkhammar, Nipängen, Bergegården, Strandliden och alla bensinstationer.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Ragundas ordningsföreskrifter (pdf)",
+          "url": "https://www.ragunda.se/download/18.1d2806cb1877920d953c621/1681738964556/Lokala%20ordningsfo%CC%88reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Ragundas ordningsföreskrifter (pdf)",
+          "url": "https://www.ragunda.se/download/18.1d2806cb1877920d953c621/1681738964556/Lokala%20ordningsfo%CC%88reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vaggeryd.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Vaggeryds ordningsföreskrifter (pdf)",
+          "url": "https://www.vaggeryd.se/download/18.62b3bf96198b641b2dc5c019/1756372234180/Lokala%20ordningsf%C3%B6reskrifter%20och%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel%20Vaggeryd%20giltiga%20fr%C3%A5n%202025-09-01.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Vaggeryd, Skillingaryd och Hok.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Kartor finns i bilaga 3A–3C. Fler platser står i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Vaggeryds ordningsföreskrifter (pdf)",
+          "url": "https://www.vaggeryd.se/download/18.62b3bf96198b641b2dc5c019/1756372234180/Lokala%20ordningsf%C3%B6reskrifter%20och%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel%20Vaggeryd%20giltiga%20fr%C3%A5n%202025-09-01.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på torg, gator och i parker.",
+      "villkor": [
+        "Koppel gäller också på lekplatser, skolgårdar, elljusspår och campingplatser.",
+        "Hundar får inte vara på kommunens badplatser 15 maj–15 september.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Vaggeryds ordningsföreskrifter (pdf)",
+          "url": "https://www.vaggeryd.se/download/18.62b3bf96198b641b2dc5c019/1756372234180/Lokala%20ordningsf%C3%B6reskrifter%20och%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel%20Vaggeryd%20giltiga%20fr%C3%A5n%202025-09-01.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton, nyårsafton och nyårsdagen.",
+      "villkor": [
+        "Tiden är från klockan 18.00 till 01.00.",
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet inom 200 meter från de vårdboenden som föreskrifterna räknar upp.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Vaggeryds ordningsföreskrifter (pdf)",
+          "url": "https://www.vaggeryd.se/download/18.62b3bf96198b641b2dc5c019/1756372234180/Lokala%20ordningsf%C3%B6reskrifter%20och%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel%20Vaggeryd%20giltiga%20fr%C3%A5n%202025-09-01.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på kommunens badplatser.",
+      "villkor": [
+        "Undantag är särskilt anvisade platser.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Vaggeryds ordningsföreskrifter (pdf)",
+          "url": "https://www.vaggeryd.se/download/18.62b3bf96198b641b2dc5c019/1756372234180/Lokala%20ordningsf%C3%B6reskrifter%20och%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel%20Vaggeryd%20giltiga%20fr%C3%A5n%202025-09-01.pdf"
+        }
+      ]
+    }
+  }
+}

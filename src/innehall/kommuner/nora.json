@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nora.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Noras ordningsföreskrifter (pdf)",
+          "url": "https://www.nora.se/wp-content/uploads/2026/04/AllmC3A4nna20lokala20ordningsfC3B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Noras stadskärna.",
+      "villkor": [
+        "Även öl är förbjudet där. Kartan finns i bilaga 2.",
+        "Förbudet gäller också de platser som står i bilaga 1, men inte Trängbo camping.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Noras ordningsföreskrifter (pdf)",
+          "url": "https://www.nora.se/wp-content/uploads/2026/04/AllmC3A4nna20lokala20ordningsfC3B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller i stadskärnan och på Strandpromenaden mellan Tullbacken och Trängbo.",
+        "Hundar får inte vara på begravningsplatser, eller på badplatser och lekplatser 1 april–30 september.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Noras ordningsföreskrifter (pdf)",
+          "url": "https://www.nora.se/wp-content/uploads/2026/04/AllmC3A4nna20lokala20ordningsfC3B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig i Noras stadskärna.",
+      "villkor": [
+        "Kartan finns i bilaga 2.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Noras ordningsföreskrifter (pdf)",
+          "url": "https://www.nora.se/wp-content/uploads/2026/04/AllmC3A4nna20lokala20ordningsfC3B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Noras ordningsföreskrifter (pdf)",
+          "url": "https://www.nora.se/wp-content/uploads/2026/04/AllmC3A4nna20lokala20ordningsfC3B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

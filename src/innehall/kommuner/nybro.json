@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nybro.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Nybros ordningsföreskrifter (pdf)",
+          "url": "https://nybro.se/wp-content/uploads/2022/09/Allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och vid stationen.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna på torget, centrumgatorna och vid stationen, och på skolgårdar och i lekparker. Även folköl omfattas.",
+        "På andra platser får du dricka så länge du inte stör ordningen.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Nybros ordningsföreskrifter (pdf)",
+          "url": "https://nybro.se/wp-content/uploads/2022/09/Allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller i stads- och tätortsmiljöer, parker, på lekplatser, torg och begravningsplatser, i Joelskogen och i naturreservat.",
+        "Hundar får inte vara på kommunens badplatser 1 maj–31 augusti, utom på hundbad."
+      ],
+      "kallor": [
+        {
+          "namn": "Nybros ordningsföreskrifter (pdf)",
+          "url": "https://nybro.se/wp-content/uploads/2022/09/Allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 23.00 till 01.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Du måste städa upp efter dig.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Nybros ordningsföreskrifter (pdf)",
+          "url": "https://nybro.se/wp-content/uploads/2022/09/Allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara enligt allemansrätten.",
+      "villkor": [
+        "All annan camping på offentlig plats får bara ske där kommunen har upplåtit mark för det.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Nybros ordningsföreskrifter (pdf)",
+          "url": "https://nybro.se/wp-content/uploads/2022/09/Allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

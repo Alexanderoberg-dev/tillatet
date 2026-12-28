@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Värmdö.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Värmdös ordningsföreskrifter (pdf)",
+          "url": "https://www.varmdo.se/download/18.22e4ee451639ed6e2d8af1d8/1528124686152/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4rmd%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Gustavsberg och på vissa andra platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller också Mölnviks köpcentrum, Stavsnäs vinterhamn, lekplatser, skolgårdar, idrottsplatser, motionsspår, begravningsplatser och badplatser.",
+        "I Sandhamn gäller förbudet från midsommarafton klockan 10 till söndagen efter midsommardagen klockan 15.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Värmdös ordningsföreskrifter (pdf)",
+          "url": "https://www.varmdo.se/download/18.22e4ee451639ed6e2d8af1d8/1528124686152/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4rmd%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser, lekplatser och badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Värmdös ordningsföreskrifter (pdf)",
+          "url": "https://www.varmdo.se/download/18.22e4ee451639ed6e2d8af1d8/1528124686152/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4rmd%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära vårdboenden.",
+      "villkor": [
+        "Förbudet gäller inom 150 meter från boendena i Farsta Slottsvik och Ljung och servicehusen i Gustavsberg, Hemmesta och på Djurö.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Värmdös ordningsföreskrifter (pdf)",
+          "url": "https://www.varmdo.se/download/18.22e4ee451639ed6e2d8af1d8/1528124686152/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4rmd%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Värmdös ordningsföreskrifter (pdf)",
+          "url": "https://www.varmdo.se/download/18.22e4ee451639ed6e2d8af1d8/1528124686152/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4rmd%C3%B6%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

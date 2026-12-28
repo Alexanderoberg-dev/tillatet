@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Berg.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Bergs ordningsföreskrifter (pdf)",
+          "url": "https://berg.se/download/18.12a5b1201849980bbaa1548/1669105917322/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bergs%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Svenstaviks centrum.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Kartan finns i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Bergs ordningsföreskrifter (pdf)",
+          "url": "https://berg.se/download/18.12a5b1201849980bbaa1548/1669105917322/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bergs%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja",
+      "kort": "Ja, om du har kontroll över hunden.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter har inget allmänt koppeltvång.",
+        "I naturen ska hunden hållas så att den inte stör vilda djur 1 mars–20 augusti. Naturreservat kan ha koppeltvång."
+      ],
+      "kallor": [
+        {
+          "namn": "Bergs ordningsföreskrifter (pdf)",
+          "url": "https://berg.se/download/18.12a5b1201849980bbaa1548/1669105917322/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bergs%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Bergs ordningsföreskrifter (pdf)",
+          "url": "https://berg.se/download/18.12a5b1201849980bbaa1548/1669105917322/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bergs%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Bergs ordningsföreskrifter (pdf)",
+          "url": "https://berg.se/download/18.12a5b1201849980bbaa1548/1669105917322/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bergs%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

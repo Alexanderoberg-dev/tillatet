@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Munkfors.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Munkfors ordningsföreskrifter (pdf)",
+          "url": "https://www.munkfors.se/wp-content/uploads/2020/05/allmanna-lokala-ordningsforeskrifter-for-munkfors-kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Platserna står i bilaga 1.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Munkfors ordningsföreskrifter (pdf)",
+          "url": "https://www.munkfors.se/wp-content/uploads/2020/05/allmanna-lokala-ordningsforeskrifter-for-munkfors-kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på motionsspåren vid Klingevi och i Ransäter.",
+        "Hundar får inte vara på begravningsplatser och kommunens badplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Munkfors ordningsföreskrifter (pdf)",
+          "url": "https://www.munkfors.se/wp-content/uploads/2020/05/allmanna-lokala-ordningsforeskrifter-for-munkfors-kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton.",
+      "villkor": [
+        "Då är bara mindre mängder tillåtna.",
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet inom 100 meter från de vårdboenden som föreskrifterna räknar upp.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Munkfors ordningsföreskrifter (pdf)",
+          "url": "https://www.munkfors.se/wp-content/uploads/2020/05/allmanna-lokala-ordningsforeskrifter-for-munkfors-kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser.",
+      "villkor": [
+        "Platserna står i bilaga 1 till föreskrifterna.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Munkfors ordningsföreskrifter (pdf)",
+          "url": "https://www.munkfors.se/wp-content/uploads/2020/05/allmanna-lokala-ordningsforeskrifter-for-munkfors-kommun.pdf"
+        }
+      ]
+    }
+  }
+}

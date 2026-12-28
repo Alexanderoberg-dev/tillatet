@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ale.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Ales ordningsföreskrifter (pdf)",
+          "url": "https://ale.se/download/18.6748d818afe5e87c015158/1696939807905/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i samhällenas centrum.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Områdena ligger i Surte, Bohus, Nödinge, Nol, Älvängen och Skepplanda. Kartor finns i bilaga 5–10.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Ales ordningsföreskrifter (pdf)",
+          "url": "https://ale.se/download/18.6748d818afe5e87c015158/1696939807905/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Hundar får inte vara på lekplatser, eller på de markerade delarna av badplatserna vid Surtesjön, Vimmersjön, Hålsjön och Hultasjön.",
+        "Föreskrifterna kräver bara koppel för tikar som löper.",
+        "Du måste ändå alltid ha kontroll över hunden."
+      ],
+      "kallor": [
+        {
+          "namn": "Ales ordningsföreskrifter (pdf)",
+          "url": "https://ale.se/download/18.6748d818afe5e87c015158/1696939807905/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I samhällena bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiderna gäller i samhällena. Kartor finns i bilaga 11–18.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Ales ordningsföreskrifter (pdf)",
+          "url": "https://ale.se/download/18.6748d818afe5e87c015158/1696939807905/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa badplatser.",
+      "villkor": [
+        "Du får inte övernatta i tält eller fordon vid Surtesjön, Vimmersjön, Hålsjön och Hultasjön utan tillstånd.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Ales ordningsföreskrifter (pdf)",
+          "url": "https://ale.se/download/18.6748d818afe5e87c015158/1696939807905/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

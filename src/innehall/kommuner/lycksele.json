@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Lycksele.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Lyckseles ordningsföreskrifter (pdf)",
+          "url": "https://www.lycksele.se/globalassets/dokument/6-kommun-och-politik/ovrigt-material/allmanna-lokala-ordningsforeskrifter-inklusive-riktinljer-och-avgifter-for-torgplatser---2026.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Lycksele.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Kartan finns i bilaga 7.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Lyckseles ordningsföreskrifter (pdf)",
+          "url": "https://www.lycksele.se/globalassets/dokument/6-kommun-och-politik/ovrigt-material/allmanna-lokala-ordningsforeskrifter-inklusive-riktinljer-och-avgifter-for-torgplatser---2026.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på begravningsplatser, lekplatser och motionsspår."
+      ],
+      "kallor": [
+        {
+          "namn": "Lyckseles ordningsföreskrifter (pdf)",
+          "url": "https://www.lycksele.se/globalassets/dokument/6-kommun-och-politik/ovrigt-material/allmanna-lokala-ordningsforeskrifter-inklusive-riktinljer-och-avgifter-for-torgplatser---2026.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom tättbebyggt område, även på nyårsafton.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Lyckseles ordningsföreskrifter (pdf)",
+          "url": "https://www.lycksele.se/globalassets/dokument/6-kommun-och-politik/ovrigt-material/allmanna-lokala-ordningsforeskrifter-inklusive-riktinljer-och-avgifter-for-torgplatser---2026.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden i kommunens fritidsområden, utom på platser och tider som kommunen har bestämt.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Lyckseles ordningsföreskrifter (pdf)",
+          "url": "https://www.lycksele.se/globalassets/dokument/6-kommun-och-politik/ovrigt-material/allmanna-lokala-ordningsforeskrifter-inklusive-riktinljer-och-avgifter-for-torgplatser---2026.pdf"
+        }
+      ]
+    }
+  }
+}

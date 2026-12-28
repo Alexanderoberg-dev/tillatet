@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mjölby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Mjölbys ordningsföreskrifter (pdf)",
+          "url": "https://www.mjolby.se/download/18.18e020761847739bfad21557/1669045850064/Mj%C3%B6lby%20kommuns%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Mjölby, Skänninge och Mantorp.",
+      "villkor": [
+        "Kartor finns i slutet av föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Mjölbys ordningsföreskrifter (pdf)",
+          "url": "https://www.mjolby.se/download/18.18e020761847739bfad21557/1669045850064/Mj%C3%B6lby%20kommuns%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja",
+      "kort": "Ja, om du har kontroll över hunden.",
+      "villkor": [
+        "Vi har inte hittat något koppeltvång i kommunens ordningsföreskrifter.",
+        "Hundar får inte rastas i kommunens skidspår.",
+        "I naturen ska hunden hållas så att den inte stör vilda djur 1 mars–20 augusti. Naturreservat kan ha koppeltvång."
+      ],
+      "kallor": [
+        {
+          "namn": "Mjölbys ordningsföreskrifter (pdf)",
+          "url": "https://www.mjolby.se/download/18.18e020761847739bfad21557/1669045850064/Mj%C3%B6lby%20kommuns%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, fram till klockan 03.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet på begravningsplatser.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Mjölbys ordningsföreskrifter (pdf)",
+          "url": "https://www.mjolby.se/download/18.18e020761847739bfad21557/1669045850064/Mj%C3%B6lby%20kommuns%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område. Vid Skogssjön och Månsjön finns anvisade platser.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Mjölbys ordningsföreskrifter (pdf)",
+          "url": "https://www.mjolby.se/download/18.18e020761847739bfad21557/1669045850064/Mj%C3%B6lby%20kommuns%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

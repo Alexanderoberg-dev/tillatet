@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Katrineholm.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Katrineholms ordningsföreskrifter (pdf)",
+          "url": "https://www.katrineholm.se/download/18.3d562bea19d708ca1d44c79/1775735129766/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Katrineholms%20kommun,%20KF%202025-06-16,%20%C2%A7%20110%20inklusive%20bilagor.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Katrineholm.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Kartan finns i bilaga 2.",
+        "Förbudet gäller också de platser som står i 3 § i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Katrineholms ordningsföreskrifter (pdf)",
+          "url": "https://www.katrineholm.se/download/18.3d562bea19d708ca1d44c79/1775735129766/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Katrineholms%20kommun,%20KF%202025-06-16,%20%C2%A7%20110%20inklusive%20bilagor.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Kommunens hundparker är undantagna.",
+        "Hundar får inte vara på kommunens badplatser. Det finns ett hundbad vid Djulö."
+      ],
+      "kallor": [
+        {
+          "namn": "Katrineholms ordningsföreskrifter (pdf)",
+          "url": "https://www.katrineholm.se/download/18.3d562bea19d708ca1d44c79/1775735129766/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Katrineholms%20kommun,%20KF%202025-06-16,%20%C2%A7%20110%20inklusive%20bilagor.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton, valborgsmässoafton och från skärtorsdagen till påskdagen.",
+      "villkor": [
+        "Tiden är från klockan 17.00 till 01.00.",
+        "Andra tider krävs polisens tillstånd.",
+        "I centrum krävs tillstånd även på nyårsafton. Kartan finns i bilaga 2.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Katrineholms ordningsföreskrifter (pdf)",
+          "url": "https://www.katrineholm.se/download/18.3d562bea19d708ca1d44c79/1775735129766/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Katrineholms%20kommun,%20KF%202025-06-16,%20%C2%A7%20110%20inklusive%20bilagor.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, bara på campingplatsen vid Djulö.",
+      "villkor": [
+        "Regeln gäller tält, husbil och husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Katrineholms ordningsföreskrifter (pdf)",
+          "url": "https://www.katrineholm.se/download/18.3d562bea19d708ca1d44c79/1775735129766/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Katrineholms%20kommun,%20KF%202025-06-16,%20%C2%A7%20110%20inklusive%20bilagor.pdf"
+        }
+      ]
+    }
+  }
+}

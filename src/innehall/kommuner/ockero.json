@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Öckerö.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Öckerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ockero.se/download/18.681c237a19f5a65b03663d24/1784879208591/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20%20LOF%20%20%C3%96cker%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Kartor finns i bilaga 2 och 3.",
+        "Förbudet gäller också kommunens färjor, skolor, kyrkogårdar och områden vid äldreboenden.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Öckerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ockero.se/download/18.681c237a19f5a65b03663d24/1784879208591/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20%20LOF%20%20%C3%96cker%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i samhällena.",
+      "villkor": [
+        "Koppel gäller i tättbebyggda områden. Kartan finns i bilaga 4.",
+        "Hundar får inte vara på badplatser från 1 maj till och med september, men du får passera med hunden i koppel.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Öckerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ockero.se/download/18.681c237a19f5a65b03663d24/1784879208591/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20%20LOF%20%20%C3%96cker%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 14.00 till 02.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet inom 100 meter från sjukhus och vårdinrättningar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Öckerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ockero.se/download/18.681c237a19f5a65b03663d24/1784879208591/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20%20LOF%20%20%C3%96cker%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, bara på särskilt anordnade campingplatser.",
+      "villkor": [
+        "Du får inte övernatta i tält, fordon eller under bar himmel på offentlig plats."
+      ],
+      "kallor": [
+        {
+          "namn": "Öckerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ockero.se/download/18.681c237a19f5a65b03663d24/1784879208591/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20%20LOF%20%20%C3%96cker%C3%B6%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

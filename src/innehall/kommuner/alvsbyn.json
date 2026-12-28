@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Älvsbyn.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvsbyns kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.lansstyrelsen.se/download/18.5e83a30f169d90292df18092/1556179794141/53%20A8%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%84lvsbyns%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Älvsbyn och på vissa andra platser.",
+      "villkor": [
+        "Även folköl är förbjudet där.",
+        "Förbudet gäller bland annat Storgatan, Konradsparken, busstationen, torget i Vidsel och vissa skolområden.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvsbyns kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.lansstyrelsen.se/download/18.5e83a30f169d90292df18092/1556179794141/53%20A8%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%84lvsbyns%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvsbyns kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.lansstyrelsen.se/download/18.5e83a30f169d90292df18092/1556179794141/53%20A8%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%84lvsbyns%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära fyra vård- och serviceboenden.",
+      "villkor": [
+        "Förbudet gäller inom 100 meter från Nyberga, Ugglan, Fluxen och Violen.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvsbyns kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.lansstyrelsen.se/download/18.5e83a30f169d90292df18092/1556179794141/53%20A8%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%84lvsbyns%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvsbyns kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.lansstyrelsen.se/download/18.5e83a30f169d90292df18092/1556179794141/53%20A8%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%84lvsbyns%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mullsjö.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Mullsjös ordningsföreskrifter (pdf)",
+          "url": "https://www.mullsjo.se/download/18.4a81db4819cbfac321e13c08/1772808009282/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Mullsj%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Mullsjö och Sandhem.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Kartorna finns i bilaga 2.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Mullsjös ordningsföreskrifter (pdf)",
+          "url": "https://www.mullsjo.se/download/18.4a81db4819cbfac321e13c08/1772808009282/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Mullsj%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller inom det markerade området på kartan i bilaga 3.",
+        "Hundar får inte vara på kyrkogårdar, eller på badplatser 1 juni–31 augusti.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Mullsjös ordningsföreskrifter (pdf)",
+          "url": "https://www.mullsjo.se/download/18.4a81db4819cbfac321e13c08/1772808009282/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Mullsj%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära äldreboenden och vårdcentralen.",
+      "villkor": [
+        "Förbudet gäller inom 200 meter från Margaretas park, Björkgården och vårdcentralen.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Mullsjös ordningsföreskrifter (pdf)",
+          "url": "https://www.mullsjo.se/download/18.4a81db4819cbfac321e13c08/1772808009282/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Mullsj%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på kyrkogårdar, i parker och på badplatser och deras parkeringar.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Mullsjös ordningsföreskrifter (pdf)",
+          "url": "https://www.mullsjo.se/download/18.4a81db4819cbfac321e13c08/1772808009282/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Mullsj%C3%B6%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

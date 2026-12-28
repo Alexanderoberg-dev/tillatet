@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Gislaved.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Gislaveds ordningsföreskrifter (pdf)",
+          "url": "https://www.gislaved.se/download/18.1fecea2f197795d4aef6322/1750851333147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gislaveds%20kommun,%20antagna%20den%2016%20juni%202025.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Kartor finns i bilaga 2–7.",
+        "Förbudet gäller också begravningsplatser, kyrkogårdar och skolgårdar.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Gislaveds ordningsföreskrifter (pdf)",
+          "url": "https://www.gislaved.se/download/18.1fecea2f197795d4aef6322/1750851333147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gislaveds%20kommun,%20antagna%20den%2016%20juni%202025.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på lekplatser och badplatser och vid torghandel.",
+        "I parker och planteringar gäller koppel 1 mars–31 augusti.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Gislaveds ordningsföreskrifter (pdf)",
+          "url": "https://www.gislaved.se/download/18.1fecea2f197795d4aef6322/1750851333147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gislaveds%20kommun,%20antagna%20den%2016%20juni%202025.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte i tätorterna utan polisens tillstånd. Det gäller även på nyårsafton.",
+      "villkor": [
+        "Regeln gäller inom detaljplanerat område.",
+        "Alltid förbjudet vid eldningsförbud.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Gislaveds ordningsföreskrifter (pdf)",
+          "url": "https://www.gislaved.se/download/18.1fecea2f197795d4aef6322/1750851333147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gislaveds%20kommun,%20antagna%20den%2016%20juni%202025.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Förbudet gäller också badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Gislaveds ordningsföreskrifter (pdf)",
+          "url": "https://www.gislaved.se/download/18.1fecea2f197795d4aef6322/1750851333147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gislaveds%20kommun,%20antagna%20den%2016%20juni%202025.pdf"
+        }
+      ]
+    }
+  }
+}

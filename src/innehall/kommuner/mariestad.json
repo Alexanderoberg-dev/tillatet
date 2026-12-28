@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mariestad.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Mariestads ordningsföreskrifter (pdf)",
+          "url": "https://mariestad.se/download/18.54eaee3118f379fe2fd1132b/1781770172671/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Mariestads%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna.",
+        "Ställplatser för husbilar är undantagna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Mariestads ordningsföreskrifter (pdf)",
+          "url": "https://mariestad.se/download/18.54eaee3118f379fe2fd1132b/1781770172671/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Mariestads%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller i centrum, på lekplatser, i parker och på motionsspår.",
+        "Hundar får inte vara på badplatser, utom hundbad, eller på begravningsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Mariestads ordningsföreskrifter (pdf)",
+          "url": "https://mariestad.se/download/18.54eaee3118f379fe2fd1132b/1781770172671/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Mariestads%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men i centrala Mariestad bara på nyårsafton från klockan 23.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd i centrum. Kartan finns i bilaga A.",
+        "Alltid förbjudet inom 100 meter från sjukhuset och äldre- och omsorgsboenden.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Mariestads ordningsföreskrifter (pdf)",
+          "url": "https://mariestad.se/download/18.54eaee3118f379fe2fd1132b/1781770172671/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Mariestads%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Mariestad och på vissa andra platser.",
+      "villkor": [
+        "Förbudet gäller också de platser som står i 3 § i föreskrifterna. Ställplatser är undantagna.",
+        "Det gäller också att sova i bil, husbil eller husvagn.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Mariestads ordningsföreskrifter (pdf)",
+          "url": "https://mariestad.se/download/18.54eaee3118f379fe2fd1132b/1781770172671/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Mariestads%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

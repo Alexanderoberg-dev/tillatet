@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Bjurholm.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Bjurholms ordningsföreskrifter (pdf)",
+          "url": "https://www.bjurholm.se/download/18.12b012b4183e1cbc75c87bb/1677045175789/TA-Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bjurholms%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte vid busstationen och kommunhuset.",
+      "villkor": [
+        "Förbudet gäller fastigheterna Färgaren 2–3, Kommunalkontoret 1, Krögaren 1 och Urmakaren 1.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Bjurholms ordningsföreskrifter (pdf)",
+          "url": "https://www.bjurholm.se/download/18.12b012b4183e1cbc75c87bb/1677045175789/TA-Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bjurholms%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på de offentliga platser som står i 3 § och på badplatserna i Angsjön och Lillarmsjön.",
+        "Hundar får inte vara på de badplatserna 1 juni–1 september.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Bjurholms ordningsföreskrifter (pdf)",
+          "url": "https://www.bjurholm.se/download/18.12b012b4183e1cbc75c87bb/1677045175789/TA-Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bjurholms%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Bjurholms ordningsföreskrifter (pdf)",
+          "url": "https://www.bjurholm.se/download/18.12b012b4183e1cbc75c87bb/1677045175789/TA-Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bjurholms%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Bjurholms ordningsföreskrifter (pdf)",
+          "url": "https://www.bjurholm.se/download/18.12b012b4183e1cbc75c87bb/1677045175789/TA-Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Bjurholms%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

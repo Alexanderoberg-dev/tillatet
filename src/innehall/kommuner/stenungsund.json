@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Stenungsund.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Stenungsunds ordningsföreskrifter (pdf)",
+          "url": "https://www.stenungsund.se/download/18.771f8a90199e85e0367ed808/1781187652804/Ordningsstadga%20-%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Stenungsunds%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden i Stenungsund.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Kartorna finns i föreskrifternas bilaga.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Stenungsunds ordningsföreskrifter (pdf)",
+          "url": "https://www.stenungsund.se/download/18.771f8a90199e85e0367ed808/1781187652804/Ordningsstadga%20-%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Stenungsunds%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller vid torghandel, och i parker 1 april–30 september.",
+        "Hundar får inte vara på begravningsplatser, badplatser, lekplatser eller gräsmattor för lek.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Stenungsunds ordningsföreskrifter (pdf)",
+          "url": "https://www.stenungsund.se/download/18.771f8a90199e85e0367ed808/1781187652804/Ordningsstadga%20-%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Stenungsunds%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Stenungsunds ordningsföreskrifter (pdf)",
+          "url": "https://www.stenungsund.se/download/18.771f8a90199e85e0367ed808/1781187652804/Ordningsstadga%20-%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Stenungsunds%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men i fritidsområden bara på platser och tider som kommunen har bestämt.",
+      "villkor": [
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Stenungsunds ordningsföreskrifter (pdf)",
+          "url": "https://www.stenungsund.se/download/18.771f8a90199e85e0367ed808/1781187652804/Ordningsstadga%20-%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Stenungsunds%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

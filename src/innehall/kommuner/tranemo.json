@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tranemo.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Tranemos ordningsföreskrifter (pdf)",
+          "url": "https://tranemo.se/download/18.1de45f9e1987430c27428ea5/1754471051295/Lokala%20ordningsf%C3%B6reskrifter%20inklusive%20f%C3%B6reskrifter%20om%20torghandel%20f%C3%B6r%20Tranemo%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser i Tranemo, Limmared och andra orter.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Platserna står i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Tranemos ordningsföreskrifter (pdf)",
+          "url": "https://tranemo.se/download/18.1de45f9e1987430c27428ea5/1754471051295/Lokala%20ordningsf%C3%B6reskrifter%20inklusive%20f%C3%B6reskrifter%20om%20torghandel%20f%C3%B6r%20Tranemo%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på flera av de platser som står i 3 § och vid torghandel.",
+        "Hundar får inte vara på badplatser, begravningsplatser och lekplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Tranemos ordningsföreskrifter (pdf)",
+          "url": "https://tranemo.se/download/18.1de45f9e1987430c27428ea5/1754471051295/Lokala%20ordningsf%C3%B6reskrifter%20inklusive%20f%C3%B6reskrifter%20om%20torghandel%20f%C3%B6r%20Tranemo%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära vårdboenden och på kyrkogårdar.",
+      "villkor": [
+        "Förbudet gäller inom 100 meter från de boenden som står i föreskrifterna.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Tranemos ordningsföreskrifter (pdf)",
+          "url": "https://tranemo.se/download/18.1de45f9e1987430c27428ea5/1754471051295/Lokala%20ordningsf%C3%B6reskrifter%20inklusive%20f%C3%B6reskrifter%20om%20torghandel%20f%C3%B6r%20Tranemo%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "På badplatser får du campa i högst ett dygn."
+      ],
+      "kallor": [
+        {
+          "namn": "Tranemos ordningsföreskrifter (pdf)",
+          "url": "https://tranemo.se/download/18.1de45f9e1987430c27428ea5/1754471051295/Lokala%20ordningsf%C3%B6reskrifter%20inklusive%20f%C3%B6reskrifter%20om%20torghandel%20f%C3%B6r%20Tranemo%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

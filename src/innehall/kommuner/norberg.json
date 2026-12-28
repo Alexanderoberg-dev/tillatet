@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Norberg.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Norbergs ordningsföreskrifter (pdf)",
+          "url": "https://norberg.se/download/18.2a37477a193def9b3342d8a3/1734952081142/Lokal%20ordningsf%C3%B6reskrift%20Norbergs%20kommun%20reviderad%20(KF%202024-11-11%20%C2%A7%20227)"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Norberg och på några andra platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Kartor finns i föreskrifternas bilagor.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Norbergs ordningsföreskrifter (pdf)",
+          "url": "https://norberg.se/download/18.2a37477a193def9b3342d8a3/1734952081142/Lokal%20ordningsf%C3%B6reskrift%20Norbergs%20kommun%20reviderad%20(KF%202024-11-11%20%C2%A7%20227)"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser, och får inte bada på Campingbadet, Flikenbadet, Bågenbadet och Lillsjöbadet.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Norbergs ordningsföreskrifter (pdf)",
+          "url": "https://norberg.se/download/18.2a37477a193def9b3342d8a3/1734952081142/Lokal%20ordningsf%C3%B6reskrift%20Norbergs%20kommun%20reviderad%20(KF%202024-11-11%20%C2%A7%20227)"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 20.00 till 02.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiderna gäller i Norberg, Kärrgruvan och Karbenning.",
+        "Inom 200 meter från vårdboenden, busstationen och kyrkogårdar krävs alltid tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Norbergs ordningsföreskrifter (pdf)",
+          "url": "https://norberg.se/download/18.2a37477a193def9b3342d8a3/1734952081142/Lokal%20ordningsf%C3%B6reskrift%20Norbergs%20kommun%20reviderad%20(KF%202024-11-11%20%C2%A7%20227)"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Norbergs ordningsföreskrifter (pdf)",
+          "url": "https://norberg.se/download/18.2a37477a193def9b3342d8a3/1734952081142/Lokal%20ordningsf%C3%B6reskrift%20Norbergs%20kommun%20reviderad%20(KF%202024-11-11%20%C2%A7%20227)"
+        }
+      ]
+    }
+  }
+}

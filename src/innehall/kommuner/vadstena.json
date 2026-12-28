@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vadstena.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Vadstenas ordningsföreskrifter (pdf)",
+          "url": "https://www.vadstena.se/wp-content/uploads/2021/05/andrade-lokala-ordningsforeskrifter-for-vadstena-kommun-d0713f8c-e760-48a2-84fe-b3fa1ab27902.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och vid slottet.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller också begravningsplatser och kyrkogårdar. Kartan finns i bilagorna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Vadstenas ordningsföreskrifter (pdf)",
+          "url": "https://www.vadstena.se/wp-content/uploads/2021/05/andrade-lokala-ordningsforeskrifter-for-vadstena-kommun-d0713f8c-e760-48a2-84fe-b3fa1ab27902.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser 1 juni–15 september, utom på hundbaden vid Vätterviksbadet, Tycklingebadet och Bårstadbadet.",
+        "Hundar får inte rastas på begravningsplatser och kyrkogårdar.",
+        "Föreskrifterna har inget allmänt koppeltvång, men du måste ha kontroll över hunden."
+      ],
+      "kallor": [
+        {
+          "namn": "Vadstenas ordningsföreskrifter (pdf)",
+          "url": "https://www.vadstena.se/wp-content/uploads/2021/05/andrade-lokala-ordningsforeskrifter-for-vadstena-kommun-d0713f8c-e760-48a2-84fe-b3fa1ab27902.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 18.00 till 03.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Vadstenas ordningsföreskrifter (pdf)",
+          "url": "https://www.vadstena.se/wp-content/uploads/2021/05/andrade-lokala-ordningsforeskrifter-for-vadstena-kommun-d0713f8c-e760-48a2-84fe-b3fa1ab27902.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område. Campingen vid Vätterviksbadet och ställplatser är undantagna.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Vadstenas ordningsföreskrifter (pdf)",
+          "url": "https://www.vadstena.se/wp-content/uploads/2021/05/andrade-lokala-ordningsforeskrifter-for-vadstena-kommun-d0713f8c-e760-48a2-84fe-b3fa1ab27902.pdf"
+        }
+      ]
+    }
+  }
+}

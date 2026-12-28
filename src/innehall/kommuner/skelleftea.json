@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Skellefteå.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Skellefteås ordningsföreskrifter (pdf)",
+          "url": "https://skelleftea.se/download/18.3b29fb261791cde3ba022e/1619695361752/Ordningsforeskrifter%20for%20skellefte%C3%A5%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Skellefteå och vid Byske camping.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Området i centrum ligger mellan järnvägen och älven. Kartor finns i bilagorna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Skellefteås ordningsföreskrifter (pdf)",
+          "url": "https://skelleftea.se/download/18.3b29fb261791cde3ba022e/1619695361752/Ordningsforeskrifter%20for%20skellefte%C3%A5%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på begravningsplatser, campingplatser, motionsspår, i skidbackar och kälkbackar och vid torghandel och evenemang.",
+        "I parker gäller koppel 1 maj–15 september.",
+        "Hundar får inte vara på badplatser och lekplatser på sommaren, eller i skidspår.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Skellefteås ordningsföreskrifter (pdf)",
+          "url": "https://skelleftea.se/download/18.3b29fb261791cde3ba022e/1619695361752/Ordningsforeskrifter%20for%20skellefte%C3%A5%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Skellefteås ordningsföreskrifter (pdf)",
+          "url": "https://skelleftea.se/download/18.3b29fb261791cde3ba022e/1619695361752/Ordningsforeskrifter%20for%20skellefte%C3%A5%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Skellefteås ordningsföreskrifter (pdf)",
+          "url": "https://skelleftea.se/download/18.3b29fb261791cde3ba022e/1619695361752/Ordningsforeskrifter%20for%20skellefte%C3%A5%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

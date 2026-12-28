@@ -1,0 +1,104 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Gävle.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker.",
+        "Uppgiften kommer från ett förslag till ändring från mars 2022. Kommunens sida har den gällande versionen."
+      ],
+      "kallor": [
+        {
+          "namn": "Gävle kommun: förslag till ordningsföreskrifter 2022 (pdf)",
+          "url": "https://meetingsplus.gavle.se/welcome-sv/namnder-styrelser/kommunstyrelsen/mote-2022-03-15/agenda/forslag-till-andring-allmanna-lokala-ordningsforeskrifter-gavle-kommunpdf"
+        },
+        {
+          "namn": "Gävle kommuns styrande dokument",
+          "url": "https://www.gavle.se/kommun-och-politik/forvaltning-och-organisation/styrande-dokument/"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Gävle och på vissa andra platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller bland annat också Stadsträdgården, Boulognern, lekplatser, Gavlehov och centrum i Bomhus, Sätra och Andersberg.",
+        "Serveringar med tillstånd är undantagna.",
+        "Uppgiften kommer från ett förslag till ändring från mars 2022. Kommunens sida har den gällande versionen."
+      ],
+      "kallor": [
+        {
+          "namn": "Gävle kommun: förslag till ordningsföreskrifter 2022 (pdf)",
+          "url": "https://meetingsplus.gavle.se/welcome-sv/namnder-styrelser/kommunstyrelsen/mote-2022-03-15/agenda/forslag-till-andring-allmanna-lokala-ordningsforeskrifter-gavle-kommunpdf"
+        },
+        {
+          "namn": "Gävle kommuns styrande dokument",
+          "url": "https://www.gavle.se/kommun-och-politik/forvaltning-och-organisation/styrande-dokument/"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg och gång- och cykelbanor i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på begravningsplatser, motionsspår och badplatser och i de parker som räknas upp i 19 §.",
+        "Hundar får inte vara på lekplatser, eller på badplatser 1 maj–30 september.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden.",
+        "Uppgiften kommer från ett förslag till ändring från mars 2022. Kommunens sida har den gällande versionen."
+      ],
+      "kallor": [
+        {
+          "namn": "Gävle kommun: förslag till ordningsföreskrifter 2022 (pdf)",
+          "url": "https://meetingsplus.gavle.se/welcome-sv/namnder-styrelser/kommunstyrelsen/mote-2022-03-15/agenda/forslag-till-andring-allmanna-lokala-ordningsforeskrifter-gavle-kommunpdf"
+        },
+        {
+          "namn": "Gävle kommuns styrande dokument",
+          "url": "https://www.gavle.se/kommun-och-politik/forvaltning-och-organisation/styrande-dokument/"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton.",
+      "villkor": [
+        "Tiden är från klockan 18.00 till 01.00.",
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet inom 500 meter från länssjukhuset, Gävle Central och inomhustorgen, och i hamnen.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd.",
+        "Uppgiften kommer från ett förslag till ändring från mars 2022. Kommunens sida har den gällande versionen."
+      ],
+      "kallor": [
+        {
+          "namn": "Gävle kommun: förslag till ordningsföreskrifter 2022 (pdf)",
+          "url": "https://meetingsplus.gavle.se/welcome-sv/namnder-styrelser/kommunstyrelsen/mote-2022-03-15/agenda/forslag-till-andring-allmanna-lokala-ordningsforeskrifter-gavle-kommunpdf"
+        },
+        {
+          "namn": "Gävle kommuns styrande dokument",
+          "url": "https://www.gavle.se/kommun-och-politik/forvaltning-och-organisation/styrande-dokument/"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus.",
+        "Uppgiften kommer från ett förslag till ändring från mars 2022. Kommunens sida har den gällande versionen."
+      ],
+      "kallor": [
+        {
+          "namn": "Gävle kommun: förslag till ordningsföreskrifter 2022 (pdf)",
+          "url": "https://meetingsplus.gavle.se/welcome-sv/namnder-styrelser/kommunstyrelsen/mote-2022-03-15/agenda/forslag-till-andring-allmanna-lokala-ordningsforeskrifter-gavle-kommunpdf"
+        },
+        {
+          "namn": "Gävle kommuns styrande dokument",
+          "url": "https://www.gavle.se/kommun-och-politik/forvaltning-och-organisation/styrande-dokument/"
+        }
+      ]
+    }
+  }
+}

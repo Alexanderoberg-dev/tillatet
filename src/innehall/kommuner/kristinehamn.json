@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kristinehamn.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Kristinehamns ordningsföreskrifter (pdf)",
+          "url": "https://www.kristinehamn.se/contentassets/aecd5b30bd0b45939380e09722074163/lokala-ordningsforeskrifter-for-kristinehamns-kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Områdena visas i bilaga 2 och 3.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Kristinehamns ordningsföreskrifter (pdf)",
+          "url": "https://www.kristinehamn.se/contentassets/aecd5b30bd0b45939380e09722074163/lokala-ordningsforeskrifter-for-kristinehamns-kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg och i parker.",
+      "villkor": [
+        "Koppel gäller också på motionsspår.",
+        "Hundar får inte vara på kommunens badplatser 1 maj–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Kristinehamns ordningsföreskrifter (pdf)",
+          "url": "https://www.kristinehamn.se/contentassets/aecd5b30bd0b45939380e09722074163/lokala-ordningsforeskrifter-for-kristinehamns-kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Kristinehamns ordningsföreskrifter (pdf)",
+          "url": "https://www.kristinehamn.se/contentassets/aecd5b30bd0b45939380e09722074163/lokala-ordningsforeskrifter-for-kristinehamns-kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Kristinehamns ordningsföreskrifter (pdf)",
+          "url": "https://www.kristinehamn.se/contentassets/aecd5b30bd0b45939380e09722074163/lokala-ordningsforeskrifter-for-kristinehamns-kommun.pdf"
+        }
+      ]
+    }
+  }
+}

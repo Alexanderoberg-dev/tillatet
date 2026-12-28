@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Luleå.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Luleås ordningsföreskrifter",
+          "url": "https://www.lulea.se/boende--gator/allmanna-lokala-ordningsforeskrifter.html"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
+      "villkor": [
+        "Kartan finns på kommunens sida.",
+        "Förbudet gäller också lekplatser, skolgårdar, inhägnade idrottsplatser, Domkyrkoplan och kyrkogårdar.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Luleås ordningsföreskrifter",
+          "url": "https://www.lulea.se/boende--gator/allmanna-lokala-ordningsforeskrifter.html"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller hela året i Luleå centrum, på skolgårdar, lekplatser, belysta motionsspår och inhägnade idrottsplatser.",
+        "I vissa andra områden gäller koppel 1 maj–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Luleås ordningsföreskrifter",
+          "url": "https://www.lulea.se/boende--gator/allmanna-lokala-ordningsforeskrifter.html"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 21.00 till 01.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet i världsarvet Gammelstad och inom 200 meter från Sunderby sjukhus och vård- och omsorgsboenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Luleås ordningsföreskrifter",
+          "url": "https://www.lulea.se/boende--gator/allmanna-lokala-ordningsforeskrifter.html"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Luleås ordningsföreskrifter",
+          "url": "https://www.lulea.se/boende--gator/allmanna-lokala-ordningsforeskrifter.html"
+        }
+      ]
+    }
+  }
+}

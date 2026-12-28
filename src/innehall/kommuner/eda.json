@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Eda.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Edas ordningsföreskrifter (pdf)",
+          "url": "https://eda.se/Userfiles/Filarkiv/1289/Dokument/Allmanna_lokala_ordningsforeskrifter_KF_2025-11-19.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Områdena visas i bilaga 2.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Edas ordningsföreskrifter (pdf)",
+          "url": "https://eda.se/Userfiles/Filarkiv/1289/Dokument/Allmanna_lokala_ordningsforeskrifter_KF_2025-11-19.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg och i parker.",
+      "villkor": [
+        "Koppel gäller också på lekplatser och i naturreservatet Tallmon.",
+        "Hundar får inte vara på kommunens badplatser 1 maj–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Edas ordningsföreskrifter (pdf)",
+          "url": "https://eda.se/Userfiles/Filarkiv/1289/Dokument/Allmanna_lokala_ordningsforeskrifter_KF_2025-11-19.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Edas ordningsföreskrifter (pdf)",
+          "url": "https://eda.se/Userfiles/Filarkiv/1289/Dokument/Allmanna_lokala_ordningsforeskrifter_KF_2025-11-19.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på kommunens badplatser.",
+      "villkor": [
+        "Områdena visas i bilaga 1 till föreskrifterna.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Edas ordningsföreskrifter (pdf)",
+          "url": "https://eda.se/Userfiles/Filarkiv/1289/Dokument/Allmanna_lokala_ordningsforeskrifter_KF_2025-11-19.pdf"
+        }
+      ]
+    }
+  }
+}

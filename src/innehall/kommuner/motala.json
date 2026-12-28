@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Motala.",
+      "villkor": [
+        "Vid Varamon, Jerusalemsbadet och Strandbadet får du 15 maj–15 september bara grilla på eldningsplatser eller med egen grill på anvisat område.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Motalas ordningsföreskrifter (pdf)",
+          "url": "https://www.motala.se/media/uploads/Allmanna-lokala-ordningsforeskrifter-for-Motala-kommun-med-bilagor.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Motala och på vissa andra platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller bland annat också Utsiktsparken, Pariserviken och Råssnäsbadet. Hela listan står i 13 §.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Motalas ordningsföreskrifter (pdf)",
+          "url": "https://www.motala.se/media/uploads/Allmanna-lokala-ordningsforeskrifter-for-Motala-kommun-med-bilagor.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg och i parker.",
+      "villkor": [
+        "Koppel gäller också på gång- och cykelbanor, lekplatser, badplatser, begravningsplatser och flera motionsspår."
+      ],
+      "kallor": [
+        {
+          "namn": "Motalas ordningsföreskrifter (pdf)",
+          "url": "https://www.motala.se/media/uploads/Allmanna-lokala-ordningsforeskrifter-for-Motala-kommun-med-bilagor.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Motala och vissa andra områden.",
+      "villkor": [
+        "I centrala Motala krävs polisens tillstånd. I bland annat Charlottenborg, Ekön, Väster och Hälla är det förbjudet.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Motalas ordningsföreskrifter (pdf)",
+          "url": "https://www.motala.se/media/uploads/Allmanna-lokala-ordningsforeskrifter-for-Motala-kommun-med-bilagor.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på badplatser.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Motalas ordningsföreskrifter (pdf)",
+          "url": "https://www.motala.se/media/uploads/Allmanna-lokala-ordningsforeskrifter-for-Motala-kommun-med-bilagor.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Jokkmokk.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Jokkmokks ordningsföreskrifter",
+          "url": "https://www.jokkmokk.se/kommun-och-politik/kommunala-fastigheter-och-mark/ordningsfoereskrifter/"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Jokkmokk.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Området ligger mellan Klockarvägen, Lappstavägen, Järnvägsgatan och Talvatissjön.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Jokkmokks ordningsföreskrifter",
+          "url": "https://www.jokkmokk.se/kommun-och-politik/kommunala-fastigheter-och-mark/ordningsfoereskrifter/"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller hela året, också på lekplatser och i tätorterna.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Jokkmokks ordningsföreskrifter",
+          "url": "https://www.jokkmokk.se/kommun-och-politik/kommunala-fastigheter-och-mark/ordningsfoereskrifter/"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Då är det tillåtet på öppna platser där risken är liten.",
+        "Alltid förbjudet inom 100 meter från de vårdboenden som föreskrifterna räknar upp.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Jokkmokks ordningsföreskrifter",
+          "url": "https://www.jokkmokk.se/kommun-och-politik/kommunala-fastigheter-och-mark/ordningsfoereskrifter/"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, bara på platser som är avsedda för camping.",
+      "villkor": [
+        "I naturen gäller allemansrätten och egna regler i nationalparker och naturreservat."
+      ],
+      "kallor": [
+        {
+          "namn": "Jokkmokks ordningsföreskrifter",
+          "url": "https://www.jokkmokk.se/kommun-och-politik/kommunala-fastigheter-och-mark/ordningsfoereskrifter/"
+        }
+      ]
+    }
+  }
+}

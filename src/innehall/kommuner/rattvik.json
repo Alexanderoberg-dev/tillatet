@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Rättvik.",
+      "villkor": [
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Rättviks ordningsföreskrifter",
+          "url": "https://www.rattvik.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler.html"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "oklart",
+      "kort": "Vi har inte kunnat läsa Rättviks regler om alkohol.",
+      "villkor": [
+        "Kommunen har egna ordningsföreskrifter. Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Rättviks ordningsföreskrifter",
+          "url": "https://www.rattvik.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler.html"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på lekplatser och badplatser, och på försäljningsplatser när det är torghandel.",
+        "Hundar får inte vara på begravningsplatser, i slalombackar och i skidspår.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Rättviks kommun om hundar och katter",
+          "url": "https://www.rattvik.se/bygga-bo-och-miljo/djur/husdjur/hundar-och-katter.html"
+        },
+        {
+          "namn": "Rättviks ordningsföreskrifter",
+          "url": "https://www.rattvik.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler.html"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "oklart",
+      "kort": "Vi har inte kunnat läsa Rättviks regler om fyrverkerier.",
+      "villkor": [
+        "Kommunen har egna regler. Fråga kommunen vad som gäller.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Rättviks ordningsföreskrifter",
+          "url": "https://www.rattvik.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler.html"
+        }
+      ]
+    },
+    "talta": {
+      "status": "oklart",
+      "kort": "Vi har inte kunnat läsa Rättviks regler om camping.",
+      "villkor": [
+        "Kommunen har egna ordningsföreskrifter. Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Rättviks ordningsföreskrifter",
+          "url": "https://www.rattvik.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler.html"
+        }
+      ]
+    }
+  }
+}

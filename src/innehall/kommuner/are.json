@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Åre.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Åres ordningsföreskrifter (pdf)",
+          "url": "https://are.se/download/18.1ecb75a5194d8462828e53c/1739795016047/Allm%C3%A4nna%20lokala%20ordningf%C3%B6reskrifter%20f%C3%B6r%20%C3%85re%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Åre och Järpen.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Förbudet gäller också skolgårdar och lekparker.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Åres ordningsföreskrifter (pdf)",
+          "url": "https://are.se/download/18.1ecb75a5194d8462828e53c/1739795016047/Allm%C3%A4nna%20lokala%20ordningf%C3%B6reskrifter%20f%C3%B6r%20%C3%85re%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Åres ordningsföreskrifter (pdf)",
+          "url": "https://are.se/download/18.1ecb75a5194d8462828e53c/1739795016047/Allm%C3%A4nna%20lokala%20ordningf%C3%B6reskrifter%20f%C3%B6r%20%C3%85re%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte i tätorterna utan polisens tillstånd. Det gäller även på nyårsafton.",
+      "villkor": [
+        "Regeln gäller inom detaljplanerat område.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Åres ordningsföreskrifter (pdf)",
+          "url": "https://are.se/download/18.1ecb75a5194d8462828e53c/1739795016047/Allm%C3%A4nna%20lokala%20ordningf%C3%B6reskrifter%20f%C3%B6r%20%C3%85re%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på anvisade platser.",
+        "Camping är också förbjuden på Tossön i Järpen."
+      ],
+      "kallor": [
+        {
+          "namn": "Åres ordningsföreskrifter (pdf)",
+          "url": "https://are.se/download/18.1ecb75a5194d8462828e53c/1739795016047/Allm%C3%A4nna%20lokala%20ordningf%C3%B6reskrifter%20f%C3%B6r%20%C3%85re%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

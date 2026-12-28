@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Täby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Täbys ordningsföreskrifter (pdf)",
+          "url": "https://www.taby.se/download/18.6e9443de19c985b90eb18b1d/1772532936753/lokala-ordningsforeskrifter-gallande-from-1-feb-2026.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte vid Täby centrum och på några andra platser.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Alla områden står i 14 § i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Täbys ordningsföreskrifter (pdf)",
+          "url": "https://www.taby.se/download/18.6e9443de19c985b90eb18b1d/1772532936753/lokala-ordningsforeskrifter-gallande-from-1-feb-2026.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på badplatser, lekplatser och bollplaner, eller inne i Täby centrum.",
+        "Undantag är Hästängen i Gribbylund och anvisad plats vid Rösjöbadet."
+      ],
+      "kallor": [
+        {
+          "namn": "Täbys ordningsföreskrifter (pdf)",
+          "url": "https://www.taby.se/download/18.6e9443de19c985b90eb18b1d/1772532936753/lokala-ordningsforeskrifter-gallande-from-1-feb-2026.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 16.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "I området runt Täby centrum krävs alltid tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Täbys ordningsföreskrifter (pdf)",
+          "url": "https://www.taby.se/download/18.6e9443de19c985b90eb18b1d/1772532936753/lokala-ordningsforeskrifter-gallande-from-1-feb-2026.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på de platser som står i 3 § i föreskrifterna.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Täbys ordningsföreskrifter (pdf)",
+          "url": "https://www.taby.se/download/18.6e9443de19c985b90eb18b1d/1772532936753/lokala-ordningsforeskrifter-gallande-from-1-feb-2026.pdf"
+        }
+      ]
+    }
+  }
+}

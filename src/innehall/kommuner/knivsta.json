@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Knivsta.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Knivstas ordningsföreskrifter (pdf)",
+          "url": "https://knivsta.se/download/18.302bd96e1784b1c754ba5981/1744718831830/Ordningsf%C3%B6reskrifter,%20antagna%202025-03-13.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Kartan finns i bilaga B.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Knivstas ordningsföreskrifter (pdf)",
+          "url": "https://knivsta.se/download/18.302bd96e1784b1c754ba5981/1744718831830/Ordningsf%C3%B6reskrifter,%20antagna%202025-03-13.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom det markerade området i Knivsta.",
+      "villkor": [
+        "Där ska hunden vara kopplad eller hållas under noggrann tillsyn. Kartan finns i bilaga A.",
+        "Koppel gäller på idrottsplatser, motionsspår, plogade isbanor och begravningsplatser.",
+        "Hundar får inte vara på lekplatser och skolgårdar, eller på badplatser 1 maj–30 september utom på hundbad."
+      ],
+      "kallor": [
+        {
+          "namn": "Knivstas ordningsföreskrifter (pdf)",
+          "url": "https://knivsta.se/download/18.302bd96e1784b1c754ba5981/1744718831830/Ordningsf%C3%B6reskrifter,%20antagna%202025-03-13.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig på offentlig plats utan tillstånd.",
+      "villkor": [
+        "I övriga bebyggda områden är det tillåtet på skärtorsdagen, påskafton, valborgsmässoafton och nyårsafton från klockan 20.00 till 01.00.",
+        "Alltid förbjudet inom 200 meter från vård- och äldreboenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Knivstas ordningsföreskrifter (pdf)",
+          "url": "https://knivsta.se/download/18.302bd96e1784b1c754ba5981/1744718831830/Ordningsf%C3%B6reskrifter,%20antagna%202025-03-13.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Knivstas ordningsföreskrifter (pdf)",
+          "url": "https://knivsta.se/download/18.302bd96e1784b1c754ba5981/1744718831830/Ordningsf%C3%B6reskrifter,%20antagna%202025-03-13.pdf"
+        }
+      ]
+    }
+  }
+}

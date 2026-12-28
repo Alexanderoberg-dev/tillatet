@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Grästorp.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Grästorps ordningsföreskrifter (pdf)",
+          "url": "https://www.grastorp.se/download/18.57470ea21924bad42df4325/1728299252754/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gr%C3%A4storps%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller de platser som räknas upp i 3 § i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Grästorps ordningsföreskrifter (pdf)",
+          "url": "https://www.grastorp.se/download/18.57470ea21924bad42df4325/1728299252754/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gr%C3%A4storps%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på motionsspåret Skubbet, begravningsplatser, Forshallspromenaden och gång- och cykelvägen till Tengene kyrkogård.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Grästorps ordningsföreskrifter (pdf)",
+          "url": "https://www.grastorp.se/download/18.57470ea21924bad42df4325/1728299252754/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gr%C3%A4storps%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Grästorps ordningsföreskrifter (pdf)",
+          "url": "https://www.grastorp.se/download/18.57470ea21924bad42df4325/1728299252754/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gr%C3%A4storps%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på anordnade campingplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Grästorps ordningsföreskrifter (pdf)",
+          "url": "https://www.grastorp.se/download/18.57470ea21924bad42df4325/1728299252754/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gr%C3%A4storps%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

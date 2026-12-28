@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Dorotea.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Doroteas ordningsföreskrifter (pdf)",
+          "url": "https://www.dorotea.se/media/cnxlihd3/lokal-ordningsstadga-foer-dorotea-kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller torg, parker, busstationer, badplatser, campingplatser, hembygdsområden och idrottsplatser.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Doroteas ordningsföreskrifter (pdf)",
+          "url": "https://www.dorotea.se/media/cnxlihd3/lokal-ordningsstadga-foer-dorotea-kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller vid torghandel och i skidbackar och spår. I parker gäller koppel 1 maj–30 september.",
+        "Hundar får inte vara på lekplatser, badplatser och begravningsplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Doroteas ordningsföreskrifter (pdf)",
+          "url": "https://www.dorotea.se/media/cnxlihd3/lokal-ordningsstadga-foer-dorotea-kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Doroteas ordningsföreskrifter (pdf)",
+          "url": "https://www.dorotea.se/media/cnxlihd3/lokal-ordningsstadga-foer-dorotea-kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden i kommunens fritidsområden, utom på platser och tider som kommunen har bestämt.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Doroteas ordningsföreskrifter (pdf)",
+          "url": "https://www.dorotea.se/media/cnxlihd3/lokal-ordningsstadga-foer-dorotea-kommun.pdf"
+        }
+      ]
+    }
+  }
+}

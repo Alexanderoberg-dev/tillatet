@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Avesta.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Avestas ordningsföreskrifter (pdf)",
+          "url": "https://avesta.se/globalassets/for-alla-sidor/kommun-och-demokrati/styrande-dokument/lokala-ordningsforeskrifter/lokala-ordningsforeskrifter-20261104-ver_06.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Avesta och på några andra platser.",
+      "villkor": [
+        "Kartor finns i föreskrifternas bilagor.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Avestas ordningsföreskrifter (pdf)",
+          "url": "https://avesta.se/globalassets/for-alla-sidor/kommun-och-demokrati/styrande-dokument/lokala-ordningsforeskrifter/lokala-ordningsforeskrifter-20261104-ver_06.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på lekplatser, badplatser, begravningsplatser, motionsspår, idrottsplatser och campingplatser och i Stadshusparken.",
+        "Hundar får inte vara på badplatser 15 maj–15 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Avestas ordningsföreskrifter (pdf)",
+          "url": "https://avesta.se/globalassets/for-alla-sidor/kommun-och-demokrati/styrande-dokument/lokala-ordningsforeskrifter/lokala-ordningsforeskrifter-20261104-ver_06.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på valborgsmässoafton och nyårsafton, från klockan 20.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "I Avesta centrum och Gamla byn krävs alltid tillstånd.",
+        "Alltid förbjudet inom 250 meter från vårdboenden, begravningsplatser och kyrkogårdar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Avestas ordningsföreskrifter (pdf)",
+          "url": "https://avesta.se/globalassets/for-alla-sidor/kommun-och-demokrati/styrande-dokument/lokala-ordningsforeskrifter/lokala-ordningsforeskrifter-20261104-ver_06.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på anordnade campingplatser.",
+        "Camping är också förbjuden i industriområden och områden för annan rekreation."
+      ],
+      "kallor": [
+        {
+          "namn": "Avestas ordningsföreskrifter (pdf)",
+          "url": "https://avesta.se/globalassets/for-alla-sidor/kommun-och-demokrati/styrande-dokument/lokala-ordningsforeskrifter/lokala-ordningsforeskrifter-20261104-ver_06.pdf"
+        }
+      ]
+    }
+  }
+}

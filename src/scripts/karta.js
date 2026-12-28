@@ -2,6 +2,8 @@
 // Här läggs det till att bitarna lyfter, att kartan zoomar och att sidan byts utan omladdning.
 const svg = document.querySelector('#karta');
 const namnlager = document.querySelector('#namn');
+const stader = [...document.querySelectorAll('#stader span')];
+const lansram = document.querySelector('#lansram');
 const lyftlager = document.querySelector('#lyft');
 const etikett = document.querySelector('#etikett');
 const panel = document.querySelector('#panel');
@@ -10,14 +12,31 @@ const SVG = 'http://www.w3.org/2000/svg';
 const lugn = matchMedia('(prefers-reduced-motion: reduce)');
 const SIDOR = 6; // antal lager som bildar kanten på en lyft bit
 
-// Hela landet får en tjock kant, så att det ligger som en skiva på bordet
-const land = [...svg.querySelectorAll('#lan path')].map((p) => p.getAttribute('d')).join('');
-for (const i of [1, 0.66, 0.33]) {
+function rita(lager, bana, varden = {}) {
   const p = document.createElementNS(SVG, 'path');
-  p.setAttribute('d', land);
-  p.style.setProperty('--i', i);
-  svg.querySelector('#sockel').append(p);
+  p.setAttribute('d', bana);
+  for (const [namn, varde] of Object.entries(varden)) p.style.setProperty(namn, varde);
+  lager.append(p);
+  return p;
 }
+
+const lanbitar = [...svg.querySelectorAll('#lan a')];
+const banaFor = (lank) => lank.querySelector('path').getAttribute('d');
+const land = lanbitar.map(banaFor).join('');
+
+// Grunt vatten längs kusten, en mjuk skugga och ljus som faller in från norr
+for (const bredd of [44, 26, 11]) rita(svg.querySelector('#kust'), land, { '--bredd': bredd });
+rita(svg.querySelector('#kust'), land).setAttribute('class', 'markskugga');
+svg.querySelector('#dager').setAttribute('d', land);
+
+// Varje län får en tjock kant i sin egen färg, så att landet ligger som en skiva på bordet
+const kanter = new Map(lanbitar.map((lank) => {
+  const g = document.createElementNS(SVG, 'g');
+  g.setAttribute('class', lank.classList.contains('ifylld') ? 'ifylld' : '');
+  for (const i of [1, 0.66, 0.33]) rita(g, banaFor(lank), { '--i': i });
+  svg.querySelector('#sockel').append(g);
+  return [lank, g];
+}));
 
 /* ---------- Lyfta bitar ---------- */
 
@@ -58,6 +77,7 @@ function peka(lank) {
   sank(hovrad?.g);
   hovrad = null;
   namnlager.querySelector('.hovrad')?.classList.remove('hovrad');
+  for (const s of stader) s.classList.toggle('hovrad', Boolean(lank?.dataset.slug) && s.dataset.lan === lank.dataset.slug);
   // Etiketten behövs bara när namnet inte redan syns på kartan
   const namn = lank && namnFor(lank);
   const svar = lank && svarstext(lank);
@@ -72,6 +92,11 @@ function peka(lank) {
 function flyttaEtikett(x, y) {
   const ram = yta.getBoundingClientRect();
   etikett.style.translate = `calc(${x - ram.left}px - 50%) calc(${y - ram.top}px - 100% - 22px)`;
+}
+
+function etikettOver(bit) {
+  const r = bit.getBoundingClientRect();
+  flyttaEtikett(r.left + r.width / 2, r.top + r.height / 2);
 }
 
 // Det län man redan är inne i ska inte lyfta
@@ -103,9 +128,7 @@ const bitForLank = (mal) => {
 panel.addEventListener('pointerover', (e) => {
   const bit = e.pointerType !== 'touch' && bitForLank(e.target);
   peka(bit || null);
-  if (!bit) return;
-  const r = bit.getBoundingClientRect();
-  flyttaEtikett(r.left + r.width / 2, r.top + r.height / 2);
+  if (bit) etikettOver(bit);
 });
 panel.addEventListener('pointerleave', () => peka(null));
 
@@ -136,9 +159,19 @@ function fargaKartan() {
   if (filter) document.body.dataset.filter = filter;
   else delete document.body.dataset.filter;
   const satt = (el, status) => (status ? (el.dataset.status = status) : delete el.dataset.status);
+  // En tydlig ram runt länet man är inne i
+  lansram.setAttribute('d', '');
   for (const bit of svg.querySelectorAll('#lan a, #kommuner a')) {
     const status = svarFor(bit)[0]?.[0];
     satt(bit, status);
+    for (const s of stader) if (s.dataset.lan === bit.dataset.slug) satt(s, status);
+    const kant = kanter.get(bit);
+    if (kant) {
+      if (bit.dataset.slug === document.body.dataset.lan) lansram.setAttribute('d', banaFor(bit));
+      satt(kant, status);
+      // Med filter på har kommunerna olika färg, då får länet en neutral kant
+      kant.classList.toggle('oppen', !filter && bit.dataset.slug === document.body.dataset.lan);
+    }
     const ilista = panel.querySelector(`.lista a[href="${bit.getAttribute('href')}"]`);
     if (ilista) satt(ilista, status);
     const namn = !bit.dataset.slug && namnlager.querySelector(`[data-namn="${bit.dataset.namn}"]`);
@@ -179,6 +212,40 @@ filterval.addEventListener('change', () => {
 });
 filterval.addEventListener('submit', (e) => e.preventDefault());
 
+/* ---------- Städer ---------- */
+
+// Namnet hamnar till höger, till vänster, ovanför eller under punkten, där det finns plats.
+// Får det inte plats alls visas staden först när man zoomar in.
+function placeraStader(paSkarmen) {
+  // Knapparna och filtret ligger ovanpå kartan, där får inget namn hamna
+  const mitt = stader[0].parentElement.getBoundingClientRect();
+  const upptaget = [...yta.querySelectorAll('.zoom, #filter')].map((el) => {
+    const r = el.getBoundingClientRect();
+    return [r.left - mitt.left, r.top - mitt.top, r.right - mitt.left, r.bottom - mitt.top];
+  });
+  const inzoomad = grund()[2] / tal(svg.getAttribute('viewBox'))[2] > 1.3;
+  const krockar = (r) => upptaget.some((u) => r[0] < u[2] && r[2] > u[0] && r[1] < u[3] && r[3] > u[1]);
+  for (const s of stader) {
+    s.hidden = s.dataset.mindre === 'true' && !inzoomad;
+    if (s.hidden) continue;
+    const [x, y] = paSkarmen(s.dataset);
+    const w = s.textContent.length * 7 + 2;
+    const lagen = {
+      hoger: [x + 6, y - 9, x + 10 + w, y + 9],
+      vanster: [x - 10 - w, y - 9, x - 6, y + 9],
+      ovan: [x - w / 2, y - 24, x + w / 2, y - 6],
+      under: [x - w / 2, y + 6, x + w / 2, y + 24],
+    };
+    const prick = [x - 6, y - 6, x + 6, y + 6];
+    const lage = !krockar(prick) && Object.keys(lagen).find((l) => !krockar(lagen[l]));
+    s.hidden = !lage;
+    if (!lage) continue;
+    s.dataset.lage = lage;
+    s.style.translate = `${x}px ${y}px`;
+    upptaget.push(prick, lagen[lage]);
+  }
+}
+
 /* ---------- Zoom ---------- */
 
 // Höjd, skugga och text anges i pixlar men ritas i kartans enheter
@@ -192,13 +259,15 @@ function anpassaSkala() {
   // Här räknas ut var på skärmen varje kommun hamnar.
   const lutning = new DOMMatrix(getComputedStyle(svg).transform);
   const avstand = parseFloat(getComputedStyle(yta).perspective);
-  for (const n of namnlager.children) {
-    const p = lutning.transformPoint({
-      x: (n.dataset.x - x0 - b / 2) * skala,
-      y: (n.dataset.y - y0 - h / 2) * skala,
-    });
+  const paSkarmen = ({ x, y }) => {
+    const p = lutning.transformPoint({ x: (x - x0 - b / 2) * skala, y: (y - y0 - h / 2) * skala });
     const narhet = avstand / (avstand - p.z); // över 1 = nära betraktaren
-    n.style.translate = `calc(${p.x * narhet}px - 50%) calc(${p.y * narhet}px - 50%)`;
+    return [p.x * narhet, p.y * narhet, narhet];
+  };
+  if (document.body.dataset.niva === 'sverige') placeraStader(paSkarmen);
+  for (const n of namnlager.children) {
+    const [x, y, narhet] = paSkarmen(n.dataset);
+    n.style.translate = `calc(${x}px - 50%) calc(${y}px - 50%)`;
     n.hidden = n.textContent.length * 7.6 > n.dataset.bredd * skala * narhet * 0.8;
   }
 }
@@ -211,7 +280,12 @@ function zooma(till) {
   visaZoomlage();
   const mal = till.split(' ').map(Number);
   const fran = svg.getAttribute('viewBox').split(' ').map(Number);
-  const klar = () => { svg.setAttribute('viewBox', till); anpassaSkala(); };
+  const klar = () => {
+    svg.setAttribute('viewBox', till);
+    anpassaSkala();
+    // Pekar man i listan medan kartan zoomar ska etiketten följa med
+    if (hovrad && panel.matches(':hover')) { const { lank } = hovrad; peka(null); peka(lank); etikettOver(lank); }
+  };
   if (lugn.matches || fran.every((v, i) => v === mal[i])) return klar();
   const start = performance.now();
   const steg = (nu) => {

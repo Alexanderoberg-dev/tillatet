@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Åtvidaberg.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Åtvidabergs ordningsföreskrifter (pdf)",
+          "url": "https://www.atvidaberg.se/download/18.62027721647de25f8b2c0d9/1669639448561/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Åtvidaberg.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Området omfattar bland annat resecentrum, Oxtorgsgatan och Bruksgatan. Fler platser finns i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Åtvidabergs ordningsföreskrifter (pdf)",
+          "url": "https://www.atvidaberg.se/download/18.62027721647de25f8b2c0d9/1669639448561/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg och i parker.",
+      "villkor": [
+        "Koppel gäller också på gång- och cykelvägar, begravningsplatser och motionsspår.",
+        "Hundar får inte vara på badplatser 15 maj–15 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Åtvidabergs ordningsföreskrifter (pdf)",
+          "url": "https://www.atvidaberg.se/download/18.62027721647de25f8b2c0d9/1669639448561/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på valborgsmässoafton och nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet i centrala Åtvidaberg. Kartan finns i bilaga 3.",
+        "Vid kyrkogårdar, vårdhem och äldreboenden krävs alltid tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Åtvidabergs ordningsföreskrifter (pdf)",
+          "url": "https://www.atvidaberg.se/download/18.62027721647de25f8b2c0d9/1669639448561/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Åtvidabergs ordningsföreskrifter (pdf)",
+          "url": "https://www.atvidaberg.se/download/18.62027721647de25f8b2c0d9/1669639448561/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

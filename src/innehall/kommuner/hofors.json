@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hofors.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Hofors ordningsföreskrifter (pdf)",
+          "url": "https://hofors.se/download/18.4ff4980818df866912c6d43/1714393834836/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20-%20antagna%202024.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Hofors och Torsåker.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller också lekplatser, idrottsplatser, skolgårdar och områdena vid Hofors kyrka och Ankdammen.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Hofors ordningsföreskrifter (pdf)",
+          "url": "https://hofors.se/download/18.4ff4980818df866912c6d43/1714393834836/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20-%20antagna%202024.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg och gångbanor i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på begravningsplatser, lekplatser och motionsspår.",
+        "Kommunens hundrastplatser är undantagna.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Hofors ordningsföreskrifter (pdf)",
+          "url": "https://hofors.se/download/18.4ff4980818df866912c6d43/1714393834836/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20-%20antagna%202024.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton 21–01 och påskafton och valborg 19–23.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Ta stor hänsyn till djur.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Hofors ordningsföreskrifter (pdf)",
+          "url": "https://hofors.se/download/18.4ff4980818df866912c6d43/1714393834836/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20-%20antagna%202024.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "Det gäller till exempel torg, badplatser, parker och kyrkogårdar.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Hofors ordningsföreskrifter (pdf)",
+          "url": "https://hofors.se/download/18.4ff4980818df866912c6d43/1714393834836/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20-%20antagna%202024.pdf"
+        }
+      ]
+    }
+  }
+}

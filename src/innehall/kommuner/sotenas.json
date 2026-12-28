@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sotenäs.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Sotenäs ordningsföreskrifter (pdf)",
+          "url": "https://www.sotenas.se/download/18.5f7820591805fb6a474b4cf3/1651730931968/G%C3%A4llande%20lokala%20ordningsf%C3%B6reskrifter%20KF%202022-03-23%20Lst%202022-05-02.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på Smögenbryggan och i hamnen i Kungshamn.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Fler områden finns på kartorna i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Sotenäs ordningsföreskrifter (pdf)",
+          "url": "https://www.sotenas.se/download/18.5f7820591805fb6a474b4cf3/1651730931968/G%C3%A4llande%20lokala%20ordningsf%C3%B6reskrifter%20KF%202022-03-23%20Lst%202022-05-02.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på begravningsplatser och badplatser.",
+        "Hundar får inte vara på badplatser 1 maj–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Sotenäs ordningsföreskrifter (pdf)",
+          "url": "https://www.sotenas.se/download/18.5f7820591805fb6a474b4cf3/1651730931968/G%C3%A4llande%20lokala%20ordningsf%C3%B6reskrifter%20KF%202022-03-23%20Lst%202022-05-02.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i de äldre delarna av samhällena.",
+      "villkor": [
+        "Förbudet gäller markerade områden i Hovenäset, Smögen, Malmön, Hunnebostrand, Bovallstrand, Väjern och Kungshamn.",
+        "Alltid förbjudet inom 200 meter från Hunnebohemmet och Kvarnbergshemmet.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Sotenäs ordningsföreskrifter (pdf)",
+          "url": "https://www.sotenas.se/download/18.5f7820591805fb6a474b4cf3/1651730931968/G%C3%A4llande%20lokala%20ordningsf%C3%B6reskrifter%20KF%202022-03-23%20Lst%202022-05-02.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Sotenäs ordningsföreskrifter (pdf)",
+          "url": "https://www.sotenas.se/download/18.5f7820591805fb6a474b4cf3/1651730931968/G%C3%A4llande%20lokala%20ordningsf%C3%B6reskrifter%20KF%202022-03-23%20Lst%202022-05-02.pdf"
+        }
+      ]
+    }
+  }
+}

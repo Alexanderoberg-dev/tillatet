@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Boden.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Bodens ordningsföreskrifter (pdf)",
+          "url": "https://boden.se/download/18.285d4ca51991385e83c11618/1757484978054/Fo%CC%88reskrifter:%20Ordning.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Boden.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Kartan finns i bilaga 1.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Bodens ordningsföreskrifter (pdf)",
+          "url": "https://boden.se/download/18.285d4ca51991385e83c11618/1757484978054/Fo%CC%88reskrifter:%20Ordning.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Områden med fritidshus är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Bodens ordningsföreskrifter (pdf)",
+          "url": "https://boden.se/download/18.285d4ca51991385e83c11618/1757484978054/Fo%CC%88reskrifter:%20Ordning.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I centrala Boden bara på påskafton, valborgsmässoafton och nyårsafton.",
+      "villkor": [
+        "Sluttiden är klockan 03.00. Kartan finns i bilaga 4.",
+        "Andra tider krävs polisens tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Bodens ordningsföreskrifter (pdf)",
+          "url": "https://boden.se/download/18.285d4ca51991385e83c11618/1757484978054/Fo%CC%88reskrifter:%20Ordning.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du får bara campa på anvisade platser."
+      ],
+      "kallor": [
+        {
+          "namn": "Bodens ordningsföreskrifter (pdf)",
+          "url": "https://boden.se/download/18.285d4ca51991385e83c11618/1757484978054/Fo%CC%88reskrifter:%20Ordning.pdf"
+        }
+      ]
+    }
+  }
+}

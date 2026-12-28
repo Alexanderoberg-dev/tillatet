@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mellerud.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Melleruds ordningsföreskrifter (pdf)",
+          "url": "https://www.mellerud.se/media/0xdb3in3/allm%C3%A4nna-lokala-ordningsf%C3%B6reskrifter-f%C3%B6r-melleruds-kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet. Det gäller också kommunens lekplatser.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Melleruds ordningsföreskrifter (pdf)",
+          "url": "https://www.mellerud.se/media/0xdb3in3/allm%C3%A4nna-lokala-ordningsf%C3%B6reskrifter-f%C3%B6r-melleruds-kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på begravningsplatser och badplatser och i parker. Kartan finns i bilaga 1.",
+        "Hundar får bara bada där det står på badplatsens skylt.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Melleruds ordningsföreskrifter (pdf)",
+          "url": "https://www.mellerud.se/media/0xdb3in3/allm%C3%A4nna-lokala-ordningsf%C3%B6reskrifter-f%C3%B6r-melleruds-kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte nära vårdboenden och kyrkogårdar.",
+      "villkor": [
+        "Inom 100 meter från sjukhem, äldreboenden, begravningsplatser och kyrkogårdar krävs polisens tillstånd.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Melleruds ordningsföreskrifter (pdf)",
+          "url": "https://www.mellerud.se/media/0xdb3in3/allm%C3%A4nna-lokala-ordningsf%C3%B6reskrifter-f%C3%B6r-melleruds-kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, bara på platser som är anvisade för camping.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Melleruds ordningsföreskrifter (pdf)",
+          "url": "https://www.mellerud.se/media/0xdb3in3/allm%C3%A4nna-lokala-ordningsf%C3%B6reskrifter-f%C3%B6r-melleruds-kommun.pdf"
+        }
+      ]
+    }
+  }
+}

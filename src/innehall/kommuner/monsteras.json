@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mönsterås.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Mönsterås ordningsföreskrifter (pdf)",
+          "url": "https://www.monsteras.se/app/uploads/2025/09/Lokala-ordningsforeskrifter-antagna-20250616_komprimerad.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Mönsterås och Blomstermåla.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där och på skolgårdar. Kartan finns i bilaga 3.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Mönsterås ordningsföreskrifter (pdf)",
+          "url": "https://www.monsteras.se/app/uploads/2025/09/Lokala-ordningsforeskrifter-antagna-20250616_komprimerad.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på badplatser och lekplatser, utom på hundbad.",
+        "Hundar får inte vara på kommunens badplatser 15 maj–15 september, utom på hundbad."
+      ],
+      "kallor": [
+        {
+          "namn": "Mönsterås ordningsföreskrifter (pdf)",
+          "url": "https://www.monsteras.se/app/uploads/2025/09/Lokala-ordningsforeskrifter-antagna-20250616_komprimerad.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte utan polisens tillstånd om du är nära hus, människor eller djur. Det gäller även på nyårsafton.",
+      "villkor": [
+        "Kommunen hade tidigare en fast tid på nyårsafton, men länsstyrelsen har upphävt den.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Mönsterås kommun om fyrverkerier",
+          "url": "https://www.monsteras.se/bo-bygga-och-miljo/brandskydd-sotning/fyrverkerier/"
+        },
+        {
+          "namn": "Mönsterås ordningsföreskrifter (pdf)",
+          "url": "https://www.monsteras.se/app/uploads/2025/09/Lokala-ordningsforeskrifter-antagna-20250616_komprimerad.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Undantag finns där marken är upplåten för camping.",
+        "Det gäller också att sova i bil, husbil eller husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Mönsterås ordningsföreskrifter (pdf)",
+          "url": "https://www.monsteras.se/app/uploads/2025/09/Lokala-ordningsforeskrifter-antagna-20250616_komprimerad.pdf"
+        }
+      ]
+    }
+  }
+}

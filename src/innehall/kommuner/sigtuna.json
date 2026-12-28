@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sigtuna.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Sigtunas ordningsföreskrifter",
+          "url": "https://lagen.se/myndigheter/foreskrifter/01fs/2012-46"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i markerade områden i Märsta och Sigtuna.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Kartor finns i bilaga 1–3.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Sigtunas ordningsföreskrifter",
+          "url": "https://lagen.se/myndigheter/foreskrifter/01fs/2012-46"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på torg, bollplaner, idrottsplatser och begravningsplatser och i parker. Hundrastplatser är undantagna.",
+        "Hundar får inte vara på lekplatser, skolgårdar och förskolegårdar, eller på badplatser i maj–september."
+      ],
+      "kallor": [
+        {
+          "namn": "Sigtunas ordningsföreskrifter",
+          "url": "https://lagen.se/myndigheter/foreskrifter/01fs/2012-46"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns risk för skada eller störning.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Nära Arlanda finns särskilda regler från Transportstyrelsen.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Sigtuna kommun om fyrverkerier",
+          "url": "https://www.sigtuna.se/bygga-bo-och-miljo/skotsel-av-utemiljo-och-renhallning/eldning-och-fyrverkerier/fyrverkerier.html"
+        },
+        {
+          "namn": "Sigtunas ordningsföreskrifter",
+          "url": "https://lagen.se/myndigheter/foreskrifter/01fs/2012-46"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Sigtunas ordningsföreskrifter",
+          "url": "https://lagen.se/myndigheter/foreskrifter/01fs/2012-46"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Valdemarsvik.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Valdemarsviks ordningsföreskrifter (pdf)",
+          "url": "https://www.valdemarsvik.se/wp-content/uploads/2019/04/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller kyrkogårdar och de områden som är markerade på kartorna i bilaga 4, 5 och 6.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Valdemarsviks ordningsföreskrifter (pdf)",
+          "url": "https://www.valdemarsvik.se/wp-content/uploads/2019/04/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser 1 maj–30 september, inom de markerade områdena.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Valdemarsviks ordningsföreskrifter (pdf)",
+          "url": "https://www.valdemarsvik.se/wp-content/uploads/2019/04/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på valborgsmässoafton och nyårsafton, från klockan 20.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Håll avstånd till bostadshus. Alltid förbjudet på begravningsplatser.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Valdemarsviks ordningsföreskrifter (pdf)",
+          "url": "https://www.valdemarsvik.se/wp-content/uploads/2019/04/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, bara på platser som är avsedda för camping.",
+      "villkor": [
+        "Det gäller både tält, husbil och husvagn.",
+        "Camping är förbjuden på badplatserna Sandgärdet och Ken."
+      ],
+      "kallor": [
+        {
+          "namn": "Valdemarsviks ordningsföreskrifter (pdf)",
+          "url": "https://www.valdemarsvik.se/wp-content/uploads/2019/04/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Arboga.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Arbogas ordningsföreskrifter (pdf)",
+          "url": "https://arboga.se/download/18.118ff2918412ae675812e/1666774688325/Lokala%20ordningsf%C3%B6reskrifter%202022.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom det markerade området.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Området visas i bilaga 1.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Arbogas ordningsföreskrifter (pdf)",
+          "url": "https://arboga.se/download/18.118ff2918412ae675812e/1666774688325/Lokala%20ordningsf%C3%B6reskrifter%202022.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på kyrkogårdar, eller inom 20 meter från vattnet på badplatser 1 juni–15 september. Hundbad är undantagna.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Arbogas ordningsföreskrifter (pdf)",
+          "url": "https://arboga.se/download/18.118ff2918412ae675812e/1666774688325/Lokala%20ordningsf%C3%B6reskrifter%202022.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på valborgsmässoafton och nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiden gäller i Arboga, Götlunda och Medåker.",
+        "Alltid förbjudet på Hjälmaren och Arbogaån. Fler förbud står i 23 och 24 §.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Arbogas ordningsföreskrifter (pdf)",
+          "url": "https://arboga.se/download/18.118ff2918412ae675812e/1666774688325/Lokala%20ordningsf%C3%B6reskrifter%202022.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "Ställplatser för husbil och husvagn är undantagna.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Arbogas ordningsföreskrifter (pdf)",
+          "url": "https://arboga.se/download/18.118ff2918412ae675812e/1666774688325/Lokala%20ordningsf%C3%B6reskrifter%202022.pdf"
+        }
+      ]
+    }
+  }
+}

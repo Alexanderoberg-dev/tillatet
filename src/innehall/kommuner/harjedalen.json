@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Härjedalen.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Härjedalens ordningsföreskrifter",
+          "url": "https://www.herjedalen.se/kommun-och-politik/styrdokument-och-regler/att-vistas-i-harjedalens-kommun/allmanna-lokala-ordningsforeskrifter-for-harjedalens-kommun.html"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorternas centrum och på vissa andra platser.",
+      "villkor": [
+        "Även folköl är förbjudet där.",
+        "Förbudet gäller bland annat torg, parker, skolor och idrottsplatser i de områden som föreskrifterna räknar upp.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Härjedalens ordningsföreskrifter",
+          "url": "https://www.herjedalen.se/kommun-och-politik/styrdokument-och-regler/att-vistas-i-harjedalens-kommun/allmanna-lokala-ordningsforeskrifter-for-harjedalens-kommun.html"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Det gäller Sveg, Lillhärdal, Ytterhogdal, Lofsdalen, Vemdalen, Hede och Funäsdalen, och på skidspår, motionsspår, idrottsplatser och begravningsplatser.",
+        "Hundar får inte vara på badplatser och i lekparker 1 maj–1 september.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Härjedalens ordningsföreskrifter",
+          "url": "https://www.herjedalen.se/kommun-och-politik/styrdokument-och-regler/att-vistas-i-harjedalens-kommun/allmanna-lokala-ordningsforeskrifter-for-harjedalens-kommun.html"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton 19.00–00.30 och påskafton och valborg 19–23.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Smällare är förbjudna.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Härjedalens ordningsföreskrifter",
+          "url": "https://www.herjedalen.se/kommun-och-politik/styrdokument-och-regler/att-vistas-i-harjedalens-kommun/allmanna-lokala-ordningsforeskrifter-for-harjedalens-kommun.html"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Härjedalens ordningsföreskrifter",
+          "url": "https://www.herjedalen.se/kommun-och-politik/styrdokument-och-regler/att-vistas-i-harjedalens-kommun/allmanna-lokala-ordningsforeskrifter-for-harjedalens-kommun.html"
+        }
+      ]
+    }
+  }
+}

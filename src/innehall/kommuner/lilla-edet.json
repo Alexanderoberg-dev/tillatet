@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Lilla Edet.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Lilla Edets ordningsföreskrifter (pdf)",
+          "url": "https://lillaedet.se/download/18.465e3be018529d9c61f3dbf/1672320698796/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20med%20kartbilaga.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Lilla Edet och Lödöse.",
+      "villkor": [
+        "Starköl och starkare drycker är förbjudna där.",
+        "Förbudet gäller också Ströms slottspark och några andra platser. Kartan finns i bilagan.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Lilla Edets ordningsföreskrifter (pdf)",
+          "url": "https://lillaedet.se/download/18.465e3be018529d9c61f3dbf/1672320698796/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20med%20kartbilaga.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte bada på badplatser 1 juni–31 augusti."
+      ],
+      "kallor": [
+        {
+          "namn": "Lilla Edets ordningsföreskrifter (pdf)",
+          "url": "https://lillaedet.se/download/18.465e3be018529d9c61f3dbf/1672320698796/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20med%20kartbilaga.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton 18–01 och påskafton 18–23.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Alltid förbjudet inom 100 meter från vissa vårdboenden. De står i föreskrifterna.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Lilla Edets ordningsföreskrifter (pdf)",
+          "url": "https://lillaedet.se/download/18.465e3be018529d9c61f3dbf/1672320698796/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20med%20kartbilaga.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Camping är förbjuden på all offentlig plats utom naturmark.",
+        "Förbudet gäller till exempel slottsparken, idrottsplatser, lekplatser, badplatser och begravningsplatser.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Lilla Edets ordningsföreskrifter (pdf)",
+          "url": "https://lillaedet.se/download/18.465e3be018529d9c61f3dbf/1672320698796/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20med%20kartbilaga.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Älvdalen.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvdalens ordningsföreskrifter (pdf)",
+          "url": "https://alvdalen.se/download/18.49aea3841699f115d841afef/1568384913991/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Älvdalen, Särna och Idre.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Kartor finns i bilaga 4, 5 och 6.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvdalens ordningsföreskrifter (pdf)",
+          "url": "https://alvdalen.se/download/18.49aea3841699f115d841afef/1568384913991/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja",
+      "kort": "Ja, om du har kontroll över hunden.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter har inget allmänt koppeltvång.",
+        "Du måste plocka upp efter hunden i tätorterna.",
+        "I naturen ska hunden hållas så att den inte stör vilda djur 1 mars–20 augusti. Naturreservat kan ha koppeltvång."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvdalens ordningsföreskrifter (pdf)",
+          "url": "https://alvdalen.se/download/18.49aea3841699f115d841afef/1568384913991/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton 21–01 och påskafton och valborg 19–23.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Ta stor hänsyn till djur och brandfara.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvdalens ordningsföreskrifter (pdf)",
+          "url": "https://alvdalen.se/download/18.49aea3841699f115d841afef/1568384913991/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i vissa områden i Älvdalen.",
+      "villkor": [
+        "Förbudsområdena visas i bilaga 7 och 8. Där finns också iordningställda platser där camping är tillåten.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvdalens ordningsföreskrifter (pdf)",
+          "url": "https://alvdalen.se/download/18.49aea3841699f115d841afef/1568384913991/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

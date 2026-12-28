@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tibro.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Tibros ordningsföreskrifter (pdf)",
+          "url": "https://www.tibro.se/globalassets/b.-dokumentkatalog-for-tibro.se/01.-kommun-och-politik/styrdokument/samhallsbyggnad/allmanna-lokala-ordningsforeskrifter-tibro-kommun-reviderade-2026-12-14.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum, järnvägsparken och stadsparken.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Centrumområdet går mellan Storgatan, Fredsgatan och Centrumgatan.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Tibros ordningsföreskrifter (pdf)",
+          "url": "https://www.tibro.se/globalassets/b.-dokumentkatalog-for-tibro.se/01.-kommun-och-politik/styrdokument/samhallsbyggnad/allmanna-lokala-ordningsforeskrifter-tibro-kommun-reviderade-2026-12-14.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser vid Örlen och i Fagersanna.",
+        "På Stationsbadet i Fagersanna får hundar vara mellan klockan 20.00 och 08.00."
+      ],
+      "kallor": [
+        {
+          "namn": "Tibros ordningsföreskrifter (pdf)",
+          "url": "https://www.tibro.se/globalassets/b.-dokumentkatalog-for-tibro.se/01.-kommun-och-politik/styrdokument/samhallsbyggnad/allmanna-lokala-ordningsforeskrifter-tibro-kommun-reviderade-2026-12-14.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd.",
+        "Tiderna gäller i områden med sammanhållen bebyggelse.",
+        "Alltid förbjudet inom 100 meter från äldreboenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Tibros ordningsföreskrifter (pdf)",
+          "url": "https://www.tibro.se/globalassets/b.-dokumentkatalog-for-tibro.se/01.-kommun-och-politik/styrdokument/samhallsbyggnad/allmanna-lokala-ordningsforeskrifter-tibro-kommun-reviderade-2026-12-14.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Du behöver polisens tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Tibros ordningsföreskrifter (pdf)",
+          "url": "https://www.tibro.se/globalassets/b.-dokumentkatalog-for-tibro.se/01.-kommun-och-politik/styrdokument/samhallsbyggnad/allmanna-lokala-ordningsforeskrifter-tibro-kommun-reviderade-2026-12-14.pdf"
+        }
+      ]
+    }
+  }
+}

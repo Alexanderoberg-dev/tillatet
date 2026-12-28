@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Smedjebacken.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Smedjebackens ordningsföreskrifter (pdf)",
+          "url": "https://www.smedjebacken.se/download/18.1e96e78f16fa84a5d14a393/1579616884337/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Smedjebacken och på några andra platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Förbudet gäller också Prästabadet, Risingsbobadet och området vid Folkets park i Söderbärke.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Smedjebackens ordningsföreskrifter (pdf)",
+          "url": "https://www.smedjebacken.se/download/18.1e96e78f16fa84a5d14a393/1579616884337/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på badplatser, lekplatser, motionsspår och begravningsplatser och vid torghandel.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Smedjebackens ordningsföreskrifter (pdf)",
+          "url": "https://www.smedjebacken.se/download/18.1e96e78f16fa84a5d14a393/1579616884337/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Smedjebacken.",
+      "villkor": [
+        "Där krävs polisens tillstånd.",
+        "Alltid förbjudet inom 150 meter från Allégården, Munkbogården, Solhöjden, Risingsbo vårdhem och Hedgården.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Smedjebackens ordningsföreskrifter (pdf)",
+          "url": "https://www.smedjebacken.se/download/18.1e96e78f16fa84a5d14a393/1579616884337/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Smedjebackens ordningsföreskrifter (pdf)",
+          "url": "https://www.smedjebacken.se/download/18.1e96e78f16fa84a5d14a393/1579616884337/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

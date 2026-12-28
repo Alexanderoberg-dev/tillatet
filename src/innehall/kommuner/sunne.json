@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sunne.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Sunnes ordningsföreskrifter (pdf)",
+          "url": "https://www.sunne.se/globalassets/dokument/7.-kommun-och-politik/kommunfakta/forfattningssamling/bygga-bo-och-miljo/lokala-ordningsforeskrifter-for-sunne-kommun-kf-2022-06-27-ny-mall.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Sunne.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Vid Kolsnäsuddens folkpark gäller förbudet från fredag klockan 17 till söndag klockan 08, och under Fryksdalsdansen.",
+        "På Skäggebergsskolans skolgård gäller förbudet kvällar, nätter och helger.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Sunnes ordningsföreskrifter (pdf)",
+          "url": "https://www.sunne.se/globalassets/dokument/7.-kommun-och-politik/kommunfakta/forfattningssamling/bygga-bo-och-miljo/lokala-ordningsforeskrifter-for-sunne-kommun-kf-2022-06-27-ny-mall.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg och i parker.",
+      "villkor": [
+        "Koppel gäller också på lekplatser.",
+        "Vid några förskolor får hundar inte vara kvällar, nätter och helger."
+      ],
+      "kallor": [
+        {
+          "namn": "Sunnes ordningsföreskrifter (pdf)",
+          "url": "https://www.sunne.se/globalassets/dokument/7.-kommun-och-politik/kommunfakta/forfattningssamling/bygga-bo-och-miljo/lokala-ordningsforeskrifter-for-sunne-kommun-kf-2022-06-27-ny-mall.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte vid seniorboendet Allégården.",
+      "villkor": [
+        "Området visas i bilaga 5.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Sunnes ordningsföreskrifter (pdf)",
+          "url": "https://www.sunne.se/globalassets/dokument/7.-kommun-och-politik/kommunfakta/forfattningssamling/bygga-bo-och-miljo/lokala-ordningsforeskrifter-for-sunne-kommun-kf-2022-06-27-ny-mall.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Sunnes ordningsföreskrifter (pdf)",
+          "url": "https://www.sunne.se/globalassets/dokument/7.-kommun-och-politik/kommunfakta/forfattningssamling/bygga-bo-och-miljo/lokala-ordningsforeskrifter-for-sunne-kommun-kf-2022-06-27-ny-mall.pdf"
+        }
+      ]
+    }
+  }
+}

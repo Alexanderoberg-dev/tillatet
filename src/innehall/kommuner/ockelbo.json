@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ockelbo.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Ockelbos ordningsföreskrifter (pdf)",
+          "url": "https://ockelbo.se/download/18.4737f1df1980752c7d185c7/1752586343988/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20reviderade.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Ockelbo.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där.",
+        "Området ligger vid Åmotsvägen, Södra Åsgatan, Sjöängsvägen, Skolvägen och Perslundavägen. Kartan finns i bilagan.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Ockelbos ordningsföreskrifter (pdf)",
+          "url": "https://ockelbo.se/download/18.4737f1df1980752c7d185c7/1752586343988/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20reviderade.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på begravningsplatser, motionsspår och badplatser och i parker.",
+        "Kommunens hundrastplatser är undantagna.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Ockelbos ordningsföreskrifter (pdf)",
+          "url": "https://ockelbo.se/download/18.4737f1df1980752c7d185c7/1752586343988/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20reviderade.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton 22.00–00.30 och påskafton och valborg 18–22.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Ockelbos ordningsföreskrifter (pdf)",
+          "url": "https://ockelbo.se/download/18.4737f1df1980752c7d185c7/1752586343988/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20reviderade.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "Camping är också förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Ockelbos ordningsföreskrifter (pdf)",
+          "url": "https://ockelbo.se/download/18.4737f1df1980752c7d185c7/1752586343988/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20reviderade.pdf"
+        }
+      ]
+    }
+  }
+}

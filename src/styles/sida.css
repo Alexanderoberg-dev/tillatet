@@ -48,7 +48,10 @@ header { position: fixed; inset: 0 auto auto 0; z-index: 3; width: 460px; height
 main { display: grid; grid-template-columns: 460px 1fr; height: 100dvh; }
 #panel { grid-area: 1 / 1; margin-top: 76px; padding: 32px 28px 24px; overflow-y: auto; background: var(--panel); outline: 0; }
 /* Kartan ligger på ett bord och ses snett framifrån. Ändra --lutning: 0deg är rakt uppifrån. */
-.karta { --lutning: 38deg; --langd: 1.17; --upp: -7.5%; --hoger: 256px; --mitt: calc((100% - var(--hoger)) / 2); grid-area: 1 / 2; position: relative; min-width: 0; min-height: 0; overflow: hidden; perspective: 190vh; perspective-origin: var(--mitt) 50%; background: radial-gradient(120% 90% at var(--mitt) 38%, #cfe3ea, var(--hav) 55%, #9fc1ce); }
+.karta { --lutning: 38deg; --langd: 1.17; --upp: -7.5%; --hoger: 256px; --mitt: calc((100% - var(--hoger)) / 2); grid-area: 1 / 2; position: relative; min-width: 0; min-height: 0; overflow: hidden; overflow: clip; perspective: 190vh; perspective-origin: var(--mitt) 50%; background: radial-gradient(120% 90% at var(--mitt) 38%, #cfe3ea, var(--hav) 55%, #9fc1ce); }
+
+#ark { display: contents; }
+#handtag { display: none; }
 
 /* Text */
 h1 { margin: 0 0 0.75rem; font-size: 2.5rem; line-height: 1.05; font-weight: 850; letter-spacing: -0.025em; text-wrap: balance; }
@@ -82,7 +85,7 @@ details li, .landet li { margin-bottom: 0.5rem; }
 /* Karta. --px är en skärmpixel uttryckt i kartans enheter och sätts av karta.js */
 #karta { --px: 2.6; position: absolute; left: 0; top: calc(50% - 50% * var(--langd)); display: block; width: calc(100% - var(--hoger)); height: calc(100% * var(--langd)); overflow: visible; user-select: none; transform: translateY(var(--upp)) rotateX(var(--lutning)); }
 #karta path { fill: var(--land); stroke: var(--landkant); stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-#karta a { cursor: pointer; outline: 0; }
+#karta a { cursor: pointer; outline: 0; -webkit-tap-highlight-color: transparent; }
 #karta .ifylld path { fill: var(--fyll); stroke: color-mix(in srgb, var(--fyll), #fff 62%); stroke-width: 1.25; }
 #karta #lan path { transition: fill 0.4s; }
 #karta #lan path, #karta #lansram { stroke: color-mix(in srgb, var(--sida, var(--landkant)), var(--black) 45%); stroke-width: 1.75; }
@@ -156,7 +159,7 @@ details li, .landet li { margin-bottom: 0.5rem; }
 #filter { position: absolute; top: 124px; right: 24px; width: 232px; padding: 14px 10px 10px; background: var(--panel); border-radius: 8px; box-shadow: 0 2px 10px rgb(18 48 60 / 0.25); }
 #filter fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
 #filter legend { padding: 0 10px 6px; font-weight: 750; }
-#filter label { display: block; cursor: pointer; }
+#filter label { position: relative; display: block; cursor: pointer; }
 #filter .allt { margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--linje); }
 #filter input { position: absolute; opacity: 0; pointer-events: none; }
 #filter label span { display: block; padding: 9px 10px 6px; border-radius: 5px; white-space: nowrap; }
@@ -187,7 +190,6 @@ body:not([data-filter]) .med-filter, [data-filter] .utan-filter { display: none;
   header { position: static; width: auto; padding: 0 16px; height: 68px; }
   main { display: block; height: auto; }
   .karta { --lutning: 32deg; --langd: 1.1; --upp: -5.4%; height: calc(100svh - 68px - 90px); }
-  #karta { padding: 16px; }
   #panel { margin: 0; padding: 28px 16px 24px; }
   .zoom { top: 68px; right: 16px; }
   #filter { top: 10px; right: 0; }
@@ -198,6 +200,36 @@ body:not([data-filter]) .med-filter, [data-filter] .utan-filter { display: none;
   #sok { width: min(210px, 52vw); }
   .lista a { padding-block: 10px 8px; }
 }
+/* Mobil: kartan ligger kvar och texten är ett ark som dras upp nerifrån.
+   Utan JavaScript, eller med telefonen liggande, blir det en vanlig sida. */
+@media (max-width: 860px) and (min-height: 441px) {
+  .js { overflow: hidden; overscroll-behavior: none; }
+  .js body { --topp: 60px; --lagt: 160px; --halvt: 54dvh; --ark: var(--lagt); --under: var(--lagt); height: 100dvh; overflow: hidden; }
+  .js body:not([data-ark]):has(.regler), .js [data-ark='halvt'] { --ark: var(--halvt); --under: var(--halvt); }
+  .js [data-ark='helt'] { --ark: calc(100dvh - var(--topp) - 8px); --under: var(--halvt); }
+  .js header { position: fixed; inset: 0 0 auto; height: var(--topp); }
+  .js .karta { position: fixed; inset: var(--topp) 0 auto; height: calc(100dvh - var(--topp) - var(--under) + 16px); touch-action: none; overflow-clip-margin: 60vh; }
+  .js .karta { --langd: 0.88; --upp: -7.5%; }
+  .js body:not([data-ark='lagt']) .karta { --langd: 0.82; --upp: -4%; }
+  .js .zoom { top: 64px; right: 12px; }
+  .js .forklaring { right: auto; left: 50%; bottom: 26px; flex-direction: row; gap: 14px; padding: 6px 12px 3px; font-size: 0.875rem; white-space: nowrap; transform: translateX(-50%) translateZ(0); }
+  .js .forklaring span { gap: 6px; }
+  .js .prov { width: 13px; height: 13px; }
+  .js #ark { position: fixed; inset: auto 0 0; z-index: 2; display: flex; flex-direction: column; height: var(--ark); background: var(--panel); border-radius: 16px 16px 0 0; box-shadow: 0 -4px 20px rgb(18 48 60 / 0.25); transition: height 0.35s cubic-bezier(0.2, 0.8, 0.3, 1); }
+  .js #ark.dras { transition: none; }
+  .js #handtag { flex: none; display: grid; place-items: center; width: 100%; height: 28px; padding: 0; background: none; border: 0; border-radius: 16px 16px 0 0; cursor: grab; touch-action: none; }
+  .js #handtag::before { content: ''; width: 44px; height: 5px; background: var(--landkant); border-radius: 99px; }
+  .js #handtag:focus-visible { outline-offset: -3px; }
+  .js #panel { flex: 1; min-height: 0; padding: 0 16px 24px; overflow-y: auto; overscroll-behavior: contain; }
+  .js h1 { position: sticky; top: 0; z-index: 1; margin: 0 -16px 0.25rem; padding: 2px 16px 4px; font-size: 1.875rem; background: var(--panel); }
+  .js .stig { margin-bottom: 0.25rem; }
+  .js #traffar { max-height: calc(100dvh - var(--topp) - 20px); overflow-y: auto; }
+}
+
+@media (max-width: 860px) and (max-height: 440px) {
+  .forklaring { flex-direction: row; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }

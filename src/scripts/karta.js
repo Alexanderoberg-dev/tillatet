@@ -95,9 +95,13 @@ function peka(lank) {
   namn?.classList.add('hovrad');
 }
 
-function flyttaEtikett(x, y) {
+function flyttaEtikett(x, y, luft = 22) {
   const ram = yta.getBoundingClientRect();
-  etikett.style.translate = `calc(${x - ram.left}px - 50%) calc(${y - ram.top}px - 100% - 22px)`;
+  // Hela etiketten ska synas även när man pekar nära kanten
+  const halva = etikett.offsetWidth / 2 + 6;
+  const mitt = Math.max(halva, Math.min(ram.width - halva, x - ram.left));
+  const hojd = Math.max(etikett.offsetHeight + 6, y - ram.top - luft);
+  etikett.style.translate = `calc(${mitt}px - 50%) calc(${hojd}px - 100%)`;
 }
 
 function etikettOver(bit) {
@@ -198,8 +202,10 @@ function visaValdRegel() {
   if (!rad) return;
   rad.classList.add('aktuell');
   rad.querySelector('details').open = true;
+  // På mobilen ligger rubriken kvar överst i arket
+  const luft = mobil.matches ? panel.querySelector('h1').offsetHeight : 24;
   if (panel.scrollHeight > panel.clientHeight) {
-    panel.scrollTop += rad.getBoundingClientRect().top - panel.getBoundingClientRect().top - 24;
+    panel.scrollTop += rad.getBoundingClientRect().top - panel.getBoundingClientRect().top - luft;
   }
 }
 
@@ -210,7 +216,7 @@ function lasFilter() {
   knapp.checked = true;
   // På smala skärmar är filtret en rad, dra fram det valda
   const rad = filterval.querySelector('.val');
-  rad.scrollLeft = onskat ? knapp.parentElement.offsetLeft - rad.clientWidth / 2 : 0;
+  rad.scrollLeft = onskat ? knapp.parentElement.offsetLeft - rad.offsetLeft - (rad.clientWidth - knapp.parentElement.offsetWidth) / 2 : 0;
   filter = knapp.value;
 }
 
@@ -220,6 +226,7 @@ filterval.addEventListener('change', () => {
   peka(null);
   fargaKartan();
   markeraVald();
+  if (filter && panel.querySelector('.regler') && lage() === 'lagt') flyttaArk('halvt');
   visaValdRegel();
 });
 filterval.addEventListener('submit', (e) => e.preventDefault());
@@ -347,6 +354,18 @@ function anpassaSkala() {
     n.style.translate = `calc(${x}px - 50%) calc(${y}px - 50%)`;
     n.hidden = n.textContent.length * 7.6 > n.dataset.bredd * skala * narhet * 0.8;
   }
+  // Den valda kommunens namn syns alltid, och grannarnas får vika sig om de krockar
+  const valtNamn = namnlager.querySelector('.vald');
+  if (valtNamn) {
+    valtNamn.hidden = false;
+    const [vx, vy] = paSkarmen(valtNamn.dataset);
+    for (const n of namnlager.children) {
+      if (n === valtNamn || n.hidden) continue;
+      const [x, y] = paSkarmen(n.dataset);
+      const bredd = (n.textContent.length + valtNamn.textContent.length) * 4 + 4;
+      if (Math.abs(x - vx) < bredd && Math.abs(y - (vy - 12)) < 18) n.hidden = true;
+    }
+  }
   if (document.body.dataset.niva === 'sverige') {
     visaNarbild();
     placeraStader(paSkarmen);
@@ -419,13 +438,14 @@ function punktUnder(klientX, klientY, r = tal(ruta)) {
 }
 
 // Räknar ut rutan där kartpunkten hamnar under (klientX, klientY) vid en viss zoom
-function rutaDar(punkt, klientX, klientY, grad) {
+// Med fri = true får rutan ligga utanför kartans gränser, som startläge för en rörelse.
+function rutaDar(punkt, klientX, klientY, grad, fri = false) {
   const [gx, gy, gb, gh] = grund();
-  grad = Math.max(1, Math.min(maxZoom(), grad));
+  if (!fri) grad = Math.max(1, Math.min(maxZoom(), grad));
   const b = gb / grad, h = gh / grad;
   const [dx, dy] = paKartan(klientX, klientY);
   const s = skalaFor([0, 0, b, h]);
-  const inom = (v, min, max) => Math.max(min, Math.min(max, v));
+  const inom = (v, min, max) => (fri ? v : Math.max(min, Math.min(max, v)));
   return [
     inom(punkt[0] - dx / s - b / 2, gx, gx + gb - b),
     inom(punkt[1] - dy / s - h / 2, gy, gy + gh - h),
@@ -458,8 +478,8 @@ inUt.ut.addEventListener('click', () => knappzoom(1 / 1.6));
 let senasteHjul = 0;
 yta.addEventListener('wheel', (e) => {
   if (e.target.closest('#filter')) return;
-  // På smala skärmar scrollar hjulet sidan, om man inte nyper eller håller Ctrl
-  if (!e.ctrlKey && matchMedia('(max-width: 860px)').matches) return;
+  // Ligger kartan i en vanlig sida scrollar hjulet sidan, om man inte nyper eller håller Ctrl
+  if (!e.ctrlKey && !mobil.matches && matchMedia('(max-width: 860px)').matches) return;
   e.preventDefault();
   const nyRorelse = e.timeStamp - senasteHjul > 300;
   senasteHjul = e.timeStamp;
@@ -473,6 +493,15 @@ yta.addEventListener('wheel', (e) => {
   ruta = svg.getAttribute('viewBox');
   hoppaTill(rutaDar(punktUnder(e.clientX, e.clientY), e.clientX, e.clientY, zoomgrad() * faktor));
 }, { passive: false });
+
+// Med ett finger på en karta som inte är inzoomad känner man sig fram:
+// biten under fingret lyfter och visar namn och svar. Ett vanligt tryck öppnar den.
+let slapp;
+function kann(e) {
+  clearTimeout(slapp);
+  peka(bitUnder(document.elementFromPoint(e.clientX, e.clientY) ?? yta));
+  flyttaEtikett(e.clientX, e.clientY, 48);
+}
 
 // Dra med musen eller ett finger, nyp med två fingrar
 const pekare = new Map();
@@ -494,15 +523,22 @@ yta.addEventListener('pointerdown', (e) => {
   nyssDragen = false;
   pekare.set(e.pointerId, { x: e.clientX, y: e.clientY, startX: e.clientX, startY: e.clientY });
   if (pekare.size === 2) drag = borjaDra();
+  else if (e.pointerType === 'touch' && mobil.matches) kann(e);
 });
 yta.addEventListener('pointermove', (e) => {
   const p = pekare.get(e.pointerId);
   if (!p) return;
   if (!drag) {
-    if (zoomgrad() < 1.01 || Math.hypot(e.clientX - p.startX, e.clientY - p.startY) < 6) return;
+    if (Math.hypot(e.clientX - p.startX, e.clientY - p.startY) < 6) return;
+    if (zoomgrad() < 1.01) {
+      if (e.pointerType !== 'touch' || !mobil.matches) return;
+      nyssDragen = true;
+      kann(e);
+      return;
+    }
     drag = borjaDra();
   }
-  if (!nyssDragen) {
+  if (!yta.classList.contains('drar')) {
     nyssDragen = true;
     peka(null);
     yta.classList.add('drar');
@@ -522,6 +558,7 @@ yta.addEventListener('pointermove', (e) => {
 for (const typ of ['pointerup', 'pointercancel']) {
   yta.addEventListener(typ, (e) => {
     if (!pekare.delete(e.pointerId)) return;
+    if (e.pointerType === 'touch') slapp = setTimeout(() => peka(null), nyssDragen ? 250 : 700);
     drag = drag && pekare.size ? borjaDra() : null;
     if (!drag) yta.classList.remove('drar');
   });
@@ -531,6 +568,74 @@ yta.addEventListener('dragstart', (e) => e.preventDefault());
 yta.addEventListener('click', (e) => {
   if (nyssDragen) { e.preventDefault(); e.stopPropagation(); nyssDragen = false; }
 }, true);
+
+/* ---------- Arket på mobilen ---------- */
+
+const mobil = matchMedia('(max-width: 860px) and (min-height: 441px)');
+const ark = document.querySelector('#ark');
+const handtag = document.querySelector('#handtag');
+const LAGEN = ['lagt', 'halvt', 'helt'];
+const lage = () => document.body.dataset.ark;
+
+function stallArk(nytt) {
+  document.body.dataset.ark = nytt;
+  handtag.setAttribute('aria-expanded', nytt !== 'lagt');
+}
+
+// Startsidan och länen visar mest karta, övriga sidor mest text
+function arkForSidan() {
+  if (location.pathname === '/') return 'lagt';
+  if (panel.querySelector('.lista')) return !lage() || lage() === 'lagt' ? 'lagt' : 'halvt';
+  return 'halvt';
+}
+
+// Höjden i pixlar för varje läge, samma mått som i sida.css
+const arkhojder = () => [160, innerHeight * 0.54, innerHeight - 68];
+
+let arkdrag = null; // { y, x, hojd, drar, fart }
+function borjaArk(e) {
+  if (!mobil.matches || e.touches.length > 1) { arkdrag = null; return; }
+  const { clientX: x, clientY: y } = e.touches[0];
+  arkdrag = { x, y, hojd: ark.offsetHeight, drar: false, senast: y, tid: e.timeStamp, fart: 0 };
+}
+function draArk(e) {
+  if (!arkdrag || arkdrag.drar === null) return;
+  const { clientX: x, clientY: y } = e.touches[0];
+  if (!arkdrag.drar) {
+    const dx = x - arkdrag.x, dy = y - arkdrag.y;
+    if (Math.hypot(dx, dy) < 6) return;
+    // Texten scrollar som vanligt när arket är helt uppe. Annars flyttas arket.
+    const flytta = handtag.contains(e.target) || (Math.abs(dy) > Math.abs(dx) && (dy < 0 ? lage() !== 'helt' : panel.scrollTop <= 0));
+    if (!flytta) { arkdrag.drar = null; return; }
+    arkdrag.drar = true;
+    arkdrag.y = y;
+    ark.classList.add('dras');
+  }
+  e.preventDefault();
+  const [lagst, , hogst] = arkhojder();
+  ark.style.height = `${Math.max(lagst - 30, Math.min(hogst, arkdrag.hojd + arkdrag.y - y))}px`;
+  arkdrag.fart = (arkdrag.senast - y) / Math.max(1, e.timeStamp - arkdrag.tid); // pixlar per ms, uppåt är plus
+  arkdrag.senast = y;
+  arkdrag.tid = e.timeStamp;
+}
+function slappArk(e) {
+  if (arkdrag?.drar) {
+    // Ett snabbt svep räknas som längre än det var
+    const fart = e.timeStamp - arkdrag.tid < 80 ? arkdrag.fart : 0;
+    const mal = ark.offsetHeight + fart * 220;
+    const avstand = arkhojder().map((h) => Math.abs(h - mal));
+    ark.classList.remove('dras');
+    ark.getBoundingClientRect(); // så att rörelsen börjar där fingret släppte
+    ark.style.height = '';
+    flyttaArk(LAGEN[avstand.indexOf(Math.min(...avstand))]);
+  }
+  arkdrag = null;
+}
+ark.addEventListener('touchstart', borjaArk, { passive: true });
+ark.addEventListener('touchmove', draArk, { passive: false });
+ark.addEventListener('touchend', slappArk);
+ark.addEventListener('touchcancel', slappArk);
+handtag.addEventListener('click', () => flyttaArk(LAGEN[(LAGEN.indexOf(lage()) + 1) % 3]));
 
 /* ---------- Byta sida ---------- */
 
@@ -543,6 +648,51 @@ function markeraVald() {
   lank.setAttribute('aria-current', 'page');
   vald = { lank, g: lyft(lank, 'vald') };
   namnlager.querySelector(`[data-namn="${lank.dataset.namn}"]`)?.classList.add('vald');
+}
+
+// Rutan som visar den valda kommunen på mobilen. Den blir aldrig mindre på skärmen
+// än den redan är (minst, i pixlar per kartenhet), om den inte är för stor för att få plats.
+function rutaForVald(minst = 0) {
+  const [gx, gy, gb, gh] = grund();
+  const r = vald.lank.querySelector('path').getBBox();
+  const hel = skalaFor(grund());
+  const fyller = (del) => Math.min((svg.clientWidth * del) / r.width, (svg.clientHeight * del) / r.height);
+  const skala = Math.max(Math.min(fyller(0.5), hel * 5), Math.min(minst * 1.15, fyller(0.92)));
+  const grad = Math.max(1, Math.min(maxZoom(), skala / hel));
+  const b = gb / grad, h = gh / grad;
+  const inom = (v, min, max) => Math.max(min, Math.min(max, v));
+  return [
+    inom(r.x + r.width / 2 - b / 2, gx, gx + gb - b),
+    inom(r.y + r.height / 2 - h / 2, gy, gy + gh - h),
+    b, h,
+  ].join(' ');
+}
+
+// Kartrutan byter höjd när arket flyttas. Kartan hålls kvar på samma plats och i samma
+// storlek på skärmen i bytet, och glider sedan till rutan som mal ger.
+function medKartan(andra, mal) {
+  const mitt = () => {
+    const ram = yta.getBoundingClientRect();
+    return [ram.left + namnlager.offsetLeft, ram.top + namnlager.offsetTop];
+  };
+  const forr = mitt();
+  const nu = tal(svg.getAttribute('viewBox'));
+  const skala = skalaFor(nu);
+  const punkt = punktUnder(...forr, nu);
+  andra();
+  const grad = skala / skalaFor(grund());
+  svg.setAttribute('viewBox', rutaDar(punkt, ...forr, grad, true));
+  zooma(mal({ skala, grad, punkt, mitt: mitt() }));
+}
+
+// När man själv drar i arket: upp visar den valda kommunen, annars behålls det man tittar på
+function flyttaArk(nytt) {
+  if (!mobil.matches || (nytt === 'lagt') === (lage() === 'lagt')) return stallArk(nytt);
+  const inzoomad = zoomgrad() > 1.01;
+  medKartan(() => stallArk(nytt), ({ skala, grad, punkt, mitt }) => {
+    if (vald && nytt !== 'lagt') return rutaForVald(skala / 1.15);
+    return inzoomad ? rutaDar(punkt, ...mitt, grad) : document.body.dataset.vy;
+  });
 }
 
 let senaste = 0;
@@ -575,11 +725,14 @@ async function visa(adress, { spara = true } = {}) {
   fargaKartan();
   markeraVald();
   // Byter man kommun inom samma län behålls zoomen
-  if (gammalVy === document.body.dataset.vy) anpassaSkala();
+  if (mobil.matches) {
+    medKartan(() => stallArk(arkForSidan()), ({ skala }) => (vald ? rutaForVald(skala) : document.body.dataset.vy));
+  } else if (gammalVy === document.body.dataset.vy) anpassaSkala();
   else zooma(document.body.dataset.vy);
   panel.scrollTop = 0;
+  if (!mobil.matches) stallArk(arkForSidan());
   visaValdRegel();
-  if (matchMedia('(max-width: 860px)').matches && vald) panel.scrollIntoView({ behavior: lugn.matches ? 'auto' : 'smooth' });
+  if (!mobil.matches && matchMedia('(max-width: 860px)').matches && vald) panel.scrollIntoView({ behavior: lugn.matches ? 'auto' : 'smooth' });
   else scrollTo(0, 0);
   panel.focus({ preventScroll: true });
 }
@@ -646,9 +799,14 @@ document.addEventListener('click', (e) => {
 });
 
 filterval.hidden = false;
+stallArk(arkForSidan());
 lasFilter();
 fargaKartan();
 markeraVald();
+if (mobil.matches && vald) {
+  ruta = rutaForVald();
+  svg.setAttribute('viewBox', ruta);
+}
 anpassaSkala();
 visaZoomlage();
 visaValdRegel();

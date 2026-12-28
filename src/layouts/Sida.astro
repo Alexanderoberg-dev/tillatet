@@ -17,6 +17,7 @@ const url = new URL(Astro.url.pathname, Astro.site);
     {!index && <meta name="robots" content="noindex, follow" />}
     <link rel="canonical" href={url} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
     <meta property="og:title" content={titel} />
     <meta property="og:description" content={beskrivning} />
     <meta property="og:url" content={url} />
@@ -33,12 +34,15 @@ const url = new URL(Astro.url.pathname, Astro.site);
     </header>
     <main>
       <Karta lan={lan} start={start} />
-      <div id="panel" tabindex="-1">
-        <slot />
-        <footer>
-          <p>Tillåtet.se drivs inte av någon kommun eller myndighet. Reglerna kan ändras, så kontrollera alltid källan.</p>
-          <p><a href="/om/">Om sajten och kontakt</a> · <a href="/integritetspolicy/">Integritetspolicy</a></p>
-        </footer>
+      <div id="ark">
+        <button type="button" id="handtag" aria-controls="panel" aria-label="Ändra panelens höjd"></button>
+        <div id="panel" tabindex="-1">
+          <slot />
+          <footer>
+            <p>Tillåtet.se drivs inte av någon kommun eller myndighet. Reglerna kan ändras, så kontrollera alltid källan.</p>
+            <p><a href="/om/">Om sajten och kontakt</a> · <a href="/integritetspolicy/">Integritetspolicy</a></p>
+          </footer>
+        </div>
       </div>
     </main>
     <script>

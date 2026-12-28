@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ånge.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Ånge kommuns ordningsföreskrifter (pdf)",
-          "url": "https://invanare.ange.se/download/18.5ab9a290174af6d4430233f/1600685036567/Allm%C3%A4nna%20Lokala%20ordningsf%C3%B6reskrifter.doc"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i markerade områden i Ånge och Ljungaverk.",
@@ -30,12 +16,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Ånge kommuns ordningsföreskrifter (pdf)",
+          "url": "https://invanare.ange.se/download/18.5ab9a290174af6d4430233f/1600685036567/Allm%C3%A4nna%20Lokala%20ordningsf%C3%B6reskrifter.doc"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrum i tätorterna.",
       "villkor": [
         "Koppel gäller i Alby, Erikslund, Fränsta, Ljungaverk, Torpshammar, Ånge och Östavall, och på motionsspår.",
         "Hundar får inte vara på begravningsplatser och badplatser. Badplatsen i Borgsjöbyn är undantagen."
+      ],
+      "kallor": [
+        {
+          "namn": "Ånge kommuns ordningsföreskrifter (pdf)",
+          "url": "https://invanare.ange.se/download/18.5ab9a290174af6d4430233f/1600685036567/Allm%C3%A4nna%20Lokala%20ordningsf%C3%B6reskrifter.doc"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser och badplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +79,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Ånge kommuns ordningsföreskrifter (pdf)",
+          "url": "https://invanare.ange.se/download/18.5ab9a290174af6d4430233f/1600685036567/Allm%C3%A4nna%20Lokala%20ordningsf%C3%B6reskrifter.doc"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ånge.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

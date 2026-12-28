@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ljungby.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Ljungbys ordningsföreskrifter",
-          "url": "https://www.ljungby.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Ljungby.",
@@ -30,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Ljungbys ordningsföreskrifter",
+          "url": "https://www.ljungby.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
@@ -37,6 +38,20 @@
         "Koppel gäller i centrala Ljungby och på lekplatser, badplatser, idrottsplatser, campingplatser, skolgårdar och kyrkogårdar.",
         "Hundar får inte vara på Salutorget i Ljungby under torghandel och marknad.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Ljungbys ordningsföreskrifter",
+          "url": "https://www.ljungby.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel.",
+      "villkor": [
+        "Koppel gäller i centrala Ljungby och på lekplatser, badplatser, idrottsplatser, campingplatser, skolgårdar och kyrkogårdar.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +81,20 @@
       "villkor": [
         "Undantag gäller platser som är avsedda för camping.",
         "Förbudet gäller också badplatser och idrottsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Ljungbys ordningsföreskrifter",
+          "url": "https://www.ljungby.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ljungby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

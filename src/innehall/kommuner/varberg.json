@@ -1,21 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "På stränderna får du använda egen grill. För parker har vi inte hittat någon regel.",
-      "villkor": [
-        "Grilla aldrig direkt på marken på stranden. All annan eldning är förbjuden där.",
-        "Det går också bra att använda kommunens grillplatser.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Varbergs ordningsföreskrifter (pdf)",
-          "url": "https://varberg.se/download/18.6a00e1bb18e3cf4dbc1c9e5a/1710755247678/6.%20Lokala%20ordningsf%C3%B6reskrifter.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom vissa områden.",
@@ -30,12 +15,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Varbergs ordningsföreskrifter (pdf)",
+          "url": "https://varberg.se/download/18.6a00e1bb18e3cf4dbc1c9e5a/1710755247678/6.%20Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
       "villkor": [
         "Koppel gäller på lekplatser, gräsytor för lek, begravningsplatser och motionsspår, och vid torghandel.",
         "Hundar får inte vara på badplatser 1 maj–31 augusti, utom på Getteröns tredje vik. Du får passera med kopplad hund på gångar och stigar."
+      ],
+      "kallor": [
+        {
+          "namn": "Varbergs ordningsföreskrifter (pdf)",
+          "url": "https://varberg.se/download/18.6a00e1bb18e3cf4dbc1c9e5a/1710755247678/6.%20Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–31 augusti.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 1 maj–31 augusti, utom på Getteröns tredje vik.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +80,21 @@
       "villkor": [
         "Du får bara campa på platser som kommunen har upplåtit för det.",
         "Det gäller också att sova i bil, husbil eller husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Varbergs ordningsföreskrifter (pdf)",
+          "url": "https://varberg.se/download/18.6a00e1bb18e3cf4dbc1c9e5a/1710755247678/6.%20Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "På stränderna får du använda egen grill. För parker har vi inte hittat någon regel.",
+      "villkor": [
+        "Grilla aldrig direkt på marken på stranden. All annan eldning är förbjuden där.",
+        "Det går också bra att använda kommunens grillplatser.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

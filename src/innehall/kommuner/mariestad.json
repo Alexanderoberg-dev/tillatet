@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mariestad.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Mariestads ordningsföreskrifter (pdf)",
-          "url": "https://mariestad.se/download/18.54eaee3118f379fe2fd1132b/1781770172671/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Mariestads%20kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "nej",
       "kort": "Nej, inte på offentlig plats.",
@@ -30,12 +16,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Mariestads ordningsföreskrifter (pdf)",
+          "url": "https://mariestad.se/download/18.54eaee3118f379fe2fd1132b/1781770172671/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Mariestads%20kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
       "villkor": [
         "Koppel gäller i centrum, på lekplatser, i parker och på motionsspår.",
         "Hundar får inte vara på badplatser, utom hundbad, eller på begravningsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Mariestads ordningsföreskrifter (pdf)",
+          "url": "https://mariestad.se/download/18.54eaee3118f379fe2fd1132b/1781770172671/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Mariestads%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på hundbad eller anvisad plats.",
+      "villkor": [
+        "Hundar får inte vara på badplatser, utom hundbad, eller på begravningsplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -67,6 +82,20 @@
         "Förbudet gäller också de platser som står i 3 § i föreskrifterna. Ställplatser är undantagna.",
         "Det gäller också att sova i bil, husbil eller husvagn.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Mariestads ordningsföreskrifter (pdf)",
+          "url": "https://mariestad.se/download/18.54eaee3118f379fe2fd1132b/1781770172671/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Mariestads%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mariestad.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

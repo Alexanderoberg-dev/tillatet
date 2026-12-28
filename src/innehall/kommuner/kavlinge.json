@@ -1,12 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kävlinge.",
+    "alkohol": {
+      "status": "ja",
+      "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -15,10 +14,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja",
       "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
       "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
         "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
@@ -35,6 +35,20 @@
         "Koppel gäller på kyrkogårdar, lekplatser, skolgårdar, idrottsplatser, campingplatser och motionsspår.",
         "Koppel gäller också i Kävlinge centrum, Löddeköpinge centrum och Center Syd.",
         "Hundar får inte vara på badplatsen vid Barsebäcksstrand 1 maj–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Kävlinges ordningsföreskrifter (pdf)",
+          "url": "https://www.kavlinge.se/download/18.1ae5150a17f6f7b7b3a19c4/1647426486971/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte vid Barsebäcksstrand 1 maj–30 september.",
+      "villkor": [
+        "Hundar får inte vara på badplatsen vid Barsebäcksstrand 1 maj–30 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +78,20 @@
       "villkor": [
         "På campingplatsen vid Barsebäcksstrand behövs inget tillstånd.",
         "Naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Kävlinges ordningsföreskrifter (pdf)",
+          "url": "https://www.kavlinge.se/download/18.1ae5150a17f6f7b7b3a19c4/1647426486971/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kävlinge.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

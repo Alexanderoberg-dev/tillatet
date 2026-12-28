@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Leksand.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Leksands ordningsföreskrifter (pdf)",
-          "url": "https://leksand.se/download/18.58e0ed1f18bfae8ae2b111e3/1701073030034/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Leksands%20kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom det markerade området.",
@@ -30,12 +16,42 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Leksands ordningsföreskrifter (pdf)",
+          "url": "https://leksand.se/download/18.58e0ed1f18bfae8ae2b111e3/1701073030034/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Leksands%20kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser och tider.",
       "villkor": [
         "Koppel gäller på lekplatser, idrottsplatser, kyrkogårdar, badplatser, stationer, motionsspår och i friluftsområden och vid torghandel.",
         "Hundar får inte vara i skidspår och slalombackar under säsongen, eller bada på kommunens badplatser 1 juni–31 augusti."
+      ],
+      "kallor": [
+        {
+          "namn": "Leksands ordningsföreskrifter (pdf)",
+          "url": "https://leksand.se/download/18.58e0ed1f18bfae8ae2b111e3/1701073030034/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Leksands%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel, och inte bada på sommaren.",
+      "villkor": [
+        "Koppel gäller på lekplatser, idrottsplatser, kyrkogårdar, badplatser, stationer, motionsspår och i friluftsområden och vid torghandel.",
+        "Hundar får inte vara i skidspår och slalombackar under säsongen, eller bada på kommunens badplatser 1 juni–31 augusti.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +80,20 @@
       "villkor": [
         "Området visas i bilaga 2 till föreskrifterna. Där får du bara campa på iordningställda platser.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Leksands ordningsföreskrifter (pdf)",
+          "url": "https://leksand.se/download/18.58e0ed1f18bfae8ae2b111e3/1701073030034/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Leksands%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Leksand.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

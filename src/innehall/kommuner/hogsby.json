@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Högsby.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte runt Tegelbruket i Högsby.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin och starköl är förbjudet inom cirka 200 meter från Tegelbruket.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,12 +15,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte runt Tegelbruket i Högsby.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Sprit, vin och starköl är förbjudet inom cirka 200 meter från Tegelbruket.",
-        "Serveringar med tillstånd är undantagna."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -36,6 +37,19 @@
         "I Högsby, Berga, Fågelfors, Ruda och Fagerhult gäller koppel på gator, torg, gångbanor, lekplatser, skolgårdar och grönområden.",
         "Hundar får inte vara på begravningsplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Högsbys ordningsföreskrifter (pdf)",
+          "url": "https://hogsby.se/wp-content/uploads/Lokala_ordningsfoereskrifter_40523.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Högsby.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -64,6 +78,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Högsbys ordningsföreskrifter (pdf)",
+          "url": "https://hogsby.se/wp-content/uploads/Lokala_ordningsfoereskrifter_40523.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Högsby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

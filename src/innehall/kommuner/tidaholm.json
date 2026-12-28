@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tidaholm.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Tidaholms ordningsföreskrifter (pdf)",
-          "url": "https://www.tidaholm.se/download/18.1c83b21019ed479869363ba/1781733591071/Lokala%20ordningsf%C3%B6reskrifter.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom det markerade området.",
@@ -30,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Tidaholms ordningsföreskrifter (pdf)",
+          "url": "https://www.tidaholm.se/download/18.1c83b21019ed479869363ba/1781733591071/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats i tätorterna.",
@@ -37,6 +38,20 @@
         "Koppel gäller också på motionsspår.",
         "Hundar får inte vara på badplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Tidaholms ordningsföreskrifter (pdf)",
+          "url": "https://www.tidaholm.se/download/18.1c83b21019ed479869363ba/1781733591071/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på badplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +81,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Tidaholms ordningsföreskrifter (pdf)",
+          "url": "https://www.tidaholm.se/download/18.1c83b21019ed479869363ba/1781733591071/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tidaholm.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

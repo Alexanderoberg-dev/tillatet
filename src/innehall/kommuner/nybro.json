@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nybro.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och vid stationen.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 2,25 procent är förbjudna på torget, centrumgatorna och vid stationen, och på skolgårdar och i lekparker. Även folköl omfattas.",
+        "På andra platser får du dricka så länge du inte stör ordningen.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,10 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrum och vid stationen.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Drycker över 2,25 procent är förbjudna på torget, centrumgatorna och vid stationen, och på skolgårdar och i lekparker. Även folköl omfattas.",
         "På andra platser får du dricka så länge du inte stör ordningen.",
         "Serveringar med tillstånd är undantagna."
@@ -36,6 +38,20 @@
       "villkor": [
         "Koppel gäller i stads- och tätortsmiljöer, parker, på lekplatser, torg och begravningsplatser, i Joelskogen och i naturreservat.",
         "Hundar får inte vara på kommunens badplatser 1 maj–31 augusti, utom på hundbad."
+      ],
+      "kallor": [
+        {
+          "namn": "Nybros ordningsföreskrifter (pdf)",
+          "url": "https://nybro.se/wp-content/uploads/2022/09/Allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–31 augusti.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser 1 maj–31 augusti, utom på hundbad.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +81,20 @@
       "villkor": [
         "All annan camping på offentlig plats får bara ske där kommunen har upplåtit mark för det.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Nybros ordningsföreskrifter (pdf)",
+          "url": "https://nybro.se/wp-content/uploads/2022/09/Allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nybro.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

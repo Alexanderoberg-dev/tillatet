@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Munkfors.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Munkfors ordningsföreskrifter (pdf)",
-          "url": "https://www.munkfors.se/wp-content/uploads/2020/05/allmanna-lokala-ordningsforeskrifter-for-munkfors-kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte på vissa platser.",
@@ -30,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Munkfors ordningsföreskrifter (pdf)",
+          "url": "https://www.munkfors.se/wp-content/uploads/2020/05/allmanna-lokala-ordningsforeskrifter-for-munkfors-kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
@@ -37,6 +38,20 @@
         "Koppel gäller på motionsspåren vid Klingevi och i Ransäter.",
         "Hundar får inte vara på begravningsplatser och kommunens badplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Munkfors ordningsföreskrifter (pdf)",
+          "url": "https://www.munkfors.se/wp-content/uploads/2020/05/allmanna-lokala-ordningsforeskrifter-for-munkfors-kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser och kommunens badplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -67,6 +82,20 @@
       "villkor": [
         "Platserna står i bilaga 1 till föreskrifterna.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Munkfors ordningsföreskrifter (pdf)",
+          "url": "https://www.munkfors.se/wp-content/uploads/2020/05/allmanna-lokala-ordningsforeskrifter-for-munkfors-kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Munkfors.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

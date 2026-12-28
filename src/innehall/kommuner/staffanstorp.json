@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Staffanstorp.",
+    "alkohol": {
+      "status": "ja",
+      "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Vid evenemang kan arrangören ha egna regler.",
+        "Lustgas i berusningssyfte är däremot förbjudet på flera platser."
       ],
       "kallor": [
         {
@@ -15,12 +15,12 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja",
       "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
       "villkor": [
-        "Vid evenemang kan arrangören ha egna regler.",
-        "Lustgas i berusningssyfte är däremot förbjudet på flera platser."
+        "Folköl är öl på högst 3,5 procent.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -36,6 +36,19 @@
         "Koppel gäller i parker, på idrottsplatser och kyrkogårdar, och på Torget och Bråhögsplatsen i Staffanstorp.",
         "I områden som är avsedda för hundar får hunden vara lös.",
         "Hundar får inte vara på lekplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Staffanstorps ordningsföreskrifter (pdf)",
+          "url": "https://staffanstorp.se/app/uploads/2023/03/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Staffanstorp.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -64,6 +77,20 @@
       "status": "nej",
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [],
+      "kallor": [
+        {
+          "namn": "Staffanstorps ordningsföreskrifter (pdf)",
+          "url": "https://staffanstorp.se/app/uploads/2023/03/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Staffanstorp.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
       "kallor": [
         {
           "namn": "Staffanstorps ordningsföreskrifter (pdf)",

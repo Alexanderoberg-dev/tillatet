@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Haparanda.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Haparandas ordningsföreskrifter (pdf)",
-          "url": "https://www.haparanda.se/download/18.31f8a54518fa4be5f649bfbd/1717405050061/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Haparanda%20kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "nej",
       "kort": "Nej, inte på någon offentlig plats i kommunen.",
@@ -29,11 +15,38 @@
         }
       ]
     },
+    "folkol": {
+      "status": "nej",
+      "kort": "Nej, inte på någon offentlig plats i kommunen.",
+      "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Haparandas ordningsföreskrifter (pdf)",
+          "url": "https://www.haparanda.se/download/18.31f8a54518fa4be5f649bfbd/1717405050061/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Haparanda%20kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Koppel gäller på all offentlig plats."
+      ],
+      "kallor": [
+        {
+          "namn": "Haparandas ordningsföreskrifter (pdf)",
+          "url": "https://www.haparanda.se/download/18.31f8a54518fa4be5f649bfbd/1717405050061/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Haparanda%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Haparanda.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -64,6 +77,20 @@
       "villkor": [
         "Förbudet gäller kommunens mark från gränsövergången vid Purratullen till Sundholmen.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Haparandas ordningsföreskrifter (pdf)",
+          "url": "https://www.haparanda.se/download/18.31f8a54518fa4be5f649bfbd/1717405050061/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Haparanda%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Haparanda.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

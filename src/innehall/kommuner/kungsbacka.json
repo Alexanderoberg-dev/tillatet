@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kungsbacka.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Kungsbacka.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin och starköl är förbjudet mellan bland annat Lindälvsgatan, järnvägen, Inlagsleden och Kungsbackaån. Kartan finns i bilaga 2.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,12 +15,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte i centrala Kungsbacka.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Sprit, vin och starköl är förbjudet mellan bland annat Lindälvsgatan, järnvägen, Inlagsleden och Kungsbackaån. Kartan finns i bilaga 2.",
-        "Serveringar med tillstånd är undantagna."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -36,6 +37,24 @@
         "Koppel gäller i parker, på kyrkogårdar och motionsspår och vid torghandel.",
         "Hundar får vara på badplatser, men inte på badbryggor och badflottar. Kommunen rekommenderar koppel.",
         "Hundar får inte vara på lekplatser och Tingbergsvallen."
+      ],
+      "kallor": [
+        {
+          "namn": "Kungsbacka kommun om hundar på badplatser",
+          "url": "https://kungsbacka.se/uppleva-och-gora/motion-och-friluftsliv/natur-och-utomhusaktiviteter/badplatser/hundar-pa-badplatser"
+        },
+        {
+          "namn": "Kungsbackas ordningsföreskrifter (pdf)",
+          "url": "https://kungsbacka.se/download/18.66aeefd7197a1f981df3b75a/1774346139856/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på badbryggor och badflottar.",
+      "villkor": [
+        "Hundar får vara på badplatser, men inte på badbryggor och badflottar.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -68,6 +87,20 @@
       "kort": "Ja, men inte i parker, på torg eller kyrkogårdar.",
       "villkor": [
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Kungsbackas ordningsföreskrifter (pdf)",
+          "url": "https://kungsbacka.se/download/18.66aeefd7197a1f981df3b75a/1774346139856/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kungsbacka.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

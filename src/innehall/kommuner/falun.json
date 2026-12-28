@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Falun.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Falu kommuns ordningsföreskrifter (pdf)",
-          "url": "https://www.falun.se/download/18.dba69b0188f939d6e790daf/1688382010443/Allm%C3%A4nna%20lokala%20f%C3%B6reskrifter(204710).pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Falun.",
@@ -30,12 +16,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Falu kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.falun.se/download/18.dba69b0188f939d6e790daf/1688382010443/Allm%C3%A4nna%20lokala%20f%C3%B6reskrifter(204710).pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats i tätorterna.",
       "villkor": [
         "Koppel gäller också på skolgårdar, idrottsplatser och motionsspår och i bostadsområden.",
         "Hundar får inte vara på fotbollsplaner och löparbanor. Kommunens hundrastplatser är undantagna från koppeltvånget."
+      ],
+      "kallor": [
+        {
+          "namn": "Falu kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.falun.se/download/18.dba69b0188f939d6e790daf/1688382010443/Allm%C3%A4nna%20lokala%20f%C3%B6reskrifter(204710).pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Falun.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -65,6 +79,20 @@
       "villkor": [
         "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Falu kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.falun.se/download/18.dba69b0188f939d6e790daf/1688382010443/Allm%C3%A4nna%20lokala%20f%C3%B6reskrifter(204710).pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Falun.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

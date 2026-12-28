@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Gnesta.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Gnestas ordningsföreskrifter (pdf)",
-          "url": "https://www.gnesta.se/download/18.7fd653a8198976ae5092288c/1755156641601/Lokala%20ordningsf%C3%B6reskrifter%20Gnesta%20kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte på torg, badplatser och vissa andra platser.",
@@ -30,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Gnestas ordningsföreskrifter (pdf)",
+          "url": "https://www.gnesta.se/download/18.7fd653a8198976ae5092288c/1755156641601/Lokala%20ordningsf%C3%B6reskrifter%20Gnesta%20kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats enligt kartan.",
@@ -37,6 +38,20 @@
         "Områdena visas i bilaga 1.",
         "Hundar får inte vara på badplatser 15 maj–15 september.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Gnestas ordningsföreskrifter (pdf)",
+          "url": "https://www.gnesta.se/download/18.7fd653a8198976ae5092288c/1755156641601/Lokala%20ordningsf%C3%B6reskrifter%20Gnesta%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 15 maj–15 september.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 15 maj–15 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +81,20 @@
       "villkor": [
         "Camping är förbjuden på torg, begravningsplatser, kyrkogårdar och badplatser och i parker.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Gnestas ordningsföreskrifter (pdf)",
+          "url": "https://www.gnesta.se/download/18.7fd653a8198976ae5092288c/1755156641601/Lokala%20ordningsf%C3%B6reskrifter%20Gnesta%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Gnesta.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

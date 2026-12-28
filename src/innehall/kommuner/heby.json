@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Heby.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Hebys ordningsföreskrifter (pdf)",
-          "url": "https://www.heby.se/download/18.22db72cd186a1c6dd122b9e5/1794556044990/HebyFS%202021_23%20Allm%C3%A4n%20lokal%20ordningsstadga%20f%C3%B6r%20Heby%20kommun%20uppdaterad%20med%20L%C3%A4nsstyrelsens%20upph%C3%A4velser.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Heby och på många andra platser.",
@@ -30,10 +16,38 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Hebys ordningsföreskrifter (pdf)",
+          "url": "https://www.heby.se/download/18.22db72cd186a1c6dd122b9e5/1794556044990/HebyFS%202021_23%20Allm%C3%A4n%20lokal%20ordningsstadga%20f%C3%B6r%20Heby%20kommun%20uppdaterad%20med%20L%C3%A4nsstyrelsens%20upph%C3%A4velser.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [],
+      "kallor": [
+        {
+          "namn": "Hebys ordningsföreskrifter (pdf)",
+          "url": "https://www.heby.se/download/18.22db72cd186a1c6dd122b9e5/1794556044990/HebyFS%202021_23%20Allm%C3%A4n%20lokal%20ordningsstadga%20f%C3%B6r%20Heby%20kommun%20uppdaterad%20med%20L%C3%A4nsstyrelsens%20upph%C3%A4velser.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Heby.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
+      ],
       "kallor": [
         {
           "namn": "Hebys ordningsföreskrifter (pdf)",
@@ -62,6 +76,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Hebys ordningsföreskrifter (pdf)",
+          "url": "https://www.heby.se/download/18.22db72cd186a1c6dd122b9e5/1794556044990/HebyFS%202021_23%20Allm%C3%A4n%20lokal%20ordningsstadga%20f%C3%B6r%20Heby%20kommun%20uppdaterad%20med%20L%C3%A4nsstyrelsens%20upph%C3%A4velser.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Heby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

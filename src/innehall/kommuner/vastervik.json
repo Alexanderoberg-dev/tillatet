@@ -1,11 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
+    "alkohol": {
       "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Västervik.",
+      "kort": "Vi har inte kunnat läsa Västerviks aktuella regler om alkohol.",
       "villkor": [
-        "Fråga kommunen om du vill vara säker."
+        "Reglerna finns i kommunens ordningsföreskrifter, som du når från kommunens sida."
       ],
       "kallor": [
         {
@@ -14,11 +14,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "oklart",
-      "kort": "Vi har inte kunnat läsa Västerviks aktuella regler om alkohol.",
+      "kort": "Vi har inte kunnat läsa reglerna om folköl i Västervik.",
       "villkor": [
-        "Reglerna finns i kommunens ordningsföreskrifter, som du når från kommunens sida."
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {
@@ -33,6 +33,24 @@
       "villkor": [
         "Hunden får inte vara i vattnet, på stranden, bryggorna eller klipporna.",
         "Reglerna för andra platser finns i kommunens ordningsföreskrifter."
+      ],
+      "kallor": [
+        {
+          "namn": "Västerviks kommun om badplatser",
+          "url": "https://www.vastervik.se/Uppleva-och-gora/Idrott-motion-och-friluftsliv/Friluftsliv-och-motion/Badplatser/"
+        },
+        {
+          "namn": "Västerviks kommun om ordningsregler",
+          "url": "https://www.vastervik.se/Kommun-och-politik/Kommunfakta/Regler-och-styrande-dokument/Ordningsregler/"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel.",
+      "villkor": [
+        "Vid badplatserna ska hunden alltid vara kopplad.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -70,6 +88,19 @@
       "villkor": [
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus.",
         "Fråga kommunen innan du tältar i en park eller på en badplats."
+      ],
+      "kallor": [
+        {
+          "namn": "Västerviks kommun om ordningsregler",
+          "url": "https://www.vastervik.se/Kommun-och-politik/Kommunfakta/Regler-och-styrande-dokument/Ordningsregler/"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Västervik.",
+      "villkor": [
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

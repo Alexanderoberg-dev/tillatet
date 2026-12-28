@@ -1,11 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
+    "alkohol": {
       "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Rättvik.",
+      "kort": "Vi har inte kunnat läsa Rättviks regler om alkohol.",
       "villkor": [
-        "Fråga kommunen om du vill vara säker."
+        "Kommunen har egna ordningsföreskrifter. Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {
@@ -14,11 +14,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "oklart",
-      "kort": "Vi har inte kunnat läsa Rättviks regler om alkohol.",
+      "kort": "Vi har inte kunnat läsa reglerna om folköl i Rättvik.",
       "villkor": [
-        "Kommunen har egna ordningsföreskrifter. Fråga kommunen om du vill vara säker."
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {
@@ -34,6 +34,24 @@
         "Koppel gäller på lekplatser och badplatser, och på försäljningsplatser när det är torghandel.",
         "Hundar får inte vara på begravningsplatser, i slalombackar och i skidspår.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Rättviks kommun om hundar och katter",
+          "url": "https://www.rattvik.se/bygga-bo-och-miljo/djur/husdjur/hundar-och-katter.html"
+        },
+        {
+          "namn": "Rättviks ordningsföreskrifter",
+          "url": "https://www.rattvik.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler.html"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel.",
+      "villkor": [
+        "Koppel gäller på lekplatser och badplatser, och på försäljningsplatser när det är torghandel.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +84,19 @@
       "kort": "Vi har inte kunnat läsa Rättviks regler om camping.",
       "villkor": [
         "Kommunen har egna ordningsföreskrifter. Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Rättviks ordningsföreskrifter",
+          "url": "https://www.rattvik.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler.html"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Rättvik.",
+      "villkor": [
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

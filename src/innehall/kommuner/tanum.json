@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tanum.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Tanums ordningsföreskrifter",
-          "url": "https://www.tanum.se/kommunpolitik/ordningsforeskrifter.4.7664b4813898b7df9844a33.html"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Grebbestad och Fjällbacka.",
@@ -30,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Tanums ordningsföreskrifter",
+          "url": "https://www.tanum.se/kommunpolitik/ordningsforeskrifter.4.7664b4813898b7df9844a33.html"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser och tider.",
@@ -37,6 +38,20 @@
         "Koppel gäller på idrottsplatser, i parker och planteringar 1 april–30 september.",
         "Hundar får inte vara på begravningsplatser, kyrkogårdar och anläggningar för lek och idrott, eller på badplatser 1 juni–31 augusti.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Tanums ordningsföreskrifter",
+          "url": "https://www.tanum.se/kommunpolitik/ordningsforeskrifter.4.7664b4813898b7df9844a33.html"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 juni–31 augusti.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser, kyrkogårdar och anläggningar för lek och idrott, eller på badplatser 1 juni–31 augusti.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +80,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Husbilar får stå på särskilt anvisad plats."
+      ],
+      "kallor": [
+        {
+          "namn": "Tanums ordningsföreskrifter",
+          "url": "https://www.tanum.se/kommunpolitik/ordningsforeskrifter.4.7664b4813898b7df9844a33.html"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tanum.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

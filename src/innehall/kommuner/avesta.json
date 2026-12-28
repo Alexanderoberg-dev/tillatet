@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Avesta.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Avestas ordningsföreskrifter (pdf)",
-          "url": "https://avesta.se/globalassets/for-alla-sidor/kommun-och-demokrati/styrande-dokument/lokala-ordningsforeskrifter/lokala-ordningsforeskrifter-20261104-ver_06.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Avesta och på några andra platser.",
@@ -29,12 +15,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Avesta även gäller folköl.",
+      "villkor": [
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Avestas ordningsföreskrifter (pdf)",
+          "url": "https://avesta.se/globalassets/for-alla-sidor/kommun-och-demokrati/styrande-dokument/lokala-ordningsforeskrifter/lokala-ordningsforeskrifter-20261104-ver_06.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser och tider.",
       "villkor": [
         "Koppel gäller på lekplatser, badplatser, begravningsplatser, motionsspår, idrottsplatser och campingplatser och i Stadshusparken.",
         "Hundar får inte vara på badplatser 15 maj–15 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Avestas ordningsföreskrifter (pdf)",
+          "url": "https://avesta.se/globalassets/for-alla-sidor/kommun-och-demokrati/styrande-dokument/lokala-ordningsforeskrifter/lokala-ordningsforeskrifter-20261104-ver_06.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 15 maj–15 september.",
+      "villkor": [
+        "Koppel gäller på lekplatser, badplatser, begravningsplatser, motionsspår, idrottsplatser och campingplatser och i Stadshusparken.",
+        "Hundar får inte vara på badplatser 15 maj–15 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +80,20 @@
       "villkor": [
         "Du får bara campa på anordnade campingplatser.",
         "Camping är också förbjuden i industriområden och områden för annan rekreation."
+      ],
+      "kallor": [
+        {
+          "namn": "Avestas ordningsföreskrifter (pdf)",
+          "url": "https://avesta.se/globalassets/for-alla-sidor/kommun-och-demokrati/styrande-dokument/lokala-ordningsforeskrifter/lokala-ordningsforeskrifter-20261104-ver_06.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Avesta.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

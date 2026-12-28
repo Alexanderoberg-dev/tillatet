@@ -1,31 +1,26 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i Lunds parker.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Kommunen rekommenderar sina iordningställda grillplatser, och grillar på ben eller stativ som inte värmer upp marken.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Lunds ordningsföreskrifter (pdf)",
-          "url": "https://lund.se/download/18.27a83861a04205000a5c1/1788167705058/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lunds%20kommun.pdf"
-        },
-        {
-          "namn": "Lunds kommun om grillning och eldning",
-          "url": "https://lund.se/nyheter/nyheter/2024-08-19-var-mycket-forsiktig-vid-grillning-och-eldning-i-lunds-kommun"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja",
       "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
       "villkor": [
         "Vid evenemang kan arrangören ha egna regler.",
         "Lustgas i berusningssyfte är däremot förbjudet på offentlig plats i Lund och kommunens övriga tätorter."
+      ],
+      "kallor": [
+        {
+          "namn": "Lunds ordningsföreskrifter (pdf)",
+          "url": "https://lund.se/download/18.27a83861a04205000a5c1/1788167705058/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lunds%20kommun.pdf"
+        }
+      ]
+    },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -42,6 +37,24 @@
         "Koppel gäller året runt i Stadsparken, Lundagård och på centrala torg, samt på kyrkogårdar, skolgårdar, idrottsplatser, campingplatser och andra fritidsområden.",
         "Hundar får inte vara på badplatser, lekplatser eller i fågelområden i parker.",
         "I kommunens hundrastgårdar får hunden vara lös."
+      ],
+      "kallor": [
+        {
+          "namn": "Lunds kommun om hundar",
+          "url": "https://lund.se/uppleva-och-gora/natur-lekplatser-och-parker/hundar-regler-och-hundrastgardar"
+        },
+        {
+          "namn": "Lunds ordningsföreskrifter (pdf)",
+          "url": "https://lund.se/download/18.27a83861a04205000a5c1/1788167705058/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lunds%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på badplatser, lekplatser eller i fågelområden i parker.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -85,6 +98,25 @@
         {
           "namn": "Lunds ordningsföreskrifter (pdf)",
           "url": "https://lund.se/download/18.27a83861a04205000a5c1/1788167705058/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lunds%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i Lunds parker.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Kommunen rekommenderar sina iordningställda grillplatser, och grillar på ben eller stativ som inte värmer upp marken.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Lunds ordningsföreskrifter (pdf)",
+          "url": "https://lund.se/download/18.27a83861a04205000a5c1/1788167705058/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lunds%20kommun.pdf"
+        },
+        {
+          "namn": "Lunds kommun om grillning och eldning",
+          "url": "https://lund.se/nyheter/nyheter/2024-08-19-var-mycket-forsiktig-vid-grillning-och-eldning-i-lunds-kommun"
         }
       ]
     }

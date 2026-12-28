@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Katrineholm.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Katrineholms ordningsföreskrifter (pdf)",
-          "url": "https://www.katrineholm.se/download/18.3d562bea19d708ca1d44c79/1775735129766/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Katrineholms%20kommun,%20KF%202025-06-16,%20%C2%A7%20110%20inklusive%20bilagor.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Katrineholm.",
@@ -31,12 +17,42 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Katrineholms ordningsföreskrifter (pdf)",
+          "url": "https://www.katrineholm.se/download/18.3d562bea19d708ca1d44c79/1775735129766/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Katrineholms%20kommun,%20KF%202025-06-16,%20%C2%A7%20110%20inklusive%20bilagor.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Kommunens hundparker är undantagna.",
         "Hundar får inte vara på kommunens badplatser. Det finns ett hundbad vid Djulö."
+      ],
+      "kallor": [
+        {
+          "namn": "Katrineholms ordningsföreskrifter (pdf)",
+          "url": "https://www.katrineholm.se/download/18.3d562bea19d708ca1d44c79/1775735129766/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Katrineholms%20kommun,%20KF%202025-06-16,%20%C2%A7%20110%20inklusive%20bilagor.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på hundbadet vid Djulö.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser.",
+        "Det finns ett hundbad vid Djulö.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +82,20 @@
       "kort": "Nej, bara på campingplatsen vid Djulö.",
       "villkor": [
         "Regeln gäller tält, husbil och husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Katrineholms ordningsföreskrifter (pdf)",
+          "url": "https://www.katrineholm.se/download/18.3d562bea19d708ca1d44c79/1775735129766/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Katrineholms%20kommun,%20KF%202025-06-16,%20%C2%A7%20110%20inklusive%20bilagor.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Katrineholm.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

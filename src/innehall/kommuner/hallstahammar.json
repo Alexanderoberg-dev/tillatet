@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hallstahammar.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Hallstahammars ordningsföreskrifter (pdf)",
-          "url": "https://evolutiondokument.hallstahammar.se/download/a5546fdb-979d-46fc-b66a-5076df13fec1"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrum och på vissa andra platser.",
@@ -30,11 +16,39 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på vissa andra platser.",
+      "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
+        "Förbudet gäller också stationer och idrottsplatser.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Hallstahammars ordningsföreskrifter (pdf)",
+          "url": "https://evolutiondokument.hallstahammar.se/download/a5546fdb-979d-46fc-b66a-5076df13fec1"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på gator, torg och gång- och cykelbanor.",
       "villkor": [
         "Koppel gäller också på lekplatser och motionsspår och de platser som står i 3 §."
+      ],
+      "kallor": [
+        {
+          "namn": "Hallstahammars ordningsföreskrifter (pdf)",
+          "url": "https://evolutiondokument.hallstahammar.se/download/a5546fdb-979d-46fc-b66a-5076df13fec1"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Hallstahammar.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -62,6 +76,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Det gäller tält och husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Hallstahammars ordningsföreskrifter (pdf)",
+          "url": "https://evolutiondokument.hallstahammar.se/download/a5546fdb-979d-46fc-b66a-5076df13fec1"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hallstahammar.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

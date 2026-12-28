@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tomelilla.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Tomelillas ordningsföreskrifter (pdf)",
-          "url": "https://tomelilla.se/download/18.398b0c521900fce4d5762d94/1719491301909/A%201601%20Reglemente%20med%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tomelilla%20kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte på vissa platser i Tomelilla.",
@@ -29,11 +15,38 @@
         }
       ]
     },
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Tomelilla även gäller folköl.",
+      "villkor": [
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Tomelillas ordningsföreskrifter (pdf)",
+          "url": "https://tomelilla.se/download/18.398b0c521900fce4d5762d94/1719491301909/A%201601%20Reglemente%20med%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tomelilla%20kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "På platser som är särskilt ordnade för hundrastning får hunden vara lös."
+      ],
+      "kallor": [
+        {
+          "namn": "Tomelillas ordningsföreskrifter (pdf)",
+          "url": "https://tomelilla.se/download/18.398b0c521900fce4d5762d94/1719491301909/A%201601%20Reglemente%20med%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tomelilla%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Tomelilla.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -62,6 +75,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Tomelillas ordningsföreskrifter (pdf)",
+          "url": "https://tomelilla.se/download/18.398b0c521900fce4d5762d94/1719491301909/A%201601%20Reglemente%20med%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tomelilla%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tomelilla.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

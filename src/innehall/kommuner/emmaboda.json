@@ -1,12 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Emmaboda.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Emmaboda.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin och öl är förbjudet på torget och i flera kvarter runt Rådhusgatan, Storgatan och Järnvägsgatan. Kartan finns sist i föreskrifterna."
       ],
       "kallor": [
         {
@@ -15,10 +14,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Emmaboda.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Sprit, vin och öl är förbjudet på torget och i flera kvarter runt Rådhusgatan, Storgatan och Järnvägsgatan. Kartan finns sist i föreskrifterna."
       ],
       "kallor": [
@@ -36,6 +36,20 @@
         "Koppel gäller också på badplatser och på torget i Emmaboda vid torghandel.",
         "Hundar får inte vara på lekplatser och begravningsplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Emmabodas ordningsföreskrifter (pdf)",
+          "url": "https://www.emmaboda.se/download/18.706319d31766726e9003670/1608649112736/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Emmaboda%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel.",
+      "villkor": [
+        "Koppel gäller också på badplatser och på torget i Emmaboda vid torghandel.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +78,20 @@
       "villkor": [
         "Förbudet gäller också kyrkogårdar och begravningsplatser.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Emmabodas ordningsföreskrifter (pdf)",
+          "url": "https://www.emmaboda.se/download/18.706319d31766726e9003670/1608649112736/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Emmaboda%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Emmaboda.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

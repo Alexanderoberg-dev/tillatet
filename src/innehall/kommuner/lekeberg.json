@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Lekeberg.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Lekebergs ordningsföreskrifter (pdf)",
-          "url": "https://lekeberg.se/download/18.36be2cb515d52c5395ac70b8/1500977904366/Lekebergs%20kommuns%20lokala%20ordningsf%C3%B6reskrifter.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "nej",
       "kort": "Nej, inte på offentlig plats.",
@@ -29,12 +15,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Lekebergs ordningsföreskrifter (pdf)",
+          "url": "https://lekeberg.se/download/18.36be2cb515d52c5395ac70b8/1500977904366/Lekebergs%20kommuns%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Koppel gäller i hela tätorterna Fjugesta, Mullhyttan och Hidinge-Lanna. Kartor finns i bilaga 1–3.",
         "Hundar får inte vara på kommunens badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Lekebergs ordningsföreskrifter (pdf)",
+          "url": "https://lekeberg.se/download/18.36be2cb515d52c5395ac70b8/1500977904366/Lekebergs%20kommuns%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +79,20 @@
       "villkor": [
         "Du får bara campa på iordningställda campingplatser.",
         "Det gäller alla sätt att övernatta. Kartor finns i bilaga 1–3."
+      ],
+      "kallor": [
+        {
+          "namn": "Lekebergs ordningsföreskrifter (pdf)",
+          "url": "https://lekeberg.se/download/18.36be2cb515d52c5395ac70b8/1500977904366/Lekebergs%20kommuns%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Lekeberg.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Malung-Sälen.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Malung-Sälens ordningsföreskrifter (pdf)",
-          "url": "https://malung-salen.se/download/18.6f59eb1b19fd5a1d0cc8e85f/1786541409842/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte på vissa platser.",
@@ -30,11 +16,39 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Malung-Sälens ordningsföreskrifter (pdf)",
+          "url": "https://malung-salen.se/download/18.6f59eb1b19fd5a1d0cc8e85f/1786541409842/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Koppel gäller också på skolgårdar, lekplatser, motionsspår och allmänna vägar och i tätbebyggda områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Malung-Sälens ordningsföreskrifter (pdf)",
+          "url": "https://malung-salen.se/download/18.6f59eb1b19fd5a1d0cc8e85f/1786541409842/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Malung-Sälen.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -63,6 +77,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Du får bara campa på platser som kommunen har anvisat."
+      ],
+      "kallor": [
+        {
+          "namn": "Malung-Sälens ordningsföreskrifter (pdf)",
+          "url": "https://malung-salen.se/download/18.6f59eb1b19fd5a1d0cc8e85f/1786541409842/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Malung-Sälen.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Strömstad.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Strömstads ordningsföreskrifter (pdf)",
-          "url": "https://www.stromstad.se/download/18.685b4cb418c8af0b8105a8a7/1704785961409/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Strömstad.",
@@ -29,12 +15,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Strömstad även gäller folköl.",
+      "villkor": [
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Strömstads ordningsföreskrifter (pdf)",
+          "url": "https://www.stromstad.se/download/18.685b4cb418c8af0b8105a8a7/1704785961409/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Koppel gäller också i naturreservat och på lekplatser, begravningsplatser och motionsspår.",
         "Hundar får inte vara på offentliga badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Strömstads ordningsföreskrifter (pdf)",
+          "url": "https://www.stromstad.se/download/18.685b4cb418c8af0b8105a8a7/1704785961409/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på offentliga badplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +78,20 @@
       "villkor": [
         "Det gäller tält, husvagn, husbil, bil och att övernatta utomhus.",
         "Du får bara campa på platser som är inrättade för det."
+      ],
+      "kallor": [
+        {
+          "namn": "Strömstads ordningsföreskrifter (pdf)",
+          "url": "https://www.stromstad.se/download/18.685b4cb418c8af0b8105a8a7/1704785961409/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Strömstad.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

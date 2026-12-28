@@ -1,12 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vaxholm.",
+    "alkohol": {
+      "status": "ja",
+      "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -15,10 +14,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja",
       "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
       "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
         "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
@@ -33,6 +33,20 @@
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Hundar får inte vara på begravningsplatser, badplatser, lekplatser och bollplaner."
+      ],
+      "kallor": [
+        {
+          "namn": "Vaxholms ordningsföreskrifter (pdf)",
+          "url": "https://www.vaxholm.se/download/18.5c921dcc189206be14ab91a7/1689755817286/Lokala%20ordningsfo%CC%88reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser, badplatser, lekplatser och bollplaner.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -61,6 +75,20 @@
       "status": "nej",
       "kort": "Nej, bara på Eriksö camping.",
       "villkor": [],
+      "kallor": [
+        {
+          "namn": "Vaxholms ordningsföreskrifter (pdf)",
+          "url": "https://www.vaxholm.se/download/18.5c921dcc189206be14ab91a7/1689755817286/Lokala%20ordningsfo%CC%88reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vaxholm.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
       "kallor": [
         {
           "namn": "Vaxholms ordningsföreskrifter (pdf)",

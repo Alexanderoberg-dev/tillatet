@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Krokom.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Krokoms ordningsföreskrifter (pdf)",
-          "url": "https://www.krokom.se/download/18.7fea38b016b54d5cf6dc1704/1581077303536/kommunledningsforvaltning-allmanna-lokala-ordningsforeskrifter.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Krokom, Föllinge, Nälden och Änge.",
@@ -30,11 +16,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Krokom, Föllinge, Nälden och Änge.",
+      "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
+        "Förbudet gäller också skolgårdar och lekparker.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Krokoms ordningsföreskrifter (pdf)",
+          "url": "https://www.krokom.se/download/18.7fea38b016b54d5cf6dc1704/1581077303536/kommunledningsforvaltning-allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
       "villkor": [
         "Koppel gäller på motionsslingor, skidspår, lekplatser, badplatser och begravningsplatser, i skidbackar och kälkbackar och vid offentliga evenemang."
+      ],
+      "kallor": [
+        {
+          "namn": "Krokoms ordningsföreskrifter (pdf)",
+          "url": "https://www.krokom.se/download/18.7fea38b016b54d5cf6dc1704/1581077303536/kommunledningsforvaltning-allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel.",
+      "villkor": [
+        "Koppel gäller på motionsslingor, skidspår, lekplatser, badplatser och begravningsplatser, i skidbackar och kälkbackar och vid offentliga evenemang.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -62,6 +77,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Du får bara campa på anvisade platser."
+      ],
+      "kallor": [
+        {
+          "namn": "Krokoms ordningsföreskrifter (pdf)",
+          "url": "https://www.krokom.se/download/18.7fea38b016b54d5cf6dc1704/1581077303536/kommunledningsforvaltning-allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Krokom.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

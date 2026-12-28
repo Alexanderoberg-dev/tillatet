@@ -1,12 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
+    "alkohol": {
       "status": "ja-men",
-      "kort": "Ja, men bara under ordnade former eller på avsedda platser.",
+      "kort": "Ja, men inte om du stör ordningen inom ett markerat område.",
       "villkor": [
-        "Du måste städa efter dig.",
-        "Större eldar, som majbrasor, kräver polisens tillstånd."
+        "Området framgår av en karta till föreskrifterna. Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +14,12 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte om du stör ordningen inom ett markerat område.",
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Ystad även gäller folköl.",
       "villkor": [
-        "Området framgår av en karta till föreskrifterna. Serveringar med tillstånd är undantagna."
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {
@@ -35,6 +35,21 @@
         "Koppel gäller 1 april–30 september i parker, rekreationsområden och på campingplatser.",
         "Koppel gäller året runt på begravningsplatser, motionsslingor, skolgårdar och förskolegårdar.",
         "Hundar får inte vara på badplatser 1 juni–30 september, och aldrig på lekplatser. Väster om reningsverket finns ett hundbad."
+      ],
+      "kallor": [
+        {
+          "namn": "Ystads ordningsföreskrifter (pdf)",
+          "url": "https://ystad.se/public/documents/e/59480cc7-75a7-418a-9980-4d82c5f3d4c8/5ec7fcae-8e22-4bb6-af87-30fce9a8eb86"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 juni–30 september.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 1 juni–30 september, och aldrig på lekplatser.",
+        "Väster om reningsverket finns ett hundbad.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -62,6 +77,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Platser som är avsedda för camping är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Ystads ordningsföreskrifter (pdf)",
+          "url": "https://ystad.se/public/documents/e/59480cc7-75a7-418a-9980-4d82c5f3d4c8/5ec7fcae-8e22-4bb6-af87-30fce9a8eb86"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, men bara under ordnade former eller på avsedda platser.",
+      "villkor": [
+        "Du måste städa efter dig.",
+        "Större eldar, som majbrasor, kräver polisens tillstånd."
       ],
       "kallor": [
         {

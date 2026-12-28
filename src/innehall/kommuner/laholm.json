@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Laholm.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i delar av Laholm, Mellbystrand och Skummeslövsstrand.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin och starköl är förbjudet inom områdena på kartorna i bilaga 1–3.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,12 +15,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte i delar av Laholm, Mellbystrand och Skummeslövsstrand.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Sprit, vin och starköl är förbjudet inom områdena på kartorna i bilaga 1–3.",
-        "Serveringar med tillstånd är undantagna."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -38,6 +39,20 @@
         "Hundar får inte vara på badplatser 1 maj–15 september, utom på hundbad. På havsstranden är de välkomna mellan klockan 18.00 och 08.00.",
         "Hundar får aldrig vara på lekplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Laholms ordningsföreskrifter (pdf)",
+          "url": "https://www.laholm.se/download/18.608dac54191e51917217dbba/1727855614012/NY%20LFS%201-3%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–15 september.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 1 maj–15 september, utom på hundbad.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +81,20 @@
       "villkor": [
         "Där får du bara campa på iordningställda campingplatser.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Laholms ordningsföreskrifter (pdf)",
+          "url": "https://www.laholm.se/download/18.608dac54191e51917217dbba/1727855614012/NY%20LFS%201-3%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Laholm.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

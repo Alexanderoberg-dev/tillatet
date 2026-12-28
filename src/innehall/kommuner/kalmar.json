@@ -1,29 +1,26 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
+    "alkohol": {
       "status": "ja-men",
-      "kort": "Ja, men inte direkt på marken vid eldningsförbud.",
+      "kort": "Ja, men inte inom vissa områden.",
       "villkor": [
-        "Vanliga grillar och iordningställda grillplatser får användas även då, om elden inte kan sprida sig.",
-        "Engångsgrill får bara stå på till exempel sten eller asfalt.",
-        "Ordningsföreskrifterna nämner inte grillning."
+        "Drycker över 2,25 procent är förbjudna inom området på kartan i bilaga 1. Även folköl omfattas.",
+        "I Kattrumpan, Rävspelet och Slottet får du dricka så länge du inte stör ordningen.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
-        {
-          "namn": "Kalmar kommun om eldningsförbud",
-          "url": "https://kalmar.se/bygga-bo-och-miljo/brandskydd-sotning/hantering-av-tradgardsavfall/eldningsforbud-och-brandrisk.html"
-        },
         {
           "namn": "Kalmars ordningsföreskrifter (pdf)",
           "url": "https://kalmar.se/download/18.2d1483619ed4315bb556c71/1784184345474/Lokala%20ordningsf%C3%B6reskrifter%20Kalmar%20kommun.pdf"
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom vissa områden.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Drycker över 2,25 procent är förbjudna inom området på kartan i bilaga 1. Även folköl omfattas.",
         "I Kattrumpan, Rävspelet och Slottet får du dricka så länge du inte stör ordningen.",
         "Serveringar med tillstånd är undantagna."
@@ -42,6 +39,20 @@
         "Koppel gäller i parker, på motionsspår och på Kvarnholmen, Varvsholmen, Ängö, Malmen, Gamla stan och Bremerlyckan.",
         "Hundar får inte vara på lekplatser, eller på kommunens badplatser 1 maj–31 augusti.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Kalmars ordningsföreskrifter (pdf)",
+          "url": "https://kalmar.se/download/18.2d1483619ed4315bb556c71/1784184345474/Lokala%20ordningsf%C3%B6reskrifter%20Kalmar%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–31 augusti.",
+      "villkor": [
+        "Hundar får inte vara på lekplatser, eller på kommunens badplatser 1 maj–31 augusti.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -74,6 +85,25 @@
         "Förbudet gäller också badplatser och strövområdena Stensö, Tallhagen, Svinö, Värsnäs och Skälby."
       ],
       "kallor": [
+        {
+          "namn": "Kalmars ordningsföreskrifter (pdf)",
+          "url": "https://kalmar.se/download/18.2d1483619ed4315bb556c71/1784184345474/Lokala%20ordningsf%C3%B6reskrifter%20Kalmar%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, men inte direkt på marken vid eldningsförbud.",
+      "villkor": [
+        "Vanliga grillar och iordningställda grillplatser får användas även då, om elden inte kan sprida sig.",
+        "Engångsgrill får bara stå på till exempel sten eller asfalt.",
+        "Ordningsföreskrifterna nämner inte grillning."
+      ],
+      "kallor": [
+        {
+          "namn": "Kalmar kommun om eldningsförbud",
+          "url": "https://kalmar.se/bygga-bo-och-miljo/brandskydd-sotning/hantering-av-tradgardsavfall/eldningsforbud-och-brandrisk.html"
+        },
         {
           "namn": "Kalmars ordningsföreskrifter (pdf)",
           "url": "https://kalmar.se/download/18.2d1483619ed4315bb556c71/1784184345474/Lokala%20ordningsf%C3%B6reskrifter%20Kalmar%20kommun.pdf"

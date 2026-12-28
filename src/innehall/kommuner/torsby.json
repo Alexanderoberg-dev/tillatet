@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Torsby.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Torsby.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin, starköl och folköl är förbjudet där.",
+        "Området ligger vid Ragvaldsgatan, Bangårdsgatan, Hantverkaregatan, Kyrkogatan och en del av Sjögatan.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Torsby.",
       "villkor": [
-        "Sprit, vin, starköl och folköl är förbjudet där.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Området ligger vid Ragvaldsgatan, Bangårdsgatan, Hantverkaregatan, Kyrkogatan och en del av Sjögatan.",
         "Serveringar med tillstånd är undantagna."
       ],
@@ -38,6 +39,20 @@
         "Hundar får inte bada på allmänna badplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden.",
         "I naturen ska hunden hållas så att den inte stör vilda djur 1 mars–20 augusti. Naturreservat kan ha koppeltvång."
+      ],
+      "kallor": [
+        {
+          "namn": "Torsbys ordningsföreskrifter (pdf)",
+          "url": "https://torsby.se/download/18.7ef75b0c158cf4fe5018db64/1482308636933/1-01%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men hunden får inte bada.",
+      "villkor": [
+        "Hundar får inte bada på allmänna badplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -68,6 +83,20 @@
         "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
         "Camping är också förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Torsbys ordningsföreskrifter (pdf)",
+          "url": "https://torsby.se/download/18.7ef75b0c158cf4fe5018db64/1482308636933/1-01%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Torsby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

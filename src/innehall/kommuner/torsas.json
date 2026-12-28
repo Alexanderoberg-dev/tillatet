@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Torsås.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Torsås ordningsföreskrifter (pdf)",
-          "url": "https://www.torsas.se/wp-content/uploads/allmanna_lokala_ordningsforeskrifter_2010-1.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Torsås.",
@@ -30,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Torsås ordningsföreskrifter (pdf)",
+          "url": "https://www.torsas.se/wp-content/uploads/allmanna_lokala_ordningsforeskrifter_2010-1.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte i tätorterna.",
@@ -37,6 +38,20 @@
         "Koppel gäller också på motionsslingor.",
         "Hundar får inte vara på badstränder, lekplatser, begravningsplatser, idrottsplatser eller campingplatser, om det inte är särskilt tillåtet.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Torsås ordningsföreskrifter (pdf)",
+          "url": "https://www.torsas.se/wp-content/uploads/allmanna_lokala_ordningsforeskrifter_2010-1.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, om det inte är särskilt tillåtet.",
+      "villkor": [
+        "Hundar får inte vara på badstränder, lekplatser, begravningsplatser, idrottsplatser eller campingplatser, om det inte är särskilt tillåtet.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +81,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Torsås ordningsföreskrifter (pdf)",
+          "url": "https://www.torsas.se/wp-content/uploads/allmanna_lokala_ordningsforeskrifter_2010-1.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Torsås.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

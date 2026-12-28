@@ -1,12 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Klippan.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Klippan.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin och starköl är förbjudet inom ett område kring Torget, Storgatan, Allétorget och Åbyparken. Kartan finns i bilaga 2."
       ],
       "kallor": [
         {
@@ -15,11 +14,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte i centrala Klippan.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Sprit, vin och starköl är förbjudet inom ett område kring Torget, Storgatan, Allétorget och Åbyparken. Kartan finns i bilaga 2."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -35,6 +36,20 @@
         "Koppel gäller också på idrottsplatser, motionsspår och begravningsplatser.",
         "Hundar får inte vara på lekplatser.",
         "På friluftsbaden i Ljungbyhed och Östra Ljungby och badplatsen vid Bandsjön är hundar förbjudna 15 maj–15 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Klippans ordningsföreskrifter (pdf)",
+          "url": "https://www.klippan.se/download/18.38ab488919afcbb434c2693/1765885606738/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på tre av baden 15 maj–15 september.",
+      "villkor": [
+        "På friluftsbaden i Ljungbyhed och Östra Ljungby och badplatsen vid Bandsjön är hundar förbjudna 15 maj–15 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -63,6 +78,20 @@
       "kort": "Ja, men inte på offentlig plats inom detaljplanelagt område.",
       "villkor": [
         "Utanför tätorterna gäller allemansrätten."
+      ],
+      "kallor": [
+        {
+          "namn": "Klippans ordningsföreskrifter (pdf)",
+          "url": "https://www.klippan.se/download/18.38ab488919afcbb434c2693/1765885606738/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Klippan.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

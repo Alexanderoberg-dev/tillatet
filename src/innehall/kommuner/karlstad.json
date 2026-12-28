@@ -1,17 +1,17 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Karlstad.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på flera platser i centrum.",
       "villkor": [
-        "Kommunen har många grillplatser i naturen.",
-        "Fråga kommunen om du vill vara säker."
+        "Vin, öl och sprit är förbjudet i bland annat Sandgrundsparken, Museiparken, Våxnäsparken, Stadsträdgården, Tingvallastaden, Tyggårdsviken och vid inre hamn.",
+        "Förbudet gäller också skolgårdar, förskolegårdar, lekparker och parklekar. Kartan finns på kommunens webbplats."
       ],
       "kallor": [
         {
-          "namn": "Karlstads kommun om grillplatser",
-          "url": "https://karlstad.se/uppleva-och-gora/friluftsliv-och-motion/vandringsleder-och-strovomraden/grillplatser-i-karlstadsnatur"
+          "namn": "Karlstads kommun om alkoholförbud",
+          "url": "https://karlstad.se/trafik-och-gator/alkoholforbud-pa-allman-plats"
         },
         {
           "namn": "Karlstads kommun om lokala föreskrifter",
@@ -19,10 +19,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte på flera platser i centrum.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Vin, öl och sprit är förbjudet i bland annat Sandgrundsparken, Museiparken, Våxnäsparken, Stadsträdgården, Tingvallastaden, Tyggårdsviken och vid inre hamn.",
         "Förbudet gäller också skolgårdar, förskolegårdar, lekparker och parklekar. Kartan finns på kommunens webbplats."
       ],
@@ -44,6 +45,25 @@
         "Koppel gäller inom detaljplanerat område, i stadsdelscentrum och på parklekar.",
         "Koppel gäller också på kommunens badplatser 1 juni–31 augusti.",
         "Kommunen har hundrastgårdar och hundbad."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlstads kommun om hundar",
+          "url": "https://karlstad.se/uppleva-och-gora/friluftsliv-och-motion/hundrastning-och-hundbad"
+        },
+        {
+          "namn": "Karlstads kommun om lokala föreskrifter",
+          "url": "https://karlstad.se/kommun-och-politik/lagar-och-regler/lokala-foreskrifter-ordningsregler-reglementen-och-avgifter"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel på sommaren.",
+      "villkor": [
+        "Koppel gäller också på kommunens badplatser 1 juni–31 augusti.",
+        "Kommunen har hundrastgårdar och hundbad.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -84,6 +104,24 @@
         "Fråga kommunen innan du tältar i en park eller på en badplats."
       ],
       "kallor": [
+        {
+          "namn": "Karlstads kommun om lokala föreskrifter",
+          "url": "https://karlstad.se/kommun-och-politik/lagar-och-regler/lokala-foreskrifter-ordningsregler-reglementen-och-avgifter"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Karlstad.",
+      "villkor": [
+        "Kommunen har många grillplatser i naturen.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlstads kommun om grillplatser",
+          "url": "https://karlstad.se/uppleva-och-gora/friluftsliv-och-motion/vandringsleder-och-strovomraden/grillplatser-i-karlstadsnatur"
+        },
         {
           "namn": "Karlstads kommun om lokala föreskrifter",
           "url": "https://karlstad.se/kommun-och-politik/lagar-och-regler/lokala-foreskrifter-ordningsregler-reglementen-och-avgifter"

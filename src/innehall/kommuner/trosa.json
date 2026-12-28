@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Trosa.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Även öl är förbjudet där. Kartorna finns i föreskrifterna.",
+        "I ett område gäller förbudet bara mellan klockan 00.00 och 11.00.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,10 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom markerade områden.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Även öl är förbjudet där. Kartorna finns i föreskrifterna.",
         "I ett område gäller förbudet bara mellan klockan 00.00 och 11.00.",
         "Serveringar med tillstånd är undantagna."
@@ -36,6 +38,20 @@
       "villkor": [
         "Hundar får inte vara på idrottsplatser och lekplatser, eller på Trosa havsbad, Komötebadet, Borgmästarholmen och Sillebadet 1 juni–31 augusti.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Trosas ordningsföreskrifter (pdf)",
+          "url": "https://www.trosa.se/app/uploads/2022/12/lokala-ordningsforeskrifter-for-trosa-kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på fyra av baden på sommaren.",
+      "villkor": [
+        "Hundar får inte vara på idrottsplatser och lekplatser, eller på Trosa havsbad, Komötebadet, Borgmästarholmen och Sillebadet 1 juni–31 augusti.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +80,20 @@
       "kort": "Nej, bara på Trosa havsbads camping.",
       "villkor": [
         "Husbilar får också stå på platser som är skyltade för det."
+      ],
+      "kallor": [
+        {
+          "namn": "Trosas ordningsföreskrifter (pdf)",
+          "url": "https://www.trosa.se/app/uploads/2022/12/lokala-ordningsforeskrifter-for-trosa-kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Trosa.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

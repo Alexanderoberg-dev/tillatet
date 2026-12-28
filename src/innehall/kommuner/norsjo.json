@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Norsjö.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom markerade områden.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin och starköl är förbjudet där.",
+        "Kartan finns i bilaga 1.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,13 +16,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte inom markerade områden.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Sprit, vin och starköl är förbjudet där.",
-        "Kartan finns i bilaga 1.",
-        "Serveringar med tillstånd är undantagna."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -38,6 +39,19 @@
         "Hundar får inte vara på begravningsplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden.",
         "I naturen ska hunden hållas så att den inte stör vilda djur 1 mars–20 augusti. Naturreservat kan ha koppeltvång."
+      ],
+      "kallor": [
+        {
+          "namn": "Norsjös ordningsföreskrifter (pdf)",
+          "url": "https://norsjo.se/wp-content/uploads/2020/10/lokala-ordningsforeskrifter-dokument.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Norsjö.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -67,6 +81,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Norsjös ordningsföreskrifter (pdf)",
+          "url": "https://norsjo.se/wp-content/uploads/2020/10/lokala-ordningsforeskrifter-dokument.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Norsjö.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

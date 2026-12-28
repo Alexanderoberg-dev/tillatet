@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kiruna.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Kirunas ordningsföreskrifter (pdf)",
-          "url": "https://kiruna.se/download/18.5107cd66188bdb2a38dde0f/1688377343780/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Kiruna%20kommun%20Kf%20230619.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i Kirunas gamla och nya centrum.",
@@ -30,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Kirunas ordningsföreskrifter (pdf)",
+          "url": "https://kiruna.se/download/18.5107cd66188bdb2a38dde0f/1688377343780/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Kiruna%20kommun%20Kf%20230619.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte i tätorterna.",
@@ -37,6 +38,19 @@
         "Koppel gäller också på skyltade gång- och cykelvägar.",
         "Hundar får inte vara på kyrkogårdar, lekplatser, i centrumgallerior eller i skidspår på vintern.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Kirunas ordningsföreskrifter (pdf)",
+          "url": "https://kiruna.se/download/18.5107cd66188bdb2a38dde0f/1688377343780/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Kiruna%20kommun%20Kf%20230619.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Kiruna.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -67,6 +81,20 @@
       "villkor": [
         "Camping är förbjuden på kyrkogårdar och i Järnvägsparken, Ferrumparken och Gruvstadsparken.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Kirunas ordningsföreskrifter (pdf)",
+          "url": "https://kiruna.se/download/18.5107cd66188bdb2a38dde0f/1688377343780/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Kiruna%20kommun%20Kf%20230619.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kiruna.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

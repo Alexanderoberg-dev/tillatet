@@ -1,25 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "ja-men",
-      "kort": "Ja, egen grill är tillåten på stadens mark om det inte är eldningsförbud.",
-      "villkor": [
-        "Ställ inte grillen där den kan skada underlaget, till exempel en engångsgrill på en gräsmatta.",
-        "Vid skärpt eldningsförbud får du inte ens använda stadens fasta grillplatser.",
-        "Ordningsföreskrifterna hänvisar till särskilda grillplatser, bland annat vid Gröningen, Vikingstrand och Örby ängar. Använd dem om du vill vara på den säkra sidan."
-      ],
-      "kallor": [
-        {
-          "namn": "Helsingborgs stad om grillplatser",
-          "url": "https://helsingborg.se/uppleva-och-gora/friluftsliv-och-motion/naturomrade/grillplatser-i-helsingborg/"
-        },
-        {
-          "namn": "Helsingborgs ordningsföreskrifter (pdf)",
-          "url": "https://media.helsingborg.se/uploads/networks/4/sites/141/2024/12/allm-lok-ordn-foreskr-m-bilaga-1_4.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Helsingborg.",
@@ -27,6 +8,21 @@
         "I ett avgränsat område i centrum är sprit, vin och starköl förbjudet på offentlig plats, utom på serveringar. Exakta gränser finns i 13 § och på kartan i bilaga 2.",
         "Eneborgs plats ingår också i förbudet.",
         "Alkohol är även förbjudet på skolgårdar, förskolegårdar, kyrkogårdar och begravningsplatser som är öppna för allmänheten."
+      ],
+      "kallor": [
+        {
+          "namn": "Helsingborgs ordningsföreskrifter (pdf)",
+          "url": "https://media.helsingborg.se/uploads/networks/4/sites/141/2024/12/allm-lok-ordn-foreskr-m-bilaga-1_4.pdf"
+        }
+      ]
+    },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -43,6 +39,25 @@
         "Koppel gäller året runt vid motionsspår, på kyrkogårdar och i de flesta naturreservat.",
         "Hundar får inte vara på badplatser 1 maj–30 september, utom på hundbad, och aldrig på lekplatser.",
         "I hundhägn får hunden vara lös hela året."
+      ],
+      "kallor": [
+        {
+          "namn": "Helsingborgs stad om hundregler",
+          "url": "https://helsingborg.se/uppleva-och-gora/friluftsliv-och-motion/hund/hundregler/"
+        },
+        {
+          "namn": "Helsingborgs ordningsföreskrifter (pdf)",
+          "url": "https://media.helsingborg.se/uploads/networks/4/sites/141/2024/12/allm-lok-ordn-foreskr-m-bilaga-1_4.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–30 september.",
+      "villkor": [
+        "Koppel gäller 15 mars–31 oktober i parker och friluftsområden, och på idrottsplatser, campingplatser och badplatser som kommunen listar.",
+        "Hundar får inte vara på badplatser 1 maj–30 september, utom på hundbad, och aldrig på lekplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -83,6 +98,25 @@
         "Kommunen hänvisar till Råå Vallar och Stenbrogårdens camping."
       ],
       "kallor": [
+        {
+          "namn": "Helsingborgs ordningsföreskrifter (pdf)",
+          "url": "https://media.helsingborg.se/uploads/networks/4/sites/141/2024/12/allm-lok-ordn-foreskr-m-bilaga-1_4.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, egen grill är tillåten på stadens mark om det inte är eldningsförbud.",
+      "villkor": [
+        "Ställ inte grillen där den kan skada underlaget, till exempel en engångsgrill på en gräsmatta.",
+        "Vid skärpt eldningsförbud får du inte ens använda stadens fasta grillplatser.",
+        "Ordningsföreskrifterna hänvisar till särskilda grillplatser, bland annat vid Gröningen, Vikingstrand och Örby ängar. Använd dem om du vill vara på den säkra sidan."
+      ],
+      "kallor": [
+        {
+          "namn": "Helsingborgs stad om grillplatser",
+          "url": "https://helsingborg.se/uppleva-och-gora/friluftsliv-och-motion/naturomrade/grillplatser-i-helsingborg/"
+        },
         {
           "namn": "Helsingborgs ordningsföreskrifter (pdf)",
           "url": "https://media.helsingborg.se/uploads/networks/4/sites/141/2024/12/allm-lok-ordn-foreskr-m-bilaga-1_4.pdf"

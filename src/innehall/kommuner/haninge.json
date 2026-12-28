@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Haninge.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Haninges ordningsföreskrifter (pdf)",
-          "url": "https://www.haninge.se/49b786/globalassets/dokument/styrdokument/politiska-styrdokument/ovrigt/allmanna-lokala-ordningsforeskrifter-for-haninge-kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i kommunens centrum.",
@@ -30,6 +16,20 @@
         }
       ]
     },
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Haninge även gäller folköl.",
+      "villkor": [
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Haninges ordningsföreskrifter (pdf)",
+          "url": "https://www.haninge.se/49b786/globalassets/dokument/styrdokument/politiska-styrdokument/ovrigt/allmanna-lokala-ordningsforeskrifter-for-haninge-kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på hundrastplatser.",
@@ -37,6 +37,21 @@
         "På all annan offentlig plats ska hunden vara kopplad. Det gäller också badplatser, idrottsplatser, campingplatser och motionsspår.",
         "Hundar får inte vara på begravningsplatser, eller på markerade delar av badplatserna 1 maj–30 september.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Haninges ordningsföreskrifter (pdf)",
+          "url": "https://www.haninge.se/49b786/globalassets/dokument/styrdokument/politiska-styrdokument/ovrigt/allmanna-lokala-ordningsforeskrifter-for-haninge-kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på markerade delar 1 maj–30 september.",
+      "villkor": [
+        "Det gäller också badplatser, idrottsplatser, campingplatser och motionsspår.",
+        "Hundar får inte vara på begravningsplatser, eller på markerade delar av badplatserna 1 maj–30 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +80,20 @@
       "kort": "Nej, inte på offentlig plats. Du får bara campa på iordningställda campingplatser.",
       "villkor": [
         "Det finns campingplatser i bland annat Östnora och på Björkholmen, Fjärdlång, Gålö, Nåttarö och Rånö."
+      ],
+      "kallor": [
+        {
+          "namn": "Haninges ordningsföreskrifter (pdf)",
+          "url": "https://www.haninge.se/49b786/globalassets/dokument/styrdokument/politiska-styrdokument/ovrigt/allmanna-lokala-ordningsforeskrifter-for-haninge-kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Haninge.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

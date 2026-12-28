@@ -1,25 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "ja-men",
-      "kort": "Ja, men aldrig direkt på marken i tätbebyggt område eller på stränderna.",
-      "villkor": [
-        "I övrigt får du grilla var som helst, dygnet runt. Kommunen vill att du i första hand använder grillplatserna.",
-        "Ställ inte grillen på möbler eller klipphällar.",
-        "Vid eldningsförbud är engångsgrill förbjuden. Vid skärpt eldningsförbud får du inte grilla alls på allmän plats."
-      ],
-      "kallor": [
-        {
-          "namn": "Halmstads kommun om att grilla",
-          "url": "https://www.halmstad.se/upplevaochgora/idrottmotionochfriluftsliv/friluftslivochmotion/grillplatser.n1170.html"
-        },
-        {
-          "namn": "Halmstads ordningsföreskrifter (pdf)",
-          "url": "https://www.halmstad.se/download/18.54625899197ca9071d41afa9/1782314637752/Lokala-ordningsforeskrifter-Halmstads-kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrum och på flera andra platser.",
@@ -35,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Halmstads ordningsföreskrifter (pdf)",
+          "url": "https://www.halmstad.se/download/18.54625899197ca9071d41afa9/1782314637752/Lokala-ordningsforeskrifter-Halmstads-kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
@@ -42,6 +38,20 @@
         "Koppel gäller i parker, i motionsspår, på Galgbergets ridslinga och vid torghandel.",
         "Hundar får inte vara på badplatser 1 maj–15 september, och aldrig på lekplatser, idrottsplatser, bollplaner eller i köpcentrum.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Halmstads ordningsföreskrifter (pdf)",
+          "url": "https://www.halmstad.se/download/18.54625899197ca9071d41afa9/1782314637752/Lokala-ordningsforeskrifter-Halmstads-kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–15 september.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 1 maj–15 september, och aldrig på lekplatser, idrottsplatser, bollplaner eller i köpcentrum.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -72,6 +82,25 @@
         "Det gäller också att sova i bil eller husbil."
       ],
       "kallor": [
+        {
+          "namn": "Halmstads ordningsföreskrifter (pdf)",
+          "url": "https://www.halmstad.se/download/18.54625899197ca9071d41afa9/1782314637752/Lokala-ordningsforeskrifter-Halmstads-kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig direkt på marken i tätbebyggt område eller på stränderna.",
+      "villkor": [
+        "I övrigt får du grilla var som helst, dygnet runt. Kommunen vill att du i första hand använder grillplatserna.",
+        "Ställ inte grillen på möbler eller klipphällar.",
+        "Vid eldningsförbud är engångsgrill förbjuden. Vid skärpt eldningsförbud får du inte grilla alls på allmän plats."
+      ],
+      "kallor": [
+        {
+          "namn": "Halmstads kommun om att grilla",
+          "url": "https://www.halmstad.se/upplevaochgora/idrottmotionochfriluftsliv/friluftslivochmotion/grillplatser.n1170.html"
+        },
         {
           "namn": "Halmstads ordningsföreskrifter (pdf)",
           "url": "https://www.halmstad.se/download/18.54625899197ca9071d41afa9/1782314637752/Lokala-ordningsforeskrifter-Halmstads-kommun.pdf"

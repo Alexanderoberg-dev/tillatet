@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nykvarn.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser.",
       "villkor": [
-        "På badplatser får du bara grilla på ytor som är markerade för grillning. Där får du använda egen grill.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Förbudet gäller de platser som står i 3 § i föreskrifterna och platser intill skolgårdar.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte på vissa platser.",
       "villkor": [
-        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Förbudet gäller de platser som står i 3 § i föreskrifterna och platser intill skolgårdar.",
         "Serveringar med tillstånd är undantagna."
       ],
@@ -37,6 +38,20 @@
         "Hundar får inte vara på begravningsplatser, lekplatser och skolgårdar.",
         "Hundar får inte vara på badplatser 1 maj–30 september, utom på hundbadet vid Taxingebadet.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Nykvarns ordningsföreskrifter (pdf)",
+          "url": "https://nykvarn.se/download/18.237ec65c19ed477c6247ceab/1782811589403/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter,%20beslutad%202026-06-17.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–30 september.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 1 maj–30 september, utom på hundbadet vid Taxingebadet.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +81,20 @@
       "villkor": [
         "Camping är förbjuden på torg, begravningsplatser, kyrkogårdar och badplatser och i parker.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Nykvarns ordningsföreskrifter (pdf)",
+          "url": "https://nykvarn.se/download/18.237ec65c19ed477c6247ceab/1782811589403/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter,%20beslutad%202026-06-17.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nykvarn.",
+      "villkor": [
+        "På badplatser får du bara grilla på ytor som är markerade för grillning. Där får du använda egen grill.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

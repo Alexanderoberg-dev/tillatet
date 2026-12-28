@@ -48,7 +48,7 @@ header { position: fixed; inset: 0 auto auto 0; z-index: 3; width: 460px; height
 main { display: grid; grid-template-columns: 460px 1fr; height: 100dvh; }
 #panel { grid-area: 1 / 1; margin-top: 76px; padding: 32px 28px 24px; overflow-y: auto; background: var(--panel); outline: 0; }
 /* Kartan ligger på ett bord och ses snett framifrån. Ändra --lutning: 0deg är rakt uppifrån. */
-.karta { --lutning: 38deg; --langd: 1.17; --upp: -7.5%; --hoger: 232px; --mitt: calc((100% - var(--hoger)) / 2); grid-area: 1 / 2; position: relative; min-width: 0; min-height: 0; overflow: hidden; perspective: 190vh; perspective-origin: var(--mitt) 50%; background: radial-gradient(120% 90% at var(--mitt) 38%, #cfe3ea, var(--hav) 55%, #9fc1ce); }
+.karta { --lutning: 38deg; --langd: 1.17; --upp: -7.5%; --hoger: 256px; --mitt: calc((100% - var(--hoger)) / 2); grid-area: 1 / 2; position: relative; min-width: 0; min-height: 0; overflow: hidden; perspective: 190vh; perspective-origin: var(--mitt) 50%; background: radial-gradient(120% 90% at var(--mitt) 38%, #cfe3ea, var(--hav) 55%, #9fc1ce); }
 
 /* Text */
 h1 { margin: 0 0 0.75rem; font-size: 2.5rem; line-height: 1.05; font-weight: 850; letter-spacing: -0.025em; text-wrap: balance; }
@@ -108,8 +108,11 @@ details li, .landet li { margin-bottom: 0.5rem; }
 
 #namn { position: absolute; left: var(--mitt); top: 50%; pointer-events: none; }
 #namn span { position: absolute; font-size: 0.875rem; font-weight: 650; line-height: 1; white-space: nowrap; transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.3, 1); }
-#namn span { text-shadow: 0 0 2px var(--gul), 0 0 3px var(--gul), 0 0 4px var(--gul); }
-#namn [data-status]:not([data-status='ja-men']) { color: #fff; text-shadow: 0 0 2px var(--fyll), 0 0 3px var(--fyll), 0 0 4px var(--fyll); }
+#namn span { --fyll: var(--gul); text-shadow: 0 0 2px var(--fyll), 0 0 3px var(--fyll), 0 0 4px var(--fyll); }
+#namn [data-status]:not([data-status='ja-men']) { color: #fff; }
+#namn [data-status='ja'] { --fyll: #1f7a3d; }
+#namn [data-status='nej'] { --fyll: var(--rod); }
+#namn [data-status='oklart'] { --fyll: #5d7078; }
 #namn .hovrad { transform: translateY(-17px); }
 #namn .vald { transform: translateY(-12px); }
 [data-niva='sverige'] #namn, [data-niva='lan'] #stader { visibility: hidden; }
@@ -122,6 +125,9 @@ details li, .landet li { margin-bottom: 0.5rem; }
 #stader [data-lage='vanster'] b { right: 8px; translate: 0 -50%; }
 #stader [data-lage='ovan'] b { top: -7px; translate: -50% -100%; }
 #stader [data-lage='under'] b { top: 9px; translate: -50% 0; }
+#stader [data-status='ja'] { --sida: #124d26; }
+#stader [data-status='nej'] { --sida: #7e0c10; }
+#stader [data-status='oklart'] { --sida: #3b4a50; }
 #stader [data-status]:not([data-status='ja-men']) b { color: #fff; text-shadow: 0 0 2px var(--sida), 0 0 3px var(--sida), 0 0 4px var(--sida), 0 0 6px var(--sida); }
 #stader .hovrad { transform: translateY(-17px); }
 
@@ -137,7 +143,7 @@ details li, .landet li { margin-bottom: 0.5rem; }
 .zoom svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; }
 
 /* Filter */
-#filter { position: absolute; top: 124px; right: 24px; width: 208px; padding: 14px 10px 10px; background: var(--panel); border-radius: 8px; box-shadow: 0 2px 10px rgb(18 48 60 / 0.25); }
+#filter { position: absolute; top: 124px; right: 24px; width: 232px; padding: 14px 10px 10px; background: var(--panel); border-radius: 8px; box-shadow: 0 2px 10px rgb(18 48 60 / 0.25); }
 #filter fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
 #filter legend { padding: 0 10px 6px; font-weight: 750; }
 #filter label { display: block; cursor: pointer; }

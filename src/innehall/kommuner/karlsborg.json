@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Karlsborg.",
+    "alkohol": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 2,25 procent är förbjudna. Även folköl omfattas.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +15,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "nej",
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
-        "Drycker över 2,25 procent är förbjudna. Även folköl omfattas.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
@@ -35,6 +35,21 @@
       "villkor": [
         "Hundar är tillåtna på kommunens badplatser, men i koppel och inte på bryggorna.",
         "Skyltar visar var hunden får bada."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlsborgs ordningsföreskrifter (pdf)",
+          "url": "https://www.karlsborg.se/globalassets/documents/politiskt-beslutade-styrdokument/bygga-bo-och-miljo/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel och inte på bryggorna.",
+      "villkor": [
+        "Hundar är tillåtna på kommunens badplatser, men i koppel och inte på bryggorna.",
+        "Skyltar visar var hunden får bada.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -63,6 +78,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Du behöver polisens tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlsborgs ordningsföreskrifter (pdf)",
+          "url": "https://www.karlsborg.se/globalassets/documents/politiskt-beslutade-styrdokument/bygga-bo-och-miljo/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Karlsborg.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Örnsköldsvik.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Örnsköldsvik.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Allt utom lättöl är förbjudet där. Kartan finns i bilaga 1.",
+        "Förbudet gäller också vid Folkets park, Gnistan och några andra platser.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,10 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Örnsköldsvik.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Allt utom lättöl är förbjudet där. Kartan finns i bilaga 1.",
         "Förbudet gäller också vid Folkets park, Gnistan och några andra platser.",
         "Serveringar med tillstånd är undantagna."
@@ -35,6 +37,20 @@
       "kort": "Ja, men inte på gator, torg och i parker i tätorterna.",
       "villkor": [
         "Koppel gäller också på lekplatser, badplatser, idrottsplatser, begravningsplatser och motionsspår och i skidbackar."
+      ],
+      "kallor": [
+        {
+          "namn": "Örnsköldsviks ordningsföreskrifter (pdf)",
+          "url": "https://www.ornskoldsvik.se/download/18.23eda783196f62aaa2a6b039/1585816579526/Ordningsf%C3%B6reskrifter%20%C3%96rnsk%C3%B6ldsviks%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel.",
+      "villkor": [
+        "Koppel gäller också på lekplatser, badplatser, idrottsplatser, begravningsplatser och motionsspår och i skidbackar.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +80,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Örnsköldsviks ordningsföreskrifter (pdf)",
+          "url": "https://www.ornskoldsvik.se/download/18.23eda783196f62aaa2a6b039/1585816579526/Ordningsf%C3%B6reskrifter%20%C3%96rnsk%C3%B6ldsviks%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Örnsköldsvik.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

@@ -1,21 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Linköping.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Kommunens grillplatser finns i appen Naturkartan.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Linköpings regler och styrande dokument",
-          "url": "https://www.linkoping.se/kommun-och-politik/sa-styrs-linkopings-kommun/regler-och-styrande-dokument"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i innerstaden och på några andra platser.",
@@ -31,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Linköpings regler och styrande dokument",
+          "url": "https://www.linkoping.se/kommun-och-politik/sa-styrs-linkopings-kommun/regler-och-styrande-dokument"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
@@ -38,6 +38,20 @@
         "Koppel gäller på gator, torg, gång- och cykelbanor, badplatser, lekplatser och begravningsplatser.",
         "Koppel gäller också i Trädgårdsföreningen, Domkyrkoparken, Järnvägsparken, S:t Larsparken, Gamla Linköping och Valla, och på motionsspåren i Vidingsjö, Rydskogen och Olstorp.",
         "Tikar som löper ska vara kopplade."
+      ],
+      "kallor": [
+        {
+          "namn": "Linköpings regler och styrande dokument",
+          "url": "https://www.linkoping.se/kommun-och-politik/sa-styrs-linkopings-kommun/regler-och-styrande-dokument"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel.",
+      "villkor": [
+        "Koppel gäller på gator, torg, gång- och cykelbanor, badplatser, lekplatser och begravningsplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -68,6 +82,21 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Linköpings regler och styrande dokument",
+          "url": "https://www.linkoping.se/kommun-och-politik/sa-styrs-linkopings-kommun/regler-och-styrande-dokument"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Linköping.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Kommunens grillplatser finns i appen Naturkartan.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

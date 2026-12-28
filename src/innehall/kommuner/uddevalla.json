@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Uddevalla.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Uddevallas ordningsföreskrifter (pdf)",
-          "url": "https://www.uddevalla.se/download/18.39016c2919d8be93a8923d8/1776337969136/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Uddevalla%20kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrum och vid Torp köpcentrum.",
@@ -30,12 +16,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Uddevallas ordningsföreskrifter (pdf)",
+          "url": "https://www.uddevalla.se/download/18.39016c2919d8be93a8923d8/1776337969136/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Uddevalla%20kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja",
       "kort": "Ja, om du har kontroll över hunden.",
       "villkor": [
         "Kommunens ordningsföreskrifter har inga regler om hundar.",
         "I naturen ska hunden hållas så att den inte stör vilda djur 1 mars–20 augusti. Naturreservat kan ha koppeltvång."
+      ],
+      "kallor": [
+        {
+          "namn": "Uddevallas ordningsföreskrifter (pdf)",
+          "url": "https://www.uddevalla.se/download/18.39016c2919d8be93a8923d8/1776337969136/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Uddevalla%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Uddevalla.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -66,6 +80,20 @@
       "villkor": [
         "Länsstyrelsen upphävde kommunens campingförbud i april 2026.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Uddevallas ordningsföreskrifter (pdf)",
+          "url": "https://www.uddevalla.se/download/18.39016c2919d8be93a8923d8/1776337969136/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Uddevalla%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Uddevalla.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

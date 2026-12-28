@@ -1,11 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "nej",
-      "kort": "Nej, bara på kommunens grillplatser.",
+    "alkohol": {
+      "status": "ja",
+      "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
       "villkor": [
-        "Kommunen har iordningställda grillplatser, bland annat på Klockargårdsängen och vid badplatserna."
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -14,10 +14,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja",
       "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
       "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
         "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
@@ -33,6 +34,20 @@
       "villkor": [
         "Hundar får inte vara på lekplatser och badplatser. Fler platser med koppel står i bilaga A.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Ödeshögs ordningsföreskrifter",
+          "url": "https://www.odeshog.se/kommunochpolitik/kommunfakta/reglerochstyrandedokument/ordningsregler.4.2939d52f17dc1ece08065af4.html"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på lekplatser och badplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +79,19 @@
         "Camping är förbjuden på kommunens mark i tätorterna.",
         "Förbudet gäller också idrottsanläggningar, badplatser och begravningsplatser.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Ödeshögs ordningsföreskrifter",
+          "url": "https://www.odeshog.se/kommunochpolitik/kommunfakta/reglerochstyrandedokument/ordningsregler.4.2939d52f17dc1ece08065af4.html"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "nej",
+      "kort": "Nej, bara på kommunens grillplatser.",
+      "villkor": [
+        "Kommunen har iordningställda grillplatser, bland annat på Klockargårdsängen och vid badplatserna."
       ],
       "kallor": [
         {

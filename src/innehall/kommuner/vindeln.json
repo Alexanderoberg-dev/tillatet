@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vindeln.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på några platser i Vindeln.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin, starköl och folköl är förbjudet i Kommunalhusparken, Ökbäcksparken och vid buss- och järnvägsstationen.",
+        "Förbudet gäller också precis intill offentliga nöjestillställningar.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,10 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte på några platser i Vindeln.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Sprit, vin, starköl och folköl är förbjudet i Kommunalhusparken, Ökbäcksparken och vid buss- och järnvägsstationen.",
         "Förbudet gäller också precis intill offentliga nöjestillställningar.",
         "Serveringar med tillstånd är undantagna."
@@ -37,6 +39,20 @@
         "Koppel gäller på campingplatser, skidspår och motionsslingor, i parker och skidbackar och vid torghandel och evenemang.",
         "Hundar får inte vara på badplatser, begravningsplatser och i lekparker.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Vindelns ordningsföreskrifter (pdf)",
+          "url": "https://www.vindeln.se/download/18.5c1f318317a0e4516a21f94/1625033014445/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%202007.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på badplatser, begravningsplatser och i lekparker.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +81,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Du behöver kommunens godkännande."
+      ],
+      "kallor": [
+        {
+          "namn": "Vindelns ordningsföreskrifter (pdf)",
+          "url": "https://www.vindeln.se/download/18.5c1f318317a0e4516a21f94/1625033014445/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%202007.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vindeln.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

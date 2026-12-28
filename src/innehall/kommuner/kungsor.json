@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kungsör.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på vissa andra platser.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Förbudet gäller skolgårdar, idrottsplatser, badplatser och centrala parker och torg. Kartor finns i föreskrifternas bilagor.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrum och på vissa andra platser.",
       "villkor": [
-        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Förbudet gäller skolgårdar, idrottsplatser, badplatser och centrala parker och torg. Kartor finns i föreskrifternas bilagor.",
         "Serveringar med tillstånd är undantagna."
       ],
@@ -38,6 +39,20 @@
         "Hundar får inte vara på begravningsplatser, eller på badplatserna Skillingeudd, Botten och Ekudden 1 juni–31 augusti.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden.",
         "I naturen ska hunden hållas så att den inte stör vilda djur 1 mars–20 augusti. Naturreservat kan ha koppeltvång."
+      ],
+      "kallor": [
+        {
+          "namn": "Kungsörs ordningsföreskrifter (pdf)",
+          "url": "https://kungsor.se/download/18.380852ed19e4062c657868d/1779200823262/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på tre badplatser på sommaren.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser, eller på badplatserna Skillingeudd, Botten och Ekudden 1 juni–31 augusti.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -67,6 +82,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Kungsörs ordningsföreskrifter (pdf)",
+          "url": "https://kungsor.se/download/18.380852ed19e4062c657868d/1779200823262/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kungsör.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

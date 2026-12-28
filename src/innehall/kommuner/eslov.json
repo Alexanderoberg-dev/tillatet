@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Eslöv.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Eslöv.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin och starköl är förbjudet inom ett område som avgränsas av bland annat Smålandsvägen, Östergatan, Kvarngatan och Västerlånggatan. Kartan finns i bilaga 2.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,12 +15,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte i centrala Eslöv.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Sprit, vin och starköl är förbjudet inom ett område som avgränsas av bland annat Smålandsvägen, Östergatan, Kvarngatan och Västerlånggatan. Kartan finns i bilaga 2.",
-        "Serveringar med tillstånd är undantagna."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -36,6 +37,20 @@
         "Koppel gäller i centrala Eslöv, på Trollsjöområdet, Gröna torg, Sundelius park i Marieholm och Gamla torget i Löberöd.",
         "Koppel gäller också på lekplatser, idrottsplatser, motionsslingor och begravningsplatser, och kring kyrkor och skolor.",
         "Hundar får inte vara på badplatsen Sjöholmen 1 juni–30 augusti."
+      ],
+      "kallor": [
+        {
+          "namn": "Eslövs ordningsföreskrifter (pdf)",
+          "url": "https://www.eslov.se/wp-content/uploads/eslovs-kommuns-forfattningssamling.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på Sjöholmen på sommaren.",
+      "villkor": [
+        "Hundar får inte vara på badplatsen Sjöholmen 1 juni–30 augusti.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +79,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Eslövs ordningsföreskrifter (pdf)",
+          "url": "https://www.eslov.se/wp-content/uploads/eslovs-kommuns-forfattningssamling.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Eslöv.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

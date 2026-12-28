@@ -1,12 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Burlöv.",
+    "alkohol": {
+      "status": "ja",
+      "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -15,10 +14,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja",
       "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
       "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
         "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
@@ -35,6 +35,19 @@
         "Koppel gäller på kyrkogårdar, skolgårdar, motionsspår och i naturreservat, och i centrala Arlöv och Åkarp.",
         "Hundar får inte vara på lekplatser, vid plaskdammar eller på idrottsplatserna i Arlöv och Åkarp.",
         "På Tågarps hed är hundar förbjudna 15 mars–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Burlövs ordningsföreskrifter (pdf)",
+          "url": "https://burlov.se/download/18.3c57967e19873675f2269e4/1754383272671/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Burl%C3%B6vs%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Burlöv.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -64,6 +77,20 @@
       "villkor": [
         "Det gäller tält, husvagn, husbil och att sova utomhus.",
         "Undantag finns där marken är upplåten för camping."
+      ],
+      "kallor": [
+        {
+          "namn": "Burlövs ordningsföreskrifter (pdf)",
+          "url": "https://burlov.se/download/18.3c57967e19873675f2269e4/1754383272671/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Burl%C3%B6vs%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Burlöv.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

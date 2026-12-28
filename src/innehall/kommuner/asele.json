@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Åsele.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Förbudet gäller torg, parker, busstationen, badplatser, campingplatser, hembygdsområden, idrottsplatser och skolor, och nära evenemang.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte på vissa platser.",
       "villkor": [
-        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Förbudet gäller torg, parker, busstationen, badplatser, campingplatser, hembygdsområden, idrottsplatser och skolor, och nära evenemang.",
         "Serveringar med tillstånd är undantagna."
       ],
@@ -36,6 +37,19 @@
       "villkor": [
         "Koppel gäller också på motionsspår och i fritidsområden. 1 mars–20 augusti gäller koppel överallt.",
         "Hundar får inte vara på begravningsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Åseles ordningsföreskrifter (pdf)",
+          "url": "https://www.asele.se/media/3648/allmanna-lokala-ordningsforeskrifter-for-asele-kommun-200928.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Åsele.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -65,6 +79,20 @@
       "villkor": [
         "Vill du stanna längre måste du campa på en campingplats.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Åseles ordningsföreskrifter (pdf)",
+          "url": "https://www.asele.se/media/3648/allmanna-lokala-ordningsforeskrifter-for-asele-kommun-200928.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Åsele.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

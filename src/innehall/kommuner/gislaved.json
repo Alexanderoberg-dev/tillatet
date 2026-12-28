@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Gislaved.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Gislaveds ordningsföreskrifter (pdf)",
-          "url": "https://www.gislaved.se/download/18.1fecea2f197795d4aef6322/1750851333147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gislaveds%20kommun,%20antagna%20den%2016%20juni%202025.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom markerade områden.",
@@ -31,6 +17,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Gislaveds ordningsföreskrifter (pdf)",
+          "url": "https://www.gislaved.se/download/18.1fecea2f197795d4aef6322/1750851333147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gislaveds%20kommun,%20antagna%20den%2016%20juni%202025.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser och tider.",
@@ -38,6 +39,20 @@
         "Koppel gäller på lekplatser och badplatser och vid torghandel.",
         "I parker och planteringar gäller koppel 1 mars–31 augusti.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Gislaveds ordningsföreskrifter (pdf)",
+          "url": "https://www.gislaved.se/download/18.1fecea2f197795d4aef6322/1750851333147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gislaveds%20kommun,%20antagna%20den%2016%20juni%202025.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel.",
+      "villkor": [
+        "Koppel gäller på lekplatser och badplatser och vid torghandel.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +81,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Förbudet gäller också badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Gislaveds ordningsföreskrifter (pdf)",
+          "url": "https://www.gislaved.se/download/18.1fecea2f197795d4aef6322/1750851333147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gislaveds%20kommun,%20antagna%20den%2016%20juni%202025.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Gislaved.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

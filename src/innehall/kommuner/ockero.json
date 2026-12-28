@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Öckerö.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Öckerös ordningsföreskrifter (pdf)",
-          "url": "https://www.ockero.se/download/18.681c237a19f5a65b03663d24/1784879208591/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20%20LOF%20%20%C3%96cker%C3%B6%20kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom markerade områden.",
@@ -31,6 +17,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Öckerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ockero.se/download/18.681c237a19f5a65b03663d24/1784879208591/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20%20LOF%20%20%C3%96cker%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte i samhällena.",
@@ -38,6 +39,20 @@
         "Koppel gäller i tättbebyggda områden. Kartan finns i bilaga 4.",
         "Hundar får inte vara på badplatser från 1 maj till och med september, men du får passera med hunden i koppel.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Öckerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ockero.se/download/18.681c237a19f5a65b03663d24/1784879208591/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20%20LOF%20%20%C3%96cker%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte från 1 maj till och med september.",
+      "villkor": [
+        "Hundar får inte vara på badplatser från 1 maj till och med september, men du får passera med hunden i koppel.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +81,20 @@
       "kort": "Nej, bara på särskilt anordnade campingplatser.",
       "villkor": [
         "Du får inte övernatta i tält, fordon eller under bar himmel på offentlig plats."
+      ],
+      "kallor": [
+        {
+          "namn": "Öckerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ockero.se/download/18.681c237a19f5a65b03663d24/1784879208591/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20%20LOF%20%20%C3%96cker%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Öckerö.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

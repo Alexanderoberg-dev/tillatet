@@ -1,13 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Örebro.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom vissa områden.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Det finns grillplatser på flera badplatser och i bland annat Karlaparken.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 2,25 procent är förbjudna inom området på kartan i bilaga B och på de platser som räknas upp i bilaga A.",
+        "Gränsen är lägre än i många andra kommuner, så även folköl omfattas.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -16,12 +16,12 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom vissa områden.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Drycker över 2,25 procent är förbjudna inom området på kartan i bilaga B och på de platser som räknas upp i bilaga A.",
-        "Gränsen är lägre än i många andra kommuner, så även folköl omfattas.",
         "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
@@ -38,6 +38,20 @@
         "Där ska hunden vara kopplad.",
         "Hundar får inte vara på lekplatser eller badplatser som är offentlig plats.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Örebros ordningsföreskrifter (pdf)",
+          "url": "https://www.orebro.se/download/18.1d8f9a39155628f738416831/1725432645217/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%96rebro%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på lekplatser eller badplatser som är offentlig plats.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -68,6 +82,21 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Örebros ordningsföreskrifter (pdf)",
+          "url": "https://www.orebro.se/download/18.1d8f9a39155628f738416831/1725432645217/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%96rebro%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Örebro.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Det finns grillplatser på flera badplatser och i bland annat Karlaparken.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

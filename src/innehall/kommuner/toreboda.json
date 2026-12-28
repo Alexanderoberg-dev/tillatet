@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Töreboda.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Törebodas ordningsföreskrifter (pdf)",
-          "url": "https://toreboda.se/download/18.43146b941900febd2097d4e/1719495062147/Lokala%20ordningsf%C3%B6reskrifter%20T%C3%B6reboda%20kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom markerade områden.",
@@ -31,12 +17,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Törebodas ordningsföreskrifter (pdf)",
+          "url": "https://toreboda.se/download/18.43146b941900febd2097d4e/1719495062147/Lokala%20ordningsf%C3%B6reskrifter%20T%C3%B6reboda%20kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte i Töreboda, Moholm och Älgarås.",
       "villkor": [
         "Hundar får inte vara på begravningsplatser eller på Hedvigabadet, Korssjön, Sågebacken och Åsen.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Törebodas ordningsföreskrifter (pdf)",
+          "url": "https://toreboda.se/download/18.43146b941900febd2097d4e/1719495062147/Lokala%20ordningsf%C3%B6reskrifter%20T%C3%B6reboda%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på fyra av badplatserna.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser eller på Hedvigabadet, Korssjön, Sågebacken och Åsen.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -67,6 +82,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Törebodas ordningsföreskrifter (pdf)",
+          "url": "https://toreboda.se/download/18.43146b941900febd2097d4e/1719495062147/Lokala%20ordningsf%C3%B6reskrifter%20T%C3%B6reboda%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Töreboda.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

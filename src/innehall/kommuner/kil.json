@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kil.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Kils ordningsföreskrifter (pdf)",
-          "url": "https://kil.se/download/18.28161b9e18f38463483107ec/1715347596824/lokala_ordningsforeskrifter_kil_forf_627.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Kil.",
@@ -30,12 +16,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Kils ordningsföreskrifter (pdf)",
+          "url": "https://kil.se/download/18.28161b9e18f38463483107ec/1715347596824/lokala_ordningsforeskrifter_kil_forf_627.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på gator, torg och i parker.",
       "villkor": [
         "Koppel gäller också på markerade spår och leder på Frykstahöjden.",
         "På badplatserna Fryksta, Hagudden och Klacksjön gäller koppel i maj–augusti, och då får hundar inte bada där."
+      ],
+      "kallor": [
+        {
+          "namn": "Kils ordningsföreskrifter (pdf)",
+          "url": "https://kil.se/download/18.28161b9e18f38463483107ec/1715347596824/lokala_ordningsforeskrifter_kil_forf_627.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men på tre badplatser gäller koppel och badförbud på sommaren.",
+      "villkor": [
+        "På badplatserna Fryksta, Hagudden och Klacksjön gäller koppel i maj–augusti, och då får hundar inte bada där.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +80,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Kils ordningsföreskrifter (pdf)",
+          "url": "https://kil.se/download/18.28161b9e18f38463483107ec/1715347596824/lokala_ordningsforeskrifter_kil_forf_627.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kil.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

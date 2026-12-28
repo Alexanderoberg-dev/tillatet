@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Surahammar.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i markerade områden.",
       "villkor": [
-        "På badplatserna får du inte grilla klockan 10–16 under tiden 1 juni–31 augusti.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Förbudet gäller också Campingbadet, Bratthedens badplats, Virsbobadet och Seglingsberg. Kartor finns i föreskrifternas bilagor.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i markerade områden.",
       "villkor": [
-        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Förbudet gäller också Campingbadet, Bratthedens badplats, Virsbobadet och Seglingsberg. Kartor finns i föreskrifternas bilagor.",
         "Serveringar med tillstånd är undantagna."
       ],
@@ -36,6 +37,20 @@
       "villkor": [
         "Koppel gäller också på motionsspår.",
         "Hundar får inte vara på lekplatser och badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Surahammars ordningsföreskrifter (pdf)",
+          "url": "https://surahammar.se/download/18.7353d1b51757f917addd08d0/1606774230359/Ordningsf%C3%B6reskrifter%20final%20inkl.bilagor.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på lekplatser och badplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -62,6 +77,20 @@
       "status": "nej",
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [],
+      "kallor": [
+        {
+          "namn": "Surahammars ordningsföreskrifter (pdf)",
+          "url": "https://surahammar.se/download/18.7353d1b51757f917addd08d0/1606774230359/Ordningsf%C3%B6reskrifter%20final%20inkl.bilagor.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Surahammar.",
+      "villkor": [
+        "På badplatserna får du inte grilla klockan 10–16 under tiden 1 juni–31 augusti.",
+        "Fråga kommunen om du vill vara säker."
+      ],
       "kallor": [
         {
           "namn": "Surahammars ordningsföreskrifter (pdf)",

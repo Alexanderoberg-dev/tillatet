@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sigtuna.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Sigtunas ordningsföreskrifter",
-          "url": "https://lagen.se/myndigheter/foreskrifter/01fs/2012-46"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i markerade områden i Märsta och Sigtuna.",
@@ -30,12 +16,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Sigtunas ordningsföreskrifter",
+          "url": "https://lagen.se/myndigheter/foreskrifter/01fs/2012-46"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
       "villkor": [
         "Koppel gäller på torg, bollplaner, idrottsplatser och begravningsplatser och i parker. Hundrastplatser är undantagna.",
         "Hundar får inte vara på lekplatser, skolgårdar och förskolegårdar, eller på badplatser i maj–september."
+      ],
+      "kallor": [
+        {
+          "namn": "Sigtunas ordningsföreskrifter",
+          "url": "https://lagen.se/myndigheter/foreskrifter/01fs/2012-46"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i maj–september.",
+      "villkor": [
+        "Hundar får inte vara på lekplatser, skolgårdar och förskolegårdar, eller på badplatser i maj–september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -68,6 +83,20 @@
       "status": "nej",
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [],
+      "kallor": [
+        {
+          "namn": "Sigtunas ordningsföreskrifter",
+          "url": "https://lagen.se/myndigheter/foreskrifter/01fs/2012-46"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sigtuna.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
       "kallor": [
         {
           "namn": "Sigtunas ordningsföreskrifter",

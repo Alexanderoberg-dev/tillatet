@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Fagersta.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Fagerstas ordningsföreskrifter (pdf)",
-          "url": "https://fagersta.se/download/18.7f0158e4176840aa3311b7dd/1608706077941/Ordningsf%C3%B6reskrifter.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Fagersta och Västanfors.",
@@ -29,11 +15,38 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Fagersta och Västanfors.",
+      "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Fagerstas ordningsföreskrifter (pdf)",
+          "url": "https://fagersta.se/download/18.7f0158e4176840aa3311b7dd/1608706077941/Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Koppel gäller på all offentlig plats."
+      ],
+      "kallor": [
+        {
+          "namn": "Fagerstas ordningsföreskrifter (pdf)",
+          "url": "https://fagersta.se/download/18.7f0158e4176840aa3311b7dd/1608706077941/Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Fagersta.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -62,6 +75,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Fagerstas ordningsföreskrifter (pdf)",
+          "url": "https://fagersta.se/download/18.7f0158e4176840aa3311b7dd/1608706077941/Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Fagersta.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

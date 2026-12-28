@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Åmål.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Åmål.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Alkohol är förbjudet inom Lunnegatan, Kyrkogatan, Hjeltegatan, Nybrogatan och Bergslagsgatan, vid gamla kyrkan och i parken norr om Åmålsåns utlopp. Kartan finns i bilaga 1.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,12 +15,12 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte i centrala Åmål.",
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Åmål även gäller folköl.",
       "villkor": [
-        "Alkohol är förbjudet inom Lunnegatan, Kyrkogatan, Hjeltegatan, Nybrogatan och Bergslagsgatan, vid gamla kyrkan och i parken norr om Åmålsåns utlopp. Kartan finns i bilaga 1.",
-        "Serveringar med tillstånd är undantagna."
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {
@@ -36,6 +36,21 @@
         "Koppel gäller i centrala Åmål, parker, på begravningsplatser, campingplatser, idrottsplatser, motionsspår, lekplatser och badplatser och vid torghandel.",
         "Hundar får inte bada på kommunens badplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Åmåls ordningsföreskrifter (pdf)",
+          "url": "https://amal.se/download/18.f11e32b18b848c78592172b/1699261547500/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel, och hunden får inte bada.",
+      "villkor": [
+        "Koppel gäller i centrala Åmål, parker, på begravningsplatser, campingplatser, idrottsplatser, motionsspår, lekplatser och badplatser och vid torghandel.",
+        "Hundar får inte bada på kommunens badplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +80,20 @@
       "villkor": [
         "Camping är förbjuden på allmänna parkeringar, i parker och på kommunens badplatser.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Åmåls ordningsföreskrifter (pdf)",
+          "url": "https://amal.se/download/18.f11e32b18b848c78592172b/1699261547500/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Åmål.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

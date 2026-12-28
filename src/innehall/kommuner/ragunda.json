@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ragunda.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Stugun, Bispgården och Hammarstrand.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Kartan finns i bilagan.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Stugun, Bispgården och Hammarstrand.",
       "villkor": [
-        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Kartan finns i bilagan.",
         "Serveringar med tillstånd är undantagna."
       ],
@@ -36,6 +37,19 @@
       "villkor": [
         "Koppel gäller i parker och planteringar.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Ragundas ordningsföreskrifter (pdf)",
+          "url": "https://www.ragunda.se/download/18.1d2806cb1877920d953c621/1681738964556/Lokala%20ordningsfo%CC%88reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Ragunda.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -66,6 +80,20 @@
       "villkor": [
         "Camping är förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Ragundas ordningsföreskrifter (pdf)",
+          "url": "https://www.ragunda.se/download/18.1d2806cb1877920d953c621/1681738964556/Lokala%20ordningsfo%CC%88reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ragunda.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

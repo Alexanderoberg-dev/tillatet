@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Borlänge.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Borlänges ordningsföreskrifter (pdf)",
-          "url": "https://www.borlange.se/download/18.20aacbc18f164239df2a270/1715598839714/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20inom%20Borl%C3%A4nge%20kommun%202024-04-23.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i parker och på vissa andra platser.",
@@ -30,12 +16,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Borlänges ordningsföreskrifter (pdf)",
+          "url": "https://www.borlange.se/download/18.20aacbc18f164239df2a270/1715598839714/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20inom%20Borl%C3%A4nge%20kommun%202024-04-23.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats i tätorterna.",
       "villkor": [
         "Koppel gäller också på lekplatser, skolgårdar och motionsspår och i bostadsområden.",
         "Kommunens hundrastplatser är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Borlänges ordningsföreskrifter (pdf)",
+          "url": "https://www.borlange.se/download/18.20aacbc18f164239df2a270/1715598839714/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20inom%20Borl%C3%A4nge%20kommun%202024-04-23.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Borlänge.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -66,6 +80,20 @@
       "villkor": [
         "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Borlänges ordningsföreskrifter (pdf)",
+          "url": "https://www.borlange.se/download/18.20aacbc18f164239df2a270/1715598839714/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20inom%20Borl%C3%A4nge%20kommun%202024-04-23.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Borlänge.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

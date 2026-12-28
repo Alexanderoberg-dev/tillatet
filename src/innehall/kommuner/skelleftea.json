@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Skellefteå.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Skellefteå och vid Byske camping.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin och starköl är förbjudet där.",
+        "Området i centrum ligger mellan järnvägen och älven. Kartor finns i bilagorna.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,13 +16,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte i centrala Skellefteå och vid Byske camping.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Sprit, vin och starköl är förbjudet där.",
-        "Området i centrum ligger mellan järnvägen och älven. Kartor finns i bilagorna.",
-        "Serveringar med tillstånd är undantagna."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -38,6 +39,20 @@
         "I parker gäller koppel 1 maj–15 september.",
         "Hundar får inte vara på badplatser och lekplatser på sommaren, eller i skidspår.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Skellefteås ordningsföreskrifter (pdf)",
+          "url": "https://skelleftea.se/download/18.3b29fb261791cde3ba022e/1619695361752/Ordningsforeskrifter%20for%20skellefte%C3%A5%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på sommaren.",
+      "villkor": [
+        "Hundar får inte vara på badplatser och lekplatser på sommaren, eller i skidspår.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -67,6 +82,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Skellefteås ordningsföreskrifter (pdf)",
+          "url": "https://skelleftea.se/download/18.3b29fb261791cde3ba022e/1619695361752/Ordningsforeskrifter%20for%20skellefte%C3%A5%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Skellefteå.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

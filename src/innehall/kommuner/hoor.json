@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Höör.",
+    "alkohol": {
+      "status": "ja",
+      "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Vid evenemang kan arrangören ha egna regler.",
+        "Lustgas i berusningssyfte är däremot förbjudet i delar av centrala Höör."
       ],
       "kallor": [
         {
@@ -15,12 +15,12 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja",
       "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
       "villkor": [
-        "Vid evenemang kan arrangören ha egna regler.",
-        "Lustgas i berusningssyfte är däremot förbjudet i delar av centrala Höör."
+        "Folköl är öl på högst 3,5 procent.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -36,6 +36,20 @@
         "Koppel gäller i delar av centrala Höör, på kyrkogårdar, lekplatser, utegym och flera idrottsplatser, och på Vaxsjöslingan, Kvarnbäcksslingan och elljusspåret på Jeppavallen.",
         "Hundar får inte vara på badplatserna i Sätofta, Gamla Bo, Vaxsjön, östra Dagstorpssjön och Tjörnarp 1 juni–30 september.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Höörs kommun om fyrverkerier, med länk till ordningsföreskrifterna",
+          "url": "https://www.hoor.se/bygga-bo-miljo/brandskydd-sotning/fyrverkerier/"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på fem badplatser på sommaren.",
+      "villkor": [
+        "Hundar får inte vara på badplatserna i Sätofta, Gamla Bo, Vaxsjön, östra Dagstorpssjön och Tjörnarp 1 juni–30 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -62,6 +76,20 @@
       "status": "nej",
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [],
+      "kallor": [
+        {
+          "namn": "Höörs kommun om fyrverkerier, med länk till ordningsföreskrifterna",
+          "url": "https://www.hoor.se/bygga-bo-miljo/brandskydd-sotning/fyrverkerier/"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Höör.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
       "kallor": [
         {
           "namn": "Höörs kommun om fyrverkerier, med länk till ordningsföreskrifterna",

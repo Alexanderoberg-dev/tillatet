@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Grästorp.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Grästorps ordningsföreskrifter (pdf)",
-          "url": "https://www.grastorp.se/download/18.57470ea21924bad42df4325/1728299252754/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gr%C3%A4storps%20kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte på vissa platser.",
@@ -30,12 +16,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Grästorps ordningsföreskrifter (pdf)",
+          "url": "https://www.grastorp.se/download/18.57470ea21924bad42df4325/1728299252754/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gr%C3%A4storps%20kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
       "villkor": [
         "Koppel gäller på motionsspåret Skubbet, begravningsplatser, Forshallspromenaden och gång- och cykelvägen till Tengene kyrkogård.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Grästorps ordningsföreskrifter (pdf)",
+          "url": "https://www.grastorp.se/download/18.57470ea21924bad42df4325/1728299252754/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gr%C3%A4storps%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Grästorp.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -64,6 +78,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Du får bara campa på anordnade campingplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Grästorps ordningsföreskrifter (pdf)",
+          "url": "https://www.grastorp.se/download/18.57470ea21924bad42df4325/1728299252754/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Gr%C3%A4storps%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Grästorp.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

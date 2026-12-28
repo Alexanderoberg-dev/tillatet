@@ -1,11 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
+    "alkohol": {
       "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Gagnef.",
+      "kort": "Vi vet inte vad som gäller i Gagnef just nu.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Kommunen beslutade om alkoholförbud på vissa platser 2023, men länsstyrelsen upphävde regeln.",
         "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
@@ -15,9 +15,9 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "oklart",
-      "kort": "Vi vet inte vad som gäller i Gagnef just nu.",
+      "kort": "Vi vet inte om folköl är förbjudet någonstans i Gagnef.",
       "villkor": [
         "Kommunen beslutade om alkoholförbud på vissa platser 2023, men länsstyrelsen upphävde regeln.",
         "Fråga kommunen om du vill vara säker."
@@ -35,6 +35,19 @@
       "villkor": [
         "Kommunen beslutade om koppeltvång på offentlig plats i tätorterna 2023, men länsstyrelsen upphävde regeln.",
         "Du måste alltid ha kontroll över hunden."
+      ],
+      "kallor": [
+        {
+          "namn": "Gagnefs ordningsföreskrifter (pdf)",
+          "url": "https://gagnef.se/wp-content/uploads/2023/06/Antagen-KF-230619-%C2%A7-79-Allmanna-lokala-ordningsforeskrifter-for-Gagnefs-kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Gagnef.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -64,6 +77,20 @@
       "kort": "Vi har inte kunnat läsa ut kommunens regel om camping.",
       "villkor": [
         "Kolla föreskrifterna eller fråga kommunen."
+      ],
+      "kallor": [
+        {
+          "namn": "Gagnefs ordningsföreskrifter (pdf)",
+          "url": "https://gagnef.se/wp-content/uploads/2023/06/Antagen-KF-230619-%C2%A7-79-Allmanna-lokala-ordningsforeskrifter-for-Gagnefs-kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Gagnef.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

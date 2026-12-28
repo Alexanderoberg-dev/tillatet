@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Årjäng.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Årjängs ordningsföreskrifter (pdf)",
-          "url": "https://www.arjang.se/download/18.6613d0a517c11a2aa1111a35/1632831104742/Lokala%20ordningsf%C3%B6rskrifter%20f%C3%B6r%20%C3%85rj%C3%A4ngs%20kommun_antagen.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Årjäng och Töcksfors.",
@@ -31,11 +17,39 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Årjängs ordningsföreskrifter (pdf)",
+          "url": "https://www.arjang.se/download/18.6613d0a517c11a2aa1111a35/1632831104742/Lokala%20ordningsf%C3%B6rskrifter%20f%C3%B6r%20%C3%85rj%C3%A4ngs%20kommun_antagen.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på gator, torg och i parker.",
       "villkor": [
         "Koppel gäller också på allmänna vägar och gång- och cykelvägar."
+      ],
+      "kallor": [
+        {
+          "namn": "Årjängs ordningsföreskrifter (pdf)",
+          "url": "https://www.arjang.se/download/18.6613d0a517c11a2aa1111a35/1632831104742/Lokala%20ordningsf%C3%B6rskrifter%20f%C3%B6r%20%C3%85rj%C3%A4ngs%20kommun_antagen.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Årjäng.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -65,6 +79,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Årjängs ordningsföreskrifter (pdf)",
+          "url": "https://www.arjang.se/download/18.6613d0a517c11a2aa1111a35/1632831104742/Lokala%20ordningsf%C3%B6rskrifter%20f%C3%B6r%20%C3%85rj%C3%A4ngs%20kommun_antagen.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Årjäng.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i Landskronas parker.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Landskrona.",
       "villkor": [
-        "Ordningsföreskrifterna hänvisar bara till stadens regler om eldningsförbud.",
-        "Fråga staden om du vill vara säker."
+        "Förbudet gäller inom ett område kring Borgmästargatan, Eriksgatan, Storgatan, Drottninggatan, Järnvägsgatan och Östergatan. Kartan finns i bilaga 4.",
+        "Alkohol är också förbjudet på skolgårdar, förskolegårdar, lekplatser och kyrkogårdar."
       ],
       "kallor": [
         {
@@ -15,12 +15,12 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte i centrala Landskrona.",
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Landskrona även gäller folköl.",
       "villkor": [
-        "Förbudet gäller inom ett område kring Borgmästargatan, Eriksgatan, Storgatan, Drottninggatan, Järnvägsgatan och Östergatan. Kartan finns i bilaga 4.",
-        "Alkohol är också förbjudet på skolgårdar, förskolegårdar, lekplatser och kyrkogårdar."
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {
@@ -36,6 +36,20 @@
         "Koppel gäller på begravningsplatser och i 14 parker och områden, bland annat Slottsparken, Stadsparken, Teaterparken och Citadellet.",
         "Hundar får inte vara på skolgårdar, lekplatser eller idrottsanläggningar.",
         "Hundar får inte vara på badplatser 1 maj–30 september, utom på hundbaden."
+      ],
+      "kallor": [
+        {
+          "namn": "Landskronas ordningsföreskrifter (pdf)",
+          "url": "https://cms.landskrona.se/wp-content/uploads/2024/04/lokala-ordningsforeskrifter-regler_kf_2023-11-27.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–30 september.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 1 maj–30 september, utom på hundbaden.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +78,20 @@
       "villkor": [
         "Inom detaljplanelagt område är camping förbjuden på badplatser, torg, kyrkogårdar, idrottsanläggningar och i parker.",
         "Staden hänvisar till Borstahusen, Vens camping, Glumslövs camping och ställplatsen i Lundåkrahamnen."
+      ],
+      "kallor": [
+        {
+          "namn": "Landskronas ordningsföreskrifter (pdf)",
+          "url": "https://cms.landskrona.se/wp-content/uploads/2024/04/lokala-ordningsforeskrifter-regler_kf_2023-11-27.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i Landskronas parker.",
+      "villkor": [
+        "Ordningsföreskrifterna hänvisar bara till stadens regler om eldningsförbud.",
+        "Fråga staden om du vill vara säker."
       ],
       "kallor": [
         {

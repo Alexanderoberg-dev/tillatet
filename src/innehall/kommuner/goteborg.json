@@ -1,29 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "ja-men",
-      "kort": "Ja, men underlaget får inte skadas.",
-      "villkor": [
-        "Du får grilla även utanför de fasta grillplatserna. Staden rekommenderar en portabel grill.",
-        "Grilla på grus eller sand, inte på gräs, mossa eller berghällar.",
-        "I Slottsskogen får du bara ha öppen eld på de fasta grillplatserna. Naturreservat har egna regler."
-      ],
-      "kallor": [
-        {
-          "namn": "Göteborgs Stad om grillplatser",
-          "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/parker-och-lekplatser/parker-och-planteringar/grillplatser"
-        },
-        {
-          "namn": "Göteborgs Stad om Slottsskogen",
-          "url": "https://goteborg.se/wps/portal?uri=gbglnk:20251121162431942"
-        },
-        {
-          "namn": "Göteborgs ordningsföreskrifter (pdf)",
-          "url": "https://www5.goteborg.se/prod/Stadsledningskontoret/LIS/Verksamhetshandbok/Forfattn.nsf/vyHandBok/94053E04792CC8EBC125828200346E1E/$File/C12574360024D6C7WEBVDTC22F.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom vissa områden.",
@@ -31,6 +8,21 @@
         "Drycker över 3,5 procent är förbjudna inom de områden som är markerade på kartorna i föreskrifterna, bland annat i City och på flera torg.",
         "Förbudet gäller också på och intill lekplatser och kyrkogårdar, och på skolgårdar och förskolegårdar.",
         "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Göteborgs ordningsföreskrifter (pdf)",
+          "url": "https://www5.goteborg.se/prod/Stadsledningskontoret/LIS/Verksamhetshandbok/Forfattn.nsf/vyHandBok/94053E04792CC8EBC125828200346E1E/$File/C12574360024D6C7WEBVDTC22F.pdf"
+        }
+      ]
+    },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -47,6 +39,25 @@
         "Koppel gäller också på badplatser och kyrkogårdar, vid torghandel och intill skolor, förskolor och lekplatser.",
         "Hundar får inte vara på lekplatser eller bollplaner, eller i Trädgårdsföreningen.",
         "Askimsbadet, Fiskebäcksbadet, Hovåsbadet, Näsetbadet, Lillebybadet, Sillviksbadet och Härlanda tjärn har hundförbud 1 maj–15 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Göteborgs Stad om regler för hundägare",
+          "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/parker-och-lekplatser/for-dig-som-ar-hundagare/regler-for-hundagare"
+        },
+        {
+          "namn": "Göteborgs ordningsföreskrifter (pdf)",
+          "url": "https://www5.goteborg.se/prod/Stadsledningskontoret/LIS/Verksamhetshandbok/Forfattn.nsf/vyHandBok/94053E04792CC8EBC125828200346E1E/$File/C12574360024D6C7WEBVDTC22F.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på sju av baden på sommaren.",
+      "villkor": [
+        "Koppel gäller också på badplatser och kyrkogårdar, vid torghandel och intill skolor, förskolor och lekplatser.",
+        "Askimsbadet, Fiskebäcksbadet, Hovåsbadet, Näsetbadet, Lillebybadet, Sillviksbadet och Härlanda tjärn har hundförbud 1 maj–15 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -90,6 +101,29 @@
         {
           "namn": "Göteborgs Stad om överklagandet (pdf)",
           "url": "https://www4.goteborg.se/prod/intraservice/namndhandlingar/samrumportal.nsf/1B534A1D6A165D30C1258C5E003E4314/$File/14_20250409.pdf"
+        },
+        {
+          "namn": "Göteborgs ordningsföreskrifter (pdf)",
+          "url": "https://www5.goteborg.se/prod/Stadsledningskontoret/LIS/Verksamhetshandbok/Forfattn.nsf/vyHandBok/94053E04792CC8EBC125828200346E1E/$File/C12574360024D6C7WEBVDTC22F.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, men underlaget får inte skadas.",
+      "villkor": [
+        "Du får grilla även utanför de fasta grillplatserna. Staden rekommenderar en portabel grill.",
+        "Grilla på grus eller sand, inte på gräs, mossa eller berghällar.",
+        "I Slottsskogen får du bara ha öppen eld på de fasta grillplatserna. Naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Göteborgs Stad om grillplatser",
+          "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/parker-och-lekplatser/parker-och-planteringar/grillplatser"
+        },
+        {
+          "namn": "Göteborgs Stad om Slottsskogen",
+          "url": "https://goteborg.se/wps/portal?uri=gbglnk:20251121162431942"
         },
         {
           "namn": "Göteborgs ordningsföreskrifter (pdf)",

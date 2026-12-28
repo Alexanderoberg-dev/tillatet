@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sjöbo.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på många platser i Sjöbo tätort.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 3,5 procent är förbjudna bland annat vid trafikterminalen, på Gamla torget och Nya Torg, i Aktivitetsparken och Malenas park, och vid flera affärer.",
+        "Hela listan finns i 12 § och kartan i bilaga 1."
       ],
       "kallor": [
         {
@@ -15,12 +15,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte på många platser i Sjöbo tätort.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Drycker över 3,5 procent är förbjudna bland annat vid trafikterminalen, på Gamla torget och Nya Torg, i Aktivitetsparken och Malenas park, och vid flera affärer.",
-        "Hela listan finns i 12 § och kartan i bilaga 1."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -36,6 +37,21 @@
         "Koppel gäller i centrala Sjöbo, vid Möllers mosse, på Orebackens camping och Sövdesjöns badplats.",
         "Koppel gäller också på vissa platser i Vollsjö, Lövestad, Blentarp och Bjärsjölagård.",
         "Hundar får inte vara på en del av Sövdesjöns badplats 1 maj–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Sjöbos ordningsföreskrifter (pdf)",
+          "url": "https://www.sjobo.se/download/18.465cb0361a29926bc872bcb/1797936353491/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sj%C3%B6bo%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på en del av Sövdesjöns badplats på sommaren.",
+      "villkor": [
+        "Koppel gäller i centrala Sjöbo, vid Möllers mosse, på Orebackens camping och Sövdesjöns badplats.",
+        "Hundar får inte vara på en del av Sövdesjöns badplats 1 maj–30 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -68,6 +84,20 @@
       "kort": "Ja, men inte i Sjöbo centrum eller på marknadsplatsen.",
       "villkor": [
         "Förbudet gäller också grönområdena runt omkring, utom där kommunen har tillåtit camping. Kartan finns i bilaga 3."
+      ],
+      "kallor": [
+        {
+          "namn": "Sjöbos ordningsföreskrifter (pdf)",
+          "url": "https://www.sjobo.se/download/18.465cb0361a29926bc872bcb/1797936353491/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sj%C3%B6bo%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sjöbo.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

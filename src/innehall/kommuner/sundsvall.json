@@ -1,30 +1,27 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "ja-men",
-      "kort": "Ja, om det inte finns någon brandrisk.",
-      "villkor": [
-        "Allemansrätten gäller. Använd i första hand kommunens grillplatser.",
-        "Elda aldrig på klippor, och släck noga."
-      ],
-      "kallor": [
-        {
-          "namn": "Sundsvalls kommun om eldning utomhus",
-          "url": "https://sundsvall.se/kommun/bygga-bo-och-miljo/brandskydd-sotning-eldning/regler-for-eldning-utomhus"
-        },
-        {
-          "namn": "Sundsvalls ordningsföreskrifter (pdf)",
-          "url": "https://sundsvall.se/download/18.61eaa87819e48c74f5628983/1779445832230/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sundsvalls%20kommun%202023-12-18%20rev%202025-10-27.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrum och i några stadsdelar.",
       "villkor": [
         "Drycker över 3,5 procent är förbjudna i centrala Sundsvall, Nacksta och centrum i Skönsberg, Kvissleby, Matfors och Vi på Alnö. Kartor finns i bilaga 3.",
         "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Sundsvalls ordningsföreskrifter (pdf)",
+          "url": "https://sundsvall.se/download/18.61eaa87819e48c74f5628983/1779445832230/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sundsvalls%20kommun%202023-12-18%20rev%202025-10-27.pdf"
+        }
+      ]
+    },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -40,6 +37,21 @@
         "Koppel gäller i centrala Sundsvall, Nacksta, Skönsberg, Kvissleby, Matfors och Vi på Alnö, och på begravningsplatser, campingplatser och elljusspår.",
         "På 21 badplatser är hundar förbjudna, bland annat Fläsian och Bergafjärden. Listan finns i bilaga 2A.",
         "På sex badplatser finns ett skyltat område för hundar."
+      ],
+      "kallor": [
+        {
+          "namn": "Sundsvalls ordningsföreskrifter (pdf)",
+          "url": "https://sundsvall.se/download/18.61eaa87819e48c74f5628983/1779445832230/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sundsvalls%20kommun%202023-12-18%20rev%202025-10-27.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på 21 av badplatserna.",
+      "villkor": [
+        "På 21 badplatser är hundar förbjudna, bland annat Fläsian och Bergafjärden.",
+        "På sex badplatser finns ett skyltat område för hundar.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -70,6 +82,24 @@
         "Förbudet gäller också badplatser, idrottsplatser och kommunens friluftsområden."
       ],
       "kallor": [
+        {
+          "namn": "Sundsvalls ordningsföreskrifter (pdf)",
+          "url": "https://sundsvall.se/download/18.61eaa87819e48c74f5628983/1779445832230/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sundsvalls%20kommun%202023-12-18%20rev%202025-10-27.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, om det inte finns någon brandrisk.",
+      "villkor": [
+        "Allemansrätten gäller. Använd i första hand kommunens grillplatser.",
+        "Elda aldrig på klippor, och släck noga."
+      ],
+      "kallor": [
+        {
+          "namn": "Sundsvalls kommun om eldning utomhus",
+          "url": "https://sundsvall.se/kommun/bygga-bo-och-miljo/brandskydd-sotning-eldning/regler-for-eldning-utomhus"
+        },
         {
           "namn": "Sundsvalls ordningsföreskrifter (pdf)",
           "url": "https://sundsvall.se/download/18.61eaa87819e48c74f5628983/1779445832230/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sundsvalls%20kommun%202023-12-18%20rev%202025-10-27.pdf"

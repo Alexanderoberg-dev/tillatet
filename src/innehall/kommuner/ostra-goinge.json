@@ -1,12 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon regel för egen grill i Östra Göinges parker.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom ett markerat område i Broby.",
       "villkor": [
-        "Vid sjön Immeln gäller särskilda regler 1 april–30 september. Där får du bara grilla på iordningställda platser eller på en egen grill med ben, och engångsgrill är förbjudet.",
-        "Fråga kommunen om du vill vara säker."
+        "Området visas på kartan i bilaga 1. Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +14,12 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte inom ett markerat område i Broby.",
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Östra Göinge även gäller folköl.",
       "villkor": [
-        "Området visas på kartan i bilaga 1. Serveringar med tillstånd är undantagna."
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {
@@ -35,6 +35,20 @@
         "Koppel gäller 1 mars–30 september i parker och planteringar.",
         "Koppel gäller året runt på idrottsplatser och utmärkta motionsslingor.",
         "Hundar får inte vara på badplatser 1 maj–31 augusti, och aldrig på lekplatser och begravningsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Östra Göinges styrdokument (sök på ordningsföreskrifter)",
+          "url": "https://www.ostragoinge.se/kommun-och-politik/politik-och-demokrati/styrande-dokument-och-kommunala-forfattningar"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–31 augusti.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 1 maj–31 augusti, och aldrig på lekplatser och begravningsplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +80,20 @@
       "status": "nej",
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [],
+      "kallor": [
+        {
+          "namn": "Östra Göinges styrdokument (sök på ordningsföreskrifter)",
+          "url": "https://www.ostragoinge.se/kommun-och-politik/politik-och-demokrati/styrande-dokument-och-kommunala-forfattningar"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon regel för egen grill i Östra Göinges parker.",
+      "villkor": [
+        "Vid sjön Immeln gäller särskilda regler 1 april–30 september. Där får du bara grilla på iordningställda platser eller på en egen grill med ben, och engångsgrill är förbjudet.",
+        "Fråga kommunen om du vill vara säker."
+      ],
       "kallor": [
         {
           "namn": "Östra Göinges styrdokument (sök på ordningsföreskrifter)",

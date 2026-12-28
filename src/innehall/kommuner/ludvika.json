@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ludvika.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Ludvikas ordningsföreskrifter (pdf)",
-          "url": "https://dokumentwebb.ludvika.se/api/download/0b17284e-ccb1-4092-bdea-36bae830749b/8c47f05e-d418-40f9-a31a-e99cf80aee22"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Ludvika och på några andra platser.",
@@ -30,12 +16,42 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Ludvikas ordningsföreskrifter (pdf)",
+          "url": "https://dokumentwebb.ludvika.se/api/download/0b17284e-ccb1-4092-bdea-36bae830749b/8c47f05e-d418-40f9-a31a-e99cf80aee22"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats i tätorterna.",
       "villkor": [
         "Koppel gäller också på lekplatser, skolgårdar, motionsspår och badplatser och i bostadsområden.",
         "Hundar får inte vara på badplatserna i bilaga 5. Badplatser med hundområde står i bilaga 6."
+      ],
+      "kallor": [
+        {
+          "namn": "Ludvikas ordningsföreskrifter (pdf)",
+          "url": "https://dokumentwebb.ludvika.se/api/download/0b17284e-ccb1-4092-bdea-36bae830749b/8c47f05e-d418-40f9-a31a-e99cf80aee22"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa badplatser.",
+      "villkor": [
+        "Koppel gäller också på lekplatser, skolgårdar, motionsspår och badplatser och i bostadsområden.",
+        "Hundar får inte vara på badplatserna i bilaga 5.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +82,20 @@
         "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
         "Camping är också förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Ludvikas ordningsföreskrifter (pdf)",
+          "url": "https://dokumentwebb.ludvika.se/api/download/0b17284e-ccb1-4092-bdea-36bae830749b/8c47f05e-d418-40f9-a31a-e99cf80aee22"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ludvika.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

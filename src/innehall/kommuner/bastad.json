@@ -1,12 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "På badplatser får du bara grilla på fasta grillplatser. För parker har vi inte hittat någon regel.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i delar av Båstads tätort.",
       "villkor": [
-        "Regeln gäller de allmänna badplatser som kommunen räknar upp i 3 §.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin och starköl är förbjudet inom de områden som är markerade på kartan i bilaga A, utom på serveringar."
       ],
       "kallor": [
         {
@@ -15,11 +14,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte i delar av Båstads tätort.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Sprit, vin och starköl är förbjudet inom de områden som är markerade på kartan i bilaga A, utom på serveringar."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -34,6 +35,20 @@
       "villkor": [
         "Hundar får inte vara på badplatser 1 maj–15 september klockan 08.00–18.00, utom på hundbad.",
         "Kommunens föreskrifter har inget eget koppeltvång, men naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Båstads ordningsföreskrifter (pdf)",
+          "url": "https://www.bastad.se/download/18.767116d318b37dcb738885a/1697614773823/Allmanna-lokala-ordningsforeskrifter-for-Bastads-kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–15 september klockan 08–18.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 1 maj–15 september klockan 08.00–18.00, utom på hundbad.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -63,6 +78,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Förbudet gäller också badplatser, lekplatser och andra platser som räknas som offentliga."
+      ],
+      "kallor": [
+        {
+          "namn": "Båstads ordningsföreskrifter (pdf)",
+          "url": "https://www.bastad.se/download/18.767116d318b37dcb738885a/1697614773823/Allmanna-lokala-ordningsforeskrifter-for-Bastads-kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "På badplatser får du bara grilla på fasta grillplatser. För parker har vi inte hittat någon regel.",
+      "villkor": [
+        "Regeln gäller de allmänna badplatser som kommunen räknar upp i 3 §.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Östersund.",
-      "villkor": [
-        "På Bynäset finns områden där det är förbjudet att elda. Kartan finns i bilaga 2.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Östersunds ordningsföreskrifter (pdf)",
-          "url": "https://www.ostersund.se/download/18.7ea73fc815271422765bcdc0/1783954122455/lokala-foreskrifter_ordningsforeskrifter.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Östersund.",
@@ -30,12 +16,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Östersunds ordningsföreskrifter (pdf)",
+          "url": "https://www.ostersund.se/download/18.7ea73fc815271422765bcdc0/1783954122455/lokala-foreskrifter_ordningsforeskrifter.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser och tider.",
       "villkor": [
         "Koppel gäller på begravningsplatser, elljusspår och motionsspår, i skidbackar och kälkbackar och vid torghandel och evenemang.",
         "I parker gäller koppel 1 maj–15 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Östersunds ordningsföreskrifter (pdf)",
+          "url": "https://www.ostersund.se/download/18.7ea73fc815271422765bcdc0/1783954122455/lokala-foreskrifter_ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Östersund.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -65,6 +79,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Du får bara campa på anvisade platser och tider."
+      ],
+      "kallor": [
+        {
+          "namn": "Östersunds ordningsföreskrifter (pdf)",
+          "url": "https://www.ostersund.se/download/18.7ea73fc815271422765bcdc0/1783954122455/lokala-foreskrifter_ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Östersund.",
+      "villkor": [
+        "På Bynäset finns områden där det är förbjudet att elda. Kartan finns i bilaga 2.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

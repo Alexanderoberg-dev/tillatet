@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kristianstad.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i ett område i centrala Kristianstad.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Alkohol är också förbjudet på lekplatser, skolgårdar, fritidsgårdar, idrottsanläggningar, friluftsbad och stationsområden.",
+        "Förbudet gäller drycker över 2,25 procent."
       ],
       "kallor": [
         {
@@ -15,10 +15,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i ett område i centrala Kristianstad.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Alkohol är också förbjudet på lekplatser, skolgårdar, fritidsgårdar, idrottsanläggningar, friluftsbad och stationsområden.",
         "Förbudet gäller drycker över 2,25 procent."
       ],
@@ -37,6 +38,20 @@
         "Hundar får inte vara på lekplatser och begravningsplatser i de orterna.",
         "Hundar får inte vara på badstränder 15 maj–15 september, utom på hundbadplatserna.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Kristianstads ordningsföreskrifter (pdf)",
+          "url": "https://www.kristianstad.se/download/18.706672e318c624472852105/1734503443128/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Kristianstads%20kommun%20KF%202023-04-11.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 15 maj–15 september.",
+      "villkor": [
+        "Hundar får inte vara på badstränder 15 maj–15 september, utom på hundbadplatserna.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +80,20 @@
       "kort": "Nej, på offentlig plats får du bara campa där det är särskilt tillåtet.",
       "villkor": [
         "Det gäller också att sova i fordon."
+      ],
+      "kallor": [
+        {
+          "namn": "Kristianstads ordningsföreskrifter (pdf)",
+          "url": "https://www.kristianstad.se/download/18.706672e318c624472852105/1734503443128/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Kristianstads%20kommun%20KF%202023-04-11.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kristianstad.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

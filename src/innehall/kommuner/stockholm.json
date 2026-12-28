@@ -1,21 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Stockholm.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Naturreservat har egna regler.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Stockholms ordningsföreskrifter",
-          "url": "https://start.stockholm/om-stockholms-stad/politik-och-demokrati/styrdokument/allmanna-lokala-ordningsforeskrifter-i-stockholm/"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i vissa parker, centrum och badplatser.",
@@ -31,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Stockholms ordningsföreskrifter",
+          "url": "https://start.stockholm/om-stockholms-stad/politik-och-demokrati/styrdokument/allmanna-lokala-ordningsforeskrifter-i-stockholm/"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på hundrastplatser.",
@@ -38,6 +38,20 @@
         "På all annan offentlig plats ska hunden vara kopplad, året runt.",
         "Hundar får inte vara på badplatser 1 juni–31 augusti, inom de områden som är markerade på stadens karta.",
         "Tikar som löper ska vara kopplade utanför inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Stockholms ordningsföreskrifter",
+          "url": "https://start.stockholm/om-stockholms-stad/politik-och-demokrati/styrdokument/allmanna-lokala-ordningsforeskrifter-i-stockholm/"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i markerade områden på sommaren.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 1 juni–31 augusti, inom de områden som är markerade på stadens karta.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -70,6 +84,21 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Föreskrifterna har inget undantag."
+      ],
+      "kallor": [
+        {
+          "namn": "Stockholms ordningsföreskrifter",
+          "url": "https://start.stockholm/om-stockholms-stad/politik-och-demokrati/styrdokument/allmanna-lokala-ordningsforeskrifter-i-stockholm/"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Stockholm.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Naturreservat har egna regler.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Enköping.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på vissa andra platser.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 2,5 procent är förbjudna där.",
+        "Förbudet gäller också Alstabadet, Bredsandsbadet, Fjärdhundrabadet, Koffsanbadet och idrottsplatser.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,10 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrum och på vissa andra platser.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Drycker över 2,5 procent är förbjudna där.",
         "Förbudet gäller också Alstabadet, Bredsandsbadet, Fjärdhundrabadet, Koffsanbadet och idrottsplatser.",
         "Serveringar med tillstånd är undantagna."
@@ -35,6 +37,20 @@
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Hundar får inte vara på badplatser 1 maj–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Enköpings ordningsföreskrifter (pdf)",
+          "url": "https://enkoping.se/download/18.56eff72d16e7b27e86a4740a/1770033800953/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–30 september.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 1 maj–30 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -63,6 +79,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Du får bara campa på anvisade platser."
+      ],
+      "kallor": [
+        {
+          "namn": "Enköpings ordningsföreskrifter (pdf)",
+          "url": "https://enkoping.se/download/18.56eff72d16e7b27e86a4740a/1770033800953/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Enköping.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vilhelmina.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Vilhelminas ordningsföreskrifter (pdf)",
-          "url": "https://www.vilhelmina.se/media/03dd3iiy/allmanna-lokala-ordningsforeskrifter-for-vilhelmina-kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom markerade områden.",
@@ -30,12 +16,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Vilhelminas ordningsföreskrifter (pdf)",
+          "url": "https://www.vilhelmina.se/media/03dd3iiy/allmanna-lokala-ordningsforeskrifter-for-vilhelmina-kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats i tätorterna.",
       "villkor": [
         "Kartor finns i bilagorna.",
         "Hundar får inte vara lösa eller rastas på begravningsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Vilhelminas ordningsföreskrifter (pdf)",
+          "url": "https://www.vilhelmina.se/media/03dd3iiy/allmanna-lokala-ordningsforeskrifter-for-vilhelmina-kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Vilhelmina.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -66,6 +80,20 @@
       "villkor": [
         "Förbudet gäller till exempel parker och torg.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Vilhelminas ordningsföreskrifter (pdf)",
+          "url": "https://www.vilhelmina.se/media/03dd3iiy/allmanna-lokala-ordningsforeskrifter-for-vilhelmina-kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vilhelmina.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

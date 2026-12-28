@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hultsfred.",
+    "alkohol": {
+      "status": "nej",
+      "kort": "Nej, inte på någon offentlig plats i kommunen.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Förbudet gäller drycker över 3,5 procent, och även badplatser, campingplatser, idrottsplatser, lekplatser och skolgårdar.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,12 +15,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "nej",
-      "kort": "Nej, inte på någon offentlig plats i kommunen.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Förbudet gäller drycker över 3,5 procent, och även badplatser, campingplatser, idrottsplatser, lekplatser och skolgårdar.",
-        "Serveringar med tillstånd är undantagna."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -37,6 +38,20 @@
         "Koppel gäller i parker och planteringar 1 april–30 september.",
         "Hundar får inte vara på lekplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Hultsfreds ordningsföreskrifter (pdf)",
+          "url": "https://www.hultsfred.se/files/2025/04/Lokala_-ordningsforeskrifter_Hultsfreds_kommun_20250519.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel.",
+      "villkor": [
+        "Koppel gäller på strandpromenaden vid Hulingen, vid torghandel och på badplatser, utom på hundbadet vid Hesjön.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +79,20 @@
       "villkor": [
         "Du får bara campa på platser och tider som kommunen har bestämt.",
         "Förbudet gäller också badplatser, idrottsplatser och motionsspår."
+      ],
+      "kallor": [
+        {
+          "namn": "Hultsfreds ordningsföreskrifter (pdf)",
+          "url": "https://www.hultsfred.se/files/2025/04/Lokala_-ordningsforeskrifter_Hultsfreds_kommun_20250519.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hultsfred.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

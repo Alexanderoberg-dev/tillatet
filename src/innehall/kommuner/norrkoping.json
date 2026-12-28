@@ -1,21 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Norrköping.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Vid eldningsförbud gäller särskilda regler.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Norrköpings ordningsföreskrifter (pdf)",
-          "url": "https://norrkoping.se/download/18.41bf0be81975d5b20005af7/1750686658612/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Norrk%C3%B6pings%20kommun%20med%20bilagor%20rev%202025-04-28.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i innerstaden och på några andra platser.",
@@ -31,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Norrköpings ordningsföreskrifter (pdf)",
+          "url": "https://norrkoping.se/download/18.41bf0be81975d5b20005af7/1750686658612/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Norrk%C3%B6pings%20kommun%20med%20bilagor%20rev%202025-04-28.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
@@ -38,6 +38,20 @@
         "Koppel gäller på torg, i anlagda parker och planteringar, på idrottsplatser och i motionsspår.",
         "Hundar får inte vara på lekplatser, badplatser, skolgårdar, förskolor eller begravningsplatser, eller på torg när det pågår torghandel.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Norrköpings ordningsföreskrifter (pdf)",
+          "url": "https://norrkoping.se/download/18.41bf0be81975d5b20005af7/1750686658612/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Norrk%C3%B6pings%20kommun%20med%20bilagor%20rev%202025-04-28.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på lekplatser, badplatser, skolgårdar, förskolor eller begravningsplatser, eller på torg när det pågår torghandel.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -68,6 +82,21 @@
       "villkor": [
         "Där krävs polisens tillstånd, utom på anlagda campingplatser.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Norrköpings ordningsföreskrifter (pdf)",
+          "url": "https://norrkoping.se/download/18.41bf0be81975d5b20005af7/1750686658612/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Norrk%C3%B6pings%20kommun%20med%20bilagor%20rev%202025-04-28.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Norrköping.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Vid eldningsförbud gäller särskilda regler.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

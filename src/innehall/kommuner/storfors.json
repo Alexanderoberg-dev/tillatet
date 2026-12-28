@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Storfors.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Storfors ordningsföreskrifter",
-          "url": "https://storfors.se/kommunochpolitik/lagarochregler.1020.html"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte på vissa platser.",
@@ -30,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Storfors ordningsföreskrifter",
+          "url": "https://storfors.se/kommunochpolitik/lagarochregler.1020.html"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
@@ -37,6 +38,21 @@
         "Koppel gäller på badplatser, lekplatser, skolgårdar och vandringsleder och vid Skidklubbens stuga.",
         "Hundar får inte bada på kommunens badplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Storfors ordningsföreskrifter",
+          "url": "https://storfors.se/kommunochpolitik/lagarochregler.1020.html"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel, och hunden får inte bada.",
+      "villkor": [
+        "Koppel gäller på badplatser, lekplatser, skolgårdar och vandringsleder och vid Skidklubbens stuga.",
+        "Hundar får inte bada på kommunens badplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +82,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Du får bara campa på iordningställd campingplats."
+      ],
+      "kallor": [
+        {
+          "namn": "Storfors ordningsföreskrifter",
+          "url": "https://storfors.se/kommunochpolitik/lagarochregler.1020.html"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Storfors.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

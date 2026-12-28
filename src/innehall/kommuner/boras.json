@@ -1,24 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "I skogen får du göra upp eld om du är försiktig. För parker har vi inte hittat någon regel.",
-      "villkor": [
-        "Kommunen har över 100 grillplatser.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Borås Stad om vett och allemansrätt",
-          "url": "https://www.boras.se/upplevaochgora/friluftslivochnatur/vettochallemansratt.4.1601545718c38a990ab44564.html"
-        },
-        {
-          "namn": "Borås ordningsföreskrifter (pdf)",
-          "url": "https://www.boras.se/download/18.5b4fa15a177cda291b0bfa1c/1791888964804/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, i parker, men inte på gator och torg i centrum.",
@@ -34,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Borås ordningsföreskrifter (pdf)",
+          "url": "https://www.boras.se/download/18.5b4fa15a177cda291b0bfa1c/1791888964804/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
@@ -41,6 +38,22 @@
         "Koppel gäller på torg, i parker, på badplatser, lekplatser, idrottsplatser och kyrkogårdar, och i kommunens friluftsområden.",
         "Hundar får inte bada på kommunens badplatser 15 maj–31 augusti, utom vid Sjöbo och Furusjön.",
         "Almenäs badplats har hundförbud samma tid, utom på Almenäs udde."
+      ],
+      "kallor": [
+        {
+          "namn": "Borås ordningsföreskrifter (pdf)",
+          "url": "https://www.boras.se/download/18.5b4fa15a177cda291b0bfa1c/1791888964804/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel, och inte bada på sommaren.",
+      "villkor": [
+        "Koppel gäller på torg, i parker, på badplatser, lekplatser, idrottsplatser och kyrkogårdar, och i kommunens friluftsområden.",
+        "Hundar får inte bada på kommunens badplatser 15 maj–31 augusti, utom vid Sjöbo och Furusjön.",
+        "Almenäs badplats har hundförbud samma tid, utom på Almenäs udde.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -73,6 +86,24 @@
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
       ],
       "kallor": [
+        {
+          "namn": "Borås ordningsföreskrifter (pdf)",
+          "url": "https://www.boras.se/download/18.5b4fa15a177cda291b0bfa1c/1791888964804/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "I skogen får du göra upp eld om du är försiktig. För parker har vi inte hittat någon regel.",
+      "villkor": [
+        "Kommunen har över 100 grillplatser.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Borås Stad om vett och allemansrätt",
+          "url": "https://www.boras.se/upplevaochgora/friluftslivochnatur/vettochallemansratt.4.1601545718c38a990ab44564.html"
+        },
         {
           "namn": "Borås ordningsföreskrifter (pdf)",
           "url": "https://www.boras.se/download/18.5b4fa15a177cda291b0bfa1c/1791888964804/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"

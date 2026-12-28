@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Simrishamn.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser i Simrishamn.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin och starköl är förbjudet på Stortorget, Hamnplan, Suckarnas gång, stationsområdet, en del av Storgatan, i Brunnsparken och Bergengrenska trädgården.",
+        "I hela kommunen är det förbjudet på lekplatser, utegym, skolgårdar, förskolegårdar och begravningsplatser."
       ],
       "kallor": [
         {
@@ -15,12 +15,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte på vissa platser i Simrishamn.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Sprit, vin och starköl är förbjudet på Stortorget, Hamnplan, Suckarnas gång, stationsområdet, en del av Storgatan, i Brunnsparken och Bergengrenska trädgården.",
-        "I hela kommunen är det förbjudet på lekplatser, utegym, skolgårdar, förskolegårdar och begravningsplatser."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -36,6 +37,21 @@
         "Koppel gäller 15 mars–31 oktober i parker och på badplatser, utom på hundbad som Vårhallarna.",
         "Koppel gäller året runt på kyrkogårdar, skolgårdar, motionsspår och idrottsplatser.",
         "Hundar får inte vara på badplatser 1 juni–31 augusti klockan 08.00–20.00, och aldrig på lekplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Simrishamns ordningsföreskrifter",
+          "url": "https://www.simrishamn.se/gata-park-och-natur/offentlig-plats/allmanna-lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 juni–31 augusti klockan 08–20.",
+      "villkor": [
+        "Koppel gäller 15 mars–31 oktober i parker och på badplatser, utom på hundbad som Vårhallarna.",
+        "Hundar får inte vara på badplatser 1 juni–31 augusti klockan 08.00–20.00, och aldrig på lekplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -63,6 +79,20 @@
       "kort": "Nej, inte på offentlig plats eller vid EU-bad utan polisens tillstånd.",
       "villkor": [
         "Platser som är avsedda för camping är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Simrishamns ordningsföreskrifter",
+          "url": "https://www.simrishamn.se/gata-park-och-natur/offentlig-plats/allmanna-lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Simrishamn.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

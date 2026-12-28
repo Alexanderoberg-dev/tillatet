@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Håbo.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Håbos ordningsföreskrifter (pdf)",
-          "url": "https://www.habo.se/download/18.17eac3cd19dd2802e43134a/1777361050401/Allm%C3%A4nna%20lokala%20ordninfsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A5bo%20kommun,%20antagen%202026-04-15%20%C2%A7%2092.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte på vissa platser.",
@@ -30,6 +16,20 @@
         }
       ]
     },
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Håbo även gäller folköl.",
+      "villkor": [
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Håbos ordningsföreskrifter (pdf)",
+          "url": "https://www.habo.se/download/18.17eac3cd19dd2802e43134a/1777361050401/Allm%C3%A4nna%20lokala%20ordninfsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A5bo%20kommun,%20antagen%202026-04-15%20%C2%A7%2092.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte i tätorterna.",
@@ -37,6 +37,21 @@
         "Koppel gäller inom detaljplanerat område, i parker och på idrottsplatser och campingplatser.",
         "Hundar får inte vara på begravningsplatser och skolgårdar, eller på badplatser 1 maj–30 september. Undantag är anvisat område vid Kalmarsandsbadet.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Håbos ordningsföreskrifter (pdf)",
+          "url": "https://www.habo.se/download/18.17eac3cd19dd2802e43134a/1777361050401/Allm%C3%A4nna%20lokala%20ordninfsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A5bo%20kommun,%20antagen%202026-04-15%20%C2%A7%2092.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–30 september.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser och skolgårdar, eller på badplatser 1 maj–30 september.",
+        "Undantag är anvisat område vid Kalmarsandsbadet.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +79,20 @@
       "status": "nej",
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [],
+      "kallor": [
+        {
+          "namn": "Håbos ordningsföreskrifter (pdf)",
+          "url": "https://www.habo.se/download/18.17eac3cd19dd2802e43134a/1777361050401/Allm%C3%A4nna%20lokala%20ordninfsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A5bo%20kommun,%20antagen%202026-04-15%20%C2%A7%2092.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Håbo.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
       "kallor": [
         {
           "namn": "Håbos ordningsföreskrifter (pdf)",

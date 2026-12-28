@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Luleå.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Luleås ordningsföreskrifter",
-          "url": "https://www.lulea.se/boende--gator/allmanna-lokala-ordningsforeskrifter.html"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom markerade områden.",
@@ -30,12 +16,39 @@
         }
       ]
     },
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Luleå även gäller folköl.",
+      "villkor": [
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Luleås ordningsföreskrifter",
+          "url": "https://www.lulea.se/boende--gator/allmanna-lokala-ordningsforeskrifter.html"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser och tider.",
       "villkor": [
         "Koppel gäller hela året i Luleå centrum, på skolgårdar, lekplatser, belysta motionsspår och inhägnade idrottsplatser.",
         "I vissa andra områden gäller koppel 1 maj–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Luleås ordningsföreskrifter",
+          "url": "https://www.lulea.se/boende--gator/allmanna-lokala-ordningsforeskrifter.html"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Luleå.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -65,6 +78,20 @@
       "villkor": [
         "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Luleås ordningsföreskrifter",
+          "url": "https://www.lulea.se/boende--gator/allmanna-lokala-ordningsforeskrifter.html"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Luleå.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

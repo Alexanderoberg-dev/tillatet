@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Robertsfors.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Robertsfors och Ånäset.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Även öl är förbjudet där. Kartor finns i föreskrifterna.",
+        "Förbudet gäller också nära offentliga nöjestillställningar.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,10 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Robertsfors och Ånäset.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Även öl är förbjudet där. Kartor finns i föreskrifterna.",
         "Förbudet gäller också nära offentliga nöjestillställningar.",
         "Serveringar med tillstånd är undantagna."
@@ -38,6 +40,20 @@
         "I parker gäller koppel 1 maj–15 september.",
         "Hundar får inte vara på begravningsplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Robertsfors ordningsföreskrifter (pdf)",
+          "url": "https://www.robertsfors.se/download/18.5bcf9b5518bb74394ae1012/1699624226778/Lokala-ordningsforeskrifter-2008.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel.",
+      "villkor": [
+        "Koppel gäller på badplatser, motionsspår och skidspår, i skidbackar och vid torghandel.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -67,6 +83,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Robertsfors ordningsföreskrifter (pdf)",
+          "url": "https://www.robertsfors.se/download/18.5bcf9b5518bb74394ae1012/1699624226778/Lokala-ordningsforeskrifter-2008.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Robertsfors.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

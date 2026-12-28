@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Norrtälje.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Norrtälje och på några andra platser.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Kartan finns i bilaga 2. Fler orter kan finnas i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Norrtälje och på några andra platser.",
       "villkor": [
-        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Kartan finns i bilaga 2. Fler orter kan finnas i föreskrifterna.",
         "Serveringar med tillstånd är undantagna."
       ],
@@ -36,6 +37,21 @@
       "villkor": [
         "Hundar får inte vara på kommunens badplatser 15 maj–15 september.",
         "Undantag är anvisade ytor på bland annat Lundabadet, Sandbanken och Sandviken."
+      ],
+      "kallor": [
+        {
+          "namn": "Norrtäljes ordningsföreskrifter (pdf)",
+          "url": "https://www.norrtalje.se/globalassets/dokument/dokument-kommun--politik/dokument-organisation-och-styrning/dokument-forfattningssamling/dokument-foreskrifter/lokala-ordningsforeskrifter-for-norrtalje-kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 15 maj–15 september.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser 15 maj–15 september.",
+        "Undantag är anvisade ytor på bland annat Lundabadet, Sandbanken och Sandviken.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +81,20 @@
       "villkor": [
         "Det gäller tält, husvagn, husbil, bil och att övernatta utomhus.",
         "Undantag finns där marken är upplåten för camping."
+      ],
+      "kallor": [
+        {
+          "namn": "Norrtäljes ordningsföreskrifter (pdf)",
+          "url": "https://www.norrtalje.se/globalassets/dokument/dokument-kommun--politik/dokument-organisation-och-styrning/dokument-forfattningssamling/dokument-foreskrifter/lokala-ordningsforeskrifter-for-norrtalje-kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Norrtälje.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

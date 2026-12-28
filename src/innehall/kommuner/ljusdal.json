@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ljusdal.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Ljusdal, Järvsö och Färila.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Kartor finns i föreskrifterna. Förbudet gäller också några begravningsplatser.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Ljusdal, Järvsö och Färila.",
       "villkor": [
-        "Drycker över 2,25 procent är förbjudna där. Även folköl omfattas.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Kartor finns i föreskrifterna. Förbudet gäller också några begravningsplatser.",
         "Serveringar med tillstånd är undantagna."
       ],
@@ -36,6 +37,19 @@
       "villkor": [
         "Kommunens ordningsföreskrifter har inget allmänt koppeltvång.",
         "I naturen ska hunden hållas så att den inte stör vilda djur 1 mars–20 augusti. Naturreservat kan ha koppeltvång."
+      ],
+      "kallor": [
+        {
+          "namn": "Ljusdals ordningsföreskrifter (pdf)",
+          "url": "https://www.ljusdal.se/download/18.55611664176b30f64d7d97ee/1610624888040/Ljusdals%20kommuns%20allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20-%20Handlingar.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Ljusdal.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -65,6 +79,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Ljusdals ordningsföreskrifter (pdf)",
+          "url": "https://www.ljusdal.se/download/18.55611664176b30f64d7d97ee/1610624888040/Ljusdals%20kommuns%20allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20-%20Handlingar.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ljusdal.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

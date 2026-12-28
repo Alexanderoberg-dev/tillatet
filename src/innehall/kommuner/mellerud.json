@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mellerud.",
+    "alkohol": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin och starköl är förbjudet. Det gäller också kommunens lekplatser.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,12 +15,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "nej",
-      "kort": "Nej, inte på offentlig plats.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Sprit, vin och starköl är förbjudet. Det gäller också kommunens lekplatser.",
-        "Serveringar med tillstånd är undantagna."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -36,6 +37,21 @@
         "Koppel gäller också på begravningsplatser och badplatser och i parker. Kartan finns i bilaga 1.",
         "Hundar får bara bada där det står på badplatsens skylt.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Melleruds ordningsföreskrifter (pdf)",
+          "url": "https://www.mellerud.se/media/0xdb3in3/allm%C3%A4nna-lokala-ordningsf%C3%B6reskrifter-f%C3%B6r-melleruds-kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel, och bada bara där det är skyltat.",
+      "villkor": [
+        "Koppel gäller också på begravningsplatser och badplatser och i parker.",
+        "Hundar får bara bada där det står på badplatsens skylt.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +80,20 @@
       "status": "nej",
       "kort": "Nej, bara på platser som är anvisade för camping.",
       "villkor": [],
+      "kallor": [
+        {
+          "namn": "Melleruds ordningsföreskrifter (pdf)",
+          "url": "https://www.mellerud.se/media/0xdb3in3/allm%C3%A4nna-lokala-ordningsf%C3%B6reskrifter-f%C3%B6r-melleruds-kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mellerud.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
       "kallor": [
         {
           "namn": "Melleruds ordningsföreskrifter (pdf)",

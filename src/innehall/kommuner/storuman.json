@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Storuman.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Storuman och vid Udden i Tärnaby.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Även folköl är förbjudet där. Kartan finns i bilagan.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +15,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Storuman och vid Udden i Tärnaby.",
       "villkor": [
-        "Även folköl är förbjudet där. Kartan finns i bilagan.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
@@ -35,6 +35,19 @@
       "villkor": [
         "Koppel gäller i Badsjöområdet i Storuman.",
         "Hundar får inte vara på begravningsplatser och skolgårdar."
+      ],
+      "kallor": [
+        {
+          "namn": "Storumans ordningsföreskrifter",
+          "url": "https://www.storuman.se/kommun/Kommun--politik/kommunal-forfattningssamling/Allmanna-lokala-ordningsforeskrifter-for-Storumans-kommun/"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Storuman.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -62,6 +75,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Det gäller tält och husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Storumans ordningsföreskrifter",
+          "url": "https://www.storuman.se/kommun/Kommun--politik/kommunal-forfattningssamling/Allmanna-lokala-ordningsforeskrifter-for-Storumans-kommun/"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Storuman.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

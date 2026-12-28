@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tibro.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Tibros ordningsföreskrifter (pdf)",
-          "url": "https://www.tibro.se/globalassets/b.-dokumentkatalog-for-tibro.se/01.-kommun-och-politik/styrdokument/samhallsbyggnad/allmanna-lokala-ordningsforeskrifter-tibro-kommun-reviderade-2026-12-14.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrum, järnvägsparken och stadsparken.",
@@ -30,12 +16,42 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Tibros ordningsföreskrifter (pdf)",
+          "url": "https://www.tibro.se/globalassets/b.-dokumentkatalog-for-tibro.se/01.-kommun-och-politik/styrdokument/samhallsbyggnad/allmanna-lokala-ordningsforeskrifter-tibro-kommun-reviderade-2026-12-14.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Hundar får inte vara på kommunens badplatser vid Örlen och i Fagersanna.",
         "På Stationsbadet i Fagersanna får hundar vara mellan klockan 20.00 och 08.00."
+      ],
+      "kallor": [
+        {
+          "namn": "Tibros ordningsföreskrifter (pdf)",
+          "url": "https://www.tibro.se/globalassets/b.-dokumentkatalog-for-tibro.se/01.-kommun-och-politik/styrdokument/samhallsbyggnad/allmanna-lokala-ordningsforeskrifter-tibro-kommun-reviderade-2026-12-14.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte vid Örlen och i Fagersanna.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser vid Örlen och i Fagersanna.",
+        "På Stationsbadet i Fagersanna får hundar vara mellan klockan 20.00 och 08.00.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +81,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Du behöver polisens tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Tibros ordningsföreskrifter (pdf)",
+          "url": "https://www.tibro.se/globalassets/b.-dokumentkatalog-for-tibro.se/01.-kommun-och-politik/styrdokument/samhallsbyggnad/allmanna-lokala-ordningsforeskrifter-tibro-kommun-reviderade-2026-12-14.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tibro.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

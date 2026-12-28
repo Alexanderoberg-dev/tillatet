@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ekerö.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Ekerös ordningsföreskrifter (pdf)",
-          "url": "https://www.ekero.se/download/18.14996cea17a75d9ebf616a85/1749817531908/KFS%2011_3%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Eker%C3%B6%20kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i Ekerö centrum och på Drottningholm.",
@@ -31,11 +17,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Ekerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ekero.se/download/18.14996cea17a75d9ebf616a85/1749817531908/KFS%2011_3%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Eker%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara i koppel på offentlig plats.",
       "villkor": [
         "Hundar får inte vara på kommunens badplatser 15 maj–15 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Ekerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ekero.se/download/18.14996cea17a75d9ebf616a85/1749817531908/KFS%2011_3%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Eker%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 15 maj–15 september.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser 15 maj–15 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +79,20 @@
       "villkor": [
         "Du får bara campa på särskilt anordnade områden.",
         "Camping är förbjuden på badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Ekerös ordningsföreskrifter (pdf)",
+          "url": "https://www.ekero.se/download/18.14996cea17a75d9ebf616a85/1749817531908/KFS%2011_3%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Eker%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ekerö.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

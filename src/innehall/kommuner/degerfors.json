@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Degerfors.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Degerfors ordningsföreskrifter (pdf)",
-          "url": "https://degerfors.se/download/18.1a35c068190a71e0b0c26f9d/1724068876255/Antagna%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrum och på vissa andra platser.",
@@ -31,11 +17,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på vissa andra platser.",
+      "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
+        "Kartan finns i bilaga A.",
+        "Förbudet gäller också lekplatser, skolgårdar och de platser som står i 3 §.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Degerfors ordningsföreskrifter (pdf)",
+          "url": "https://degerfors.se/download/18.1a35c068190a71e0b0c26f9d/1724068876255/Antagna%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Hundar får inte vara på kommunens badplatser 1 april–30 september, utom på hundbad."
+      ],
+      "kallor": [
+        {
+          "namn": "Degerfors ordningsföreskrifter (pdf)",
+          "url": "https://degerfors.se/download/18.1a35c068190a71e0b0c26f9d/1724068876255/Antagna%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 april–30 september.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser 1 april–30 september, utom på hundbad.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +81,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Degerfors ordningsföreskrifter (pdf)",
+          "url": "https://degerfors.se/download/18.1a35c068190a71e0b0c26f9d/1724068876255/Antagna%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Degerfors.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

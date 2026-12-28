@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Älmhult.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Älmhult och på några andra platser.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin och öl är förbjudet på bland annat Stortorget, i Linnéparken och Björkparken, på Esplanaderna och vid stationen.",
+        "Förbudet gäller också marknadsplatsen i Häradsbäck. Kartor finns i kartbilagan.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,10 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Älmhult och på några andra platser.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Sprit, vin och öl är förbjudet på bland annat Stortorget, i Linnéparken och Björkparken, på Esplanaderna och vid stationen.",
         "Förbudet gäller också marknadsplatsen i Häradsbäck. Kartor finns i kartbilagan.",
         "Serveringar med tillstånd är undantagna."
@@ -36,6 +38,20 @@
       "villkor": [
         "Koppel gäller också på lekplatser, idrottsplatser, motionsspår och flera kyrkogårdar.",
         "Hundar får inte vara på kommunens badplatser 1 maj–15 september. Resten av året gäller koppel där."
+      ],
+      "kallor": [
+        {
+          "namn": "Älmhults ordningsföreskrifter (pdf)",
+          "url": "https://www.almhult.se/download/18.2727e29417ee2988a5021454/1645024513767/Lokala%20Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–15 september.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser 1 maj–15 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +81,20 @@
       "villkor": [
         "Du får bara campa på anvisade platser och tider.",
         "Det gäller också att sova i bil, husbil eller husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Älmhults ordningsföreskrifter (pdf)",
+          "url": "https://www.almhult.se/download/18.2727e29417ee2988a5021454/1645024513767/Lokala%20Ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Älmhult.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

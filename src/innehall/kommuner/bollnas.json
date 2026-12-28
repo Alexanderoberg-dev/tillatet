@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Bollnäs.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Bollnäs ordningsföreskrifter",
-          "url": "https://bollnas.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/lokala-ordningsforeskrifter"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i Bollnäs centrum och Karlslundsparken.",
@@ -30,11 +16,39 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Bollnäs centrum och Karlslundsparken.",
+      "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
+        "Förbudet gäller också Karlslundsbadet och alla kyrkogårdar.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Bollnäs ordningsföreskrifter",
+          "url": "https://bollnas.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte i Bollnäs, Arbrå och Kilafors.",
       "villkor": [
         "Hundar får inte vara på kyrkogårdar."
+      ],
+      "kallor": [
+        {
+          "namn": "Bollnäs ordningsföreskrifter",
+          "url": "https://bollnas.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Bollnäs.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -64,6 +78,20 @@
       "villkor": [
         "Där får du bara campa på markerade områden mot avgift.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Bollnäs ordningsföreskrifter",
+          "url": "https://bollnas.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Bollnäs.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

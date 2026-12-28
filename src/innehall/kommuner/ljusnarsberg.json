@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ljusnarsberg.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Ljusnarsbergs ordningsföreskrifter (pdf)",
-          "url": "https://www.ljusnarsberg.se/download/18.43146b941900febd2098300/1719579218099/Lokala%20ordningsf%C3%B6rskrifter%202023%20Ljusnarsbergs%20kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom det markerade området.",
@@ -30,12 +16,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Ljusnarsbergs ordningsföreskrifter (pdf)",
+          "url": "https://www.ljusnarsberg.se/download/18.43146b941900febd2098300/1719579218099/Lokala%20ordningsf%C3%B6rskrifter%202023%20Ljusnarsbergs%20kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Hundar får inte vara på begravningsplatser, eller på badplatser 1 maj–30 september utom vid Laxtjärn.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Ljusnarsbergs ordningsföreskrifter (pdf)",
+          "url": "https://www.ljusnarsberg.se/download/18.43146b941900febd2098300/1719579218099/Lokala%20ordningsf%C3%B6rskrifter%202023%20Ljusnarsbergs%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–30 september.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser, eller på badplatser 1 maj–30 september utom vid Laxtjärn.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -63,6 +78,20 @@
       "status": "nej",
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [],
+      "kallor": [
+        {
+          "namn": "Ljusnarsbergs ordningsföreskrifter (pdf)",
+          "url": "https://www.ljusnarsberg.se/download/18.43146b941900febd2098300/1719579218099/Lokala%20ordningsf%C3%B6rskrifter%202023%20Ljusnarsbergs%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ljusnarsberg.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
       "kallor": [
         {
           "namn": "Ljusnarsbergs ordningsföreskrifter (pdf)",

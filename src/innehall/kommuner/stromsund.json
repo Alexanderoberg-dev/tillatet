@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Strömsund.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Strömsunds ordningsföreskrifter (pdf)",
-          "url": "https://www.stromsund.se/download/18.60e2e10e1572b72bf31d04bc/1475671685753/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20(1_1).pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i tätorternas centrum.",
@@ -31,11 +17,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorternas centrum.",
+      "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
+        "Det gäller Backe, Hammerdal, Hoting, Gäddede, Rossön och Strömsund. Kartor finns i bilaga 2.",
+        "Förbudet gäller också lekplatser, skolgårdar, förskolor och kyrkogårdar.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Strömsunds ordningsföreskrifter (pdf)",
+          "url": "https://www.stromsund.se/download/18.60e2e10e1572b72bf31d04bc/1475671685753/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20(1_1).pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Koppel gäller också på de platser som föreskrifterna räknar upp i 3 §."
+      ],
+      "kallor": [
+        {
+          "namn": "Strömsunds ordningsföreskrifter (pdf)",
+          "url": "https://www.stromsund.se/download/18.60e2e10e1572b72bf31d04bc/1475671685753/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20(1_1).pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Strömsund.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -65,6 +80,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Du får bara campa på iordningställd campingplats."
+      ],
+      "kallor": [
+        {
+          "namn": "Strömsunds ordningsföreskrifter (pdf)",
+          "url": "https://www.stromsund.se/download/18.60e2e10e1572b72bf31d04bc/1475671685753/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20(1_1).pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Strömsund.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

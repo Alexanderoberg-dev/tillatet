@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Arvidsjaur.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Arvidsjaurs ordningsföreskrifter (pdf)",
-          "url": "https://arvidsjaur.se/download/18.675c407b199c274f4973aea/1759998643757/lokala-ordningsforeskrifter.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte på vissa platser.",
@@ -30,11 +16,39 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Arvidsjaurs ordningsföreskrifter (pdf)",
+          "url": "https://arvidsjaur.se/download/18.675c407b199c274f4973aea/1759998643757/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Hundar får inte vara på kyrkogårdar, begravningsplatser och lekplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Arvidsjaurs ordningsföreskrifter (pdf)",
+          "url": "https://arvidsjaur.se/download/18.675c407b199c274f4973aea/1759998643757/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Arvidsjaur.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -64,6 +78,20 @@
       "villkor": [
         "Du får bara campa på anvisade platser och tider.",
         "Förbudet gäller också badplatser utan särskilt campingområde."
+      ],
+      "kallor": [
+        {
+          "namn": "Arvidsjaurs ordningsföreskrifter (pdf)",
+          "url": "https://arvidsjaur.se/download/18.675c407b199c274f4973aea/1759998643757/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Arvidsjaur.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

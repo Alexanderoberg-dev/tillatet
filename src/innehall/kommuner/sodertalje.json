@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "På badplatser får du bara grilla på kommunens grillplatser. För parker har vi inte hittat någon regel.",
-      "villkor": [
-        "På badplatsernas grillplatser går det bra med egen grill.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Södertäljes ordningsföreskrifter (pdf)",
-          "url": "https://www.sodertalje.se/contentassets/c47a2d24514342788d11c20d4b34f31c/lokalaordnforeskrifter.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrum och på flera andra platser.",
@@ -31,6 +17,20 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Södertälje och Järna centrum.",
+      "villkor": [
+        "Där gäller förbudet allt över 2,25 procent. I övriga förbudsområden får du dricka folköl.",
+        "Folköl är öl på högst 3,5 procent."
+      ],
+      "kallor": [
+        {
+          "namn": "Södertäljes ordningsföreskrifter (pdf)",
+          "url": "https://www.sodertalje.se/contentassets/c47a2d24514342788d11c20d4b34f31c/lokalaordnforeskrifter.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentliga platser i tätorterna.",
@@ -38,6 +38,21 @@
         "Koppel gäller också i kommunens friluftsområden och på badplatser.",
         "Hundar får inte vara på badplatser 1 juni–31 augusti.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Södertäljes ordningsföreskrifter (pdf)",
+          "url": "https://www.sodertalje.se/contentassets/c47a2d24514342788d11c20d4b34f31c/lokalaordnforeskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 juni–31 augusti.",
+      "villkor": [
+        "Koppel gäller också i kommunens friluftsområden och på badplatser.",
+        "Hundar får inte vara på badplatser 1 juni–31 augusti.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -67,6 +82,20 @@
       "kort": "Nej, inte på offentlig plats utan polisens tillstånd.",
       "villkor": [
         "Det gäller tält, husvagn och husbil, och även kommunens friluftsområden och badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Södertäljes ordningsföreskrifter (pdf)",
+          "url": "https://www.sodertalje.se/contentassets/c47a2d24514342788d11c20d4b34f31c/lokalaordnforeskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "På badplatser får du bara grilla på kommunens grillplatser. För parker har vi inte hittat någon regel.",
+      "villkor": [
+        "På badplatsernas grillplatser går det bra med egen grill.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

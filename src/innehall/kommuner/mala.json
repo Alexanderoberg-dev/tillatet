@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Malå.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom det markerade området.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Även folköl är förbjudet där. Kartan finns i bilaga 2.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +15,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom det markerade området.",
       "villkor": [
-        "Även folköl är förbjudet där. Kartan finns i bilaga 2.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
@@ -36,6 +36,19 @@
         "Koppel gäller på kommunens motionsspår.",
         "Hundar får inte vara på begravningsplatser och kommunens lekplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Malås ordningsföreskrifter (pdf)",
+          "url": "https://www.mala.se/media/b3ujjbsn/lokala-ordningsforeskrifter-kf-161024-1.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Malå.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -65,6 +78,20 @@
       "villkor": [
         "All annan camping måste ske på kommunens campingplatser.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Malås ordningsföreskrifter (pdf)",
+          "url": "https://www.mala.se/media/b3ujjbsn/lokala-ordningsforeskrifter-kf-161024-1.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Malå.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

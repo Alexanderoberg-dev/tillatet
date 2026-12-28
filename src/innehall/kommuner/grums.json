@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Grums.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Grums ordningsföreskrifter (pdf)",
-          "url": "https://www.grums.se/download/18.6a9a7b521784b12f8661946e/1616591617647/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Grums%20kommun_KF210211_%C2%A74.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Grums.",
@@ -29,12 +15,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Grums även gäller folköl.",
+      "villkor": [
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Grums ordningsföreskrifter (pdf)",
+          "url": "https://www.grums.se/download/18.6a9a7b521784b12f8661946e/1616591617647/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Grums%20kommun_KF210211_%C2%A74.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på gator, torg och i parker.",
       "villkor": [
         "Koppel gäller också på kommunens badplatser.",
         "Hundar får inte bada vid badplatserna 1 juni–31 augusti."
+      ],
+      "kallor": [
+        {
+          "namn": "Grums ordningsföreskrifter (pdf)",
+          "url": "https://www.grums.se/download/18.6a9a7b521784b12f8661946e/1616591617647/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Grums%20kommun_KF210211_%C2%A74.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel, och inte bada på sommaren.",
+      "villkor": [
+        "Koppel gäller också på kommunens badplatser.",
+        "Hundar får inte bada vid badplatserna 1 juni–31 augusti.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +79,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Grums ordningsföreskrifter (pdf)",
+          "url": "https://www.grums.se/download/18.6a9a7b521784b12f8661946e/1616591617647/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Grums%20kommun_KF210211_%C2%A74.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Grums.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

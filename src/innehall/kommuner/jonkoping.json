@@ -1,28 +1,26 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
+    "alkohol": {
       "status": "ja-men",
-      "kort": "Ja, i parker brukar det gå bra även vid eldningsförbud.",
+      "kort": "Ja, men inte inom vissa områden.",
       "villkor": [
-        "Eldningsförbud gäller i skog och mark, och normalt inte i bebyggda områden och parker. Kontrollera alltid vad som gäller just då.",
-        "Ordningsföreskrifterna nämner inte grillning."
+        "Drycker över 2,25 procent är förbjudna inom markerade områden i Jönköping, Huskvarna, Gränna, Tenhult, Norrahammar och Bankeryd. Även folköl omfattas.",
+        "Förbudet gäller också på idrottsplatser, lekplatser, kyrkogårdar och begravningsplatser.",
+        "Längs Vätterns strand mellan Dunkehallaåns och Huskvarnaåns utlopp är alkohol förbjudet 1–18 juni."
       ],
       "kallor": [
-        {
-          "namn": "Jönköpings kommun om eldningsförbud",
-          "url": "https://www.jonkoping.se/bygga-bo--miljo/brandsakerhet-eldning-och-sotning/elda-utomhus-regler-vid-eldning-utomhus/vad-innebar-eldningsforbud"
-        },
         {
           "namn": "Jönköpings ordningsföreskrifter (pdf)",
           "url": "https://www.jonkoping.se/download/18.74fef9ab15548f0b80037845/1757400747923/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20J%C3%B6nk%C3%B6pings%20kommun.pdf"
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom vissa områden.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Drycker över 2,25 procent är förbjudna inom markerade områden i Jönköping, Huskvarna, Gränna, Tenhult, Norrahammar och Bankeryd. Även folköl omfattas.",
         "Förbudet gäller också på idrottsplatser, lekplatser, kyrkogårdar och begravningsplatser.",
         "Längs Vätterns strand mellan Dunkehallaåns och Huskvarnaåns utlopp är alkohol förbjudet 1–18 juni."
@@ -40,6 +38,24 @@
       "villkor": [
         "Koppel gäller i kommunens trädgårdsanläggningar och motionsspår, på idrottsplatser, campingplatser, kyrkogårdar, skolgårdar och vid torghandel.",
         "Hundar får inte vara på kommunens badplatser 1 april–30 september, och aldrig på allmänna lekplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Jönköpings hundföreskrifter (pdf)",
+          "url": "https://www.jonkoping.se/download/18.74fef9ab15548f0b80014189/1757405209230/Hundf%C3%B6reskrifter%20f%C3%B6r%20J%C3%B6nk%C3%B6pings%20kommun.pdf"
+        },
+        {
+          "namn": "Jönköpings ordningsföreskrifter (pdf)",
+          "url": "https://www.jonkoping.se/download/18.74fef9ab15548f0b80037845/1757400747923/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20J%C3%B6nk%C3%B6pings%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 april–30 september.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser 1 april–30 september, och aldrig på allmänna lekplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -75,6 +91,24 @@
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
       ],
       "kallor": [
+        {
+          "namn": "Jönköpings ordningsföreskrifter (pdf)",
+          "url": "https://www.jonkoping.se/download/18.74fef9ab15548f0b80037845/1757400747923/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20J%C3%B6nk%C3%B6pings%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, i parker brukar det gå bra även vid eldningsförbud.",
+      "villkor": [
+        "Eldningsförbud gäller i skog och mark, och normalt inte i bebyggda områden och parker. Kontrollera alltid vad som gäller just då.",
+        "Ordningsföreskrifterna nämner inte grillning."
+      ],
+      "kallor": [
+        {
+          "namn": "Jönköpings kommun om eldningsförbud",
+          "url": "https://www.jonkoping.se/bygga-bo--miljo/brandsakerhet-eldning-och-sotning/elda-utomhus-regler-vid-eldning-utomhus/vad-innebar-eldningsforbud"
+        },
         {
           "namn": "Jönköpings ordningsföreskrifter (pdf)",
           "url": "https://www.jonkoping.se/download/18.74fef9ab15548f0b80037845/1757400747923/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20J%C3%B6nk%C3%B6pings%20kommun.pdf"

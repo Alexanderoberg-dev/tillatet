@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vetlanda.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Vetlandas ordningsföreskrifter (pdf)",
-          "url": "https://vetlanda.se/download/18.7150ddee18e85ff00c53691/1712156015507/Ordningsf%C3%B6reskrifter,%20lokala.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Vetlanda och på några andra platser.",
@@ -30,11 +16,39 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Vetlanda och på några andra platser.",
+      "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
+        "Området omfattar bland annat Bäckagården, Forngården och Kvarndammen. Kartor finns i bilaga 1 och 2.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Vetlandas ordningsföreskrifter (pdf)",
+          "url": "https://vetlanda.se/download/18.7150ddee18e85ff00c53691/1712156015507/Ordningsf%C3%B6reskrifter,%20lokala.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Koppel gäller på all offentlig plats och på områden som kommunen jämställer med det."
+      ],
+      "kallor": [
+        {
+          "namn": "Vetlandas ordningsföreskrifter (pdf)",
+          "url": "https://vetlanda.se/download/18.7150ddee18e85ff00c53691/1712156015507/Ordningsf%C3%B6reskrifter,%20lokala.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Vetlanda.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -64,6 +78,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Vetlandas ordningsföreskrifter (pdf)",
+          "url": "https://vetlanda.se/download/18.7150ddee18e85ff00c53691/1712156015507/Ordningsf%C3%B6reskrifter,%20lokala.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vetlanda.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

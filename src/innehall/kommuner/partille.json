@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Partille.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Partilles ordningsföreskrifter (pdf)",
-          "url": "https://www.partille.se/siteassets/kommun--politik/styrdokument/lokala-ordningsforeskrifter-for-partille-kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Partille.",
@@ -31,6 +17,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Partilles ordningsföreskrifter (pdf)",
+          "url": "https://www.partille.se/siteassets/kommun--politik/styrdokument/lokala-ordningsforeskrifter-for-partille-kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser och tider.",
@@ -38,6 +39,20 @@
         "Koppel gäller i centrala Partille, på Björndammens, Furulunds och Vallhamra torg och på begravningsplatser.",
         "Hundar får inte vara på lekplatser, eller på Kåsjöbadet och Humlebadet i maj–september.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Partilles ordningsföreskrifter (pdf)",
+          "url": "https://www.partille.se/siteassets/kommun--politik/styrdokument/lokala-ordningsforeskrifter-for-partille-kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på två av baden i maj–september.",
+      "villkor": [
+        "Hundar får inte vara på lekplatser, eller på Kåsjöbadet och Humlebadet i maj–september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -67,6 +82,20 @@
       "villkor": [
         "Länsstyrelsen upphävde kommunens campingförbud i oktober 2024.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Partilles ordningsföreskrifter (pdf)",
+          "url": "https://www.partille.se/siteassets/kommun--politik/styrdokument/lokala-ordningsforeskrifter-for-partille-kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Partille.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

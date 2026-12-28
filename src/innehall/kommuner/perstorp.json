@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Perstorp.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Perstorps ordningsföreskrifter (pdf)",
-          "url": "https://www.perstorp.se/download/18.bbcdfa172274bb5b463a1/1609248509406/Ordningsf%C3%B6reskrifter%20Perstorps%20kommun20.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte på vissa platser i centrala Perstorp.",
@@ -29,12 +15,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Perstorps ordningsföreskrifter (pdf)",
+          "url": "https://www.perstorp.se/download/18.bbcdfa172274bb5b463a1/1609248509406/Ordningsf%C3%B6reskrifter%20Perstorps%20kommun20.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte inom detaljplanelagt område.",
       "villkor": [
         "Hundar får inte vara på begravningsplatser och lekplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Perstorps ordningsföreskrifter (pdf)",
+          "url": "https://www.perstorp.se/download/18.bbcdfa172274bb5b463a1/1609248509406/Ordningsf%C3%B6reskrifter%20Perstorps%20kommun20.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Perstorp.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -63,6 +77,20 @@
       "status": "nej",
       "kort": "Nej, du får bara campa på platser som är avsedda för det.",
       "villkor": [],
+      "kallor": [
+        {
+          "namn": "Perstorps ordningsföreskrifter (pdf)",
+          "url": "https://www.perstorp.se/download/18.bbcdfa172274bb5b463a1/1609248509406/Ordningsf%C3%B6reskrifter%20Perstorps%20kommun20.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Perstorp.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
       "kallor": [
         {
           "namn": "Perstorps ordningsföreskrifter (pdf)",

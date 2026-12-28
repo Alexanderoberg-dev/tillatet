@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kinda.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Kisa.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Området står i kommunens ordningsföreskrifter.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,12 +15,12 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte i centrala Kisa.",
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Kinda även gäller folköl.",
       "villkor": [
-        "Området står i kommunens ordningsföreskrifter.",
-        "Serveringar med tillstånd är undantagna."
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {
@@ -37,6 +37,20 @@
         "I parker gäller koppel 30 april–30 september.",
         "Hundar får inte vara på begravningsplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Kindas ordningsföreskrifter (pdf)",
+          "url": "https://www.kinda.se/download/18.53ab0bdd16f54d6682e2f95/1577695066147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Kinda%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel på Åsundabadet och Hornåbergs bad.",
+      "villkor": [
+        "Koppel gäller på lekplatser, idrottsplatser, campingplatser, motionsspår, Åsundabadet och Hornåbergs bad och vid torghandel.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -67,6 +81,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Kindas ordningsföreskrifter (pdf)",
+          "url": "https://www.kinda.se/download/18.53ab0bdd16f54d6682e2f95/1577695066147/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Kinda%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kinda.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Finspång.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Finspångs ordningsföreskrifter (pdf)",
-          "url": "https://finspang.se/download/18.6ad0d7d9176843208611ce17/1609255665140/Lokala%20ordningsf%C3%B6reskrifter.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Finspång.",
@@ -30,12 +16,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Finspång även gäller folköl.",
+      "villkor": [
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Finspångs ordningsföreskrifter (pdf)",
+          "url": "https://finspang.se/download/18.6ad0d7d9176843208611ce17/1609255665140/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på gator, torg och i parker.",
       "villkor": [
         "Koppel gäller också på gång- och cykelbanor, badplatser i tätort, begravningsplatser och motionsspår.",
         "Hundar får inte vara där det är torghandel."
+      ],
+      "kallor": [
+        {
+          "namn": "Finspångs ordningsföreskrifter (pdf)",
+          "url": "https://finspang.se/download/18.6ad0d7d9176843208611ce17/1609255665140/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel på badplatser i tätort.",
+      "villkor": [
+        "Koppel gäller också på gång- och cykelbanor, badplatser i tätort, begravningsplatser och motionsspår.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +78,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Finspångs ordningsföreskrifter (pdf)",
+          "url": "https://finspang.se/download/18.6ad0d7d9176843208611ce17/1609255665140/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Finspång.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

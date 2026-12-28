@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sollefteå.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Sollefteås ordningsföreskrifter (pdf)",
-          "url": "https://www.solleftea.se/download/18.10f7270b1a12f688cbe577/1792482064697/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter,%20KF%202026-09-28%20%C2%A7%2079.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "nej",
       "kort": "Nej, inte på offentlig plats i tätorterna.",
@@ -29,12 +15,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Sollefteå även gäller folköl.",
+      "villkor": [
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Sollefteås ordningsföreskrifter (pdf)",
+          "url": "https://www.solleftea.se/download/18.10f7270b1a12f688cbe577/1792482064697/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter,%20KF%202026-09-28%20%C2%A7%2079.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
       "villkor": [
         "Koppel gäller på motionsspår och badplatser och i skidbackar.",
         "Vissa anläggningar har egna regler som är skyltade på platsen."
+      ],
+      "kallor": [
+        {
+          "namn": "Sollefteås ordningsföreskrifter (pdf)",
+          "url": "https://www.solleftea.se/download/18.10f7270b1a12f688cbe577/1792482064697/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter,%20KF%202026-09-28%20%C2%A7%2079.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel.",
+      "villkor": [
+        "Koppel gäller på motionsspår och badplatser och i skidbackar.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +80,20 @@
         "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
         "Camping är också förbjuden på parkeringen på Hallstaberget och vid Bruksån, Övergård och kraftverket i Sollefteå.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Sollefteås ordningsföreskrifter (pdf)",
+          "url": "https://www.solleftea.se/download/18.10f7270b1a12f688cbe577/1792482064697/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter,%20KF%202026-09-28%20%C2%A7%2079.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sollefteå.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

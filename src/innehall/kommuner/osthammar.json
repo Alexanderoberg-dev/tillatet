@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Östhammar.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Östhammars ordningsföreskrifter (pdf)",
-          "url": "https://www.osthammar.se/globalassets/dokument/ordningsregler-och-foreskrifter/lokala-ordningsforeskrifter-for-osthammars-kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i tätorternas centrum.",
@@ -30,12 +16,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Östhammars ordningsföreskrifter (pdf)",
+          "url": "https://www.osthammar.se/globalassets/dokument/ordningsregler-och-foreskrifter/lokala-ordningsforeskrifter-for-osthammars-kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser och tider.",
       "villkor": [
         "På kommunens badplatser är hundar välkomna i koppel, men de får inte bada där 1 maj–30 september.",
         "Föreskrifterna har inget allmänt koppeltvång, men du måste ha kontroll över hunden."
+      ],
+      "kallor": [
+        {
+          "namn": "Östhammars ordningsföreskrifter (pdf)",
+          "url": "https://www.osthammar.se/globalassets/dokument/ordningsregler-och-foreskrifter/lokala-ordningsforeskrifter-for-osthammars-kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel, och inte bada på sommaren.",
+      "villkor": [
+        "På kommunens badplatser är hundar välkomna i koppel, men de får inte bada där 1 maj–30 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +80,20 @@
       "villkor": [
         "Inom detaljplanerat område får du bara campa på utpekade platser i Hargshamn, Östhammar, Österbybruk, Öregrund, Sunnanö och på Gräsö. Kartor finns i bilaga 6–11.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Östhammars ordningsföreskrifter (pdf)",
+          "url": "https://www.osthammar.se/globalassets/dokument/ordningsregler-och-foreskrifter/lokala-ordningsforeskrifter-for-osthammars-kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Östhammar.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

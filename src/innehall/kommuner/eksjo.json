@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Eksjö.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Eksjö.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin, starköl och folköl är förbjudet inom centrumringen, det vill säga Järnvägsgatan, Regementsgatan, Grenadjärgatan och Västerlånggatan, och vid Storegårdsgatan.",
+        "Vid Sjöängen gäller förbudet 30 april–30 september.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,10 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Eksjö.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Sprit, vin, starköl och folköl är förbjudet inom centrumringen, det vill säga Järnvägsgatan, Regementsgatan, Grenadjärgatan och Västerlånggatan, och vid Storegårdsgatan.",
         "Vid Sjöängen gäller förbudet 30 april–30 september.",
         "Serveringar med tillstånd är undantagna."
@@ -37,6 +39,20 @@
         "Koppel gäller på motionsspår, lekplatser och kyrkogårdar, i parker och vid torghandel.",
         "På kommunens badplatser gäller koppel, och hundar får inte bada där.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Eksjös ordningsföreskrifter (pdf)",
+          "url": "https://eksjo.se/download/18.d58e0d11882855c24894d7/1685350863685/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel, och hunden får inte bada.",
+      "villkor": [
+        "På kommunens badplatser gäller koppel, och hundar får inte bada där.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +82,20 @@
       "villkor": [
         "Du får bara campa på platser som kommunen har upplåtit för det.",
         "Det gäller också att sova i bil, husbil eller husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Eksjös ordningsföreskrifter (pdf)",
+          "url": "https://eksjo.se/download/18.d58e0d11882855c24894d7/1685350863685/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Eksjö.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

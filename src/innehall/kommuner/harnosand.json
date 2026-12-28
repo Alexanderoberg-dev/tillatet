@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Härnösand.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Härnösand.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Förbudet gäller bland annat Mellanholmen och Stadsparken. Kartan finns i föreskrifterna.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,12 +15,12 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte i centrala Härnösand.",
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Härnösand även gäller folköl.",
       "villkor": [
-        "Förbudet gäller bland annat Mellanholmen och Stadsparken. Kartan finns i föreskrifterna.",
-        "Serveringar med tillstånd är undantagna."
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {
@@ -36,6 +36,19 @@
         "Kommunens hundrastplatser är undantagna.",
         "Hundar får inte rastas på begravningsplatser och kyrkogårdar.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Härnösands ordningsföreskrifter (pdf)",
+          "url": "https://harnosand.se/download/18.580e43d7163221b2781b6d84/1602671300354/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20H%C3%A4rn%C3%B6sands%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Härnösand.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -65,6 +78,20 @@
       "villkor": [
         "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Härnösands ordningsföreskrifter (pdf)",
+          "url": "https://harnosand.se/download/18.580e43d7163221b2781b6d84/1602671300354/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20H%C3%A4rn%C3%B6sands%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Härnösand.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

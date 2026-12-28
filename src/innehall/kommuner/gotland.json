@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker på Gotland.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Visby och på vissa andra platser.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Förbudet gäller också i bland annat Hemse. Kartor finns i föreskrifternas bilagor.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,13 +16,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte i centrala Visby och på vissa andra platser.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Drycker över 3,5 procent är förbjudna där.",
-        "Förbudet gäller också i bland annat Hemse. Kartor finns i föreskrifternas bilagor.",
-        "Serveringar med tillstånd är undantagna."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -38,6 +39,19 @@
         "I andra parker gäller koppel 1 maj–30 september.",
         "Hundar får inte vara på lekplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Region Gotlands ordningsföreskrifter",
+          "url": "https://dokument.gotland.se/IntegrationService.svc/doc/content/14319"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser på Gotland.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -67,6 +81,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Du får bara övernatta utomhus på platser som är upplåtna för det."
+      ],
+      "kallor": [
+        {
+          "namn": "Region Gotlands ordningsföreskrifter",
+          "url": "https://dokument.gotland.se/IntegrationService.svc/doc/content/14319"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker på Gotland.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

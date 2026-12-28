@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mönsterås.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Mönsterås ordningsföreskrifter (pdf)",
-          "url": "https://www.monsteras.se/app/uploads/2025/09/Lokala-ordningsforeskrifter-antagna-20250616_komprimerad.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Mönsterås och Blomstermåla.",
@@ -29,12 +15,42 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Mönsterås ordningsföreskrifter (pdf)",
+          "url": "https://www.monsteras.se/app/uploads/2025/09/Lokala-ordningsforeskrifter-antagna-20250616_komprimerad.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Koppel gäller också på badplatser och lekplatser, utom på hundbad.",
         "Hundar får inte vara på kommunens badplatser 15 maj–15 september, utom på hundbad."
+      ],
+      "kallor": [
+        {
+          "namn": "Mönsterås ordningsföreskrifter (pdf)",
+          "url": "https://www.monsteras.se/app/uploads/2025/09/Lokala-ordningsforeskrifter-antagna-20250616_komprimerad.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 15 maj–15 september.",
+      "villkor": [
+        "Koppel gäller också på badplatser och lekplatser, utom på hundbad.",
+        "Hundar får inte vara på kommunens badplatser 15 maj–15 september, utom på hundbad.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -67,6 +83,20 @@
       "villkor": [
         "Undantag finns där marken är upplåten för camping.",
         "Det gäller också att sova i bil, husbil eller husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Mönsterås ordningsföreskrifter (pdf)",
+          "url": "https://www.monsteras.se/app/uploads/2025/09/Lokala-ordningsforeskrifter-antagna-20250616_komprimerad.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mönsterås.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

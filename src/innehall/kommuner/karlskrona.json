@@ -1,29 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Kommunens sidor ger inget tydligt svar om egen grill i parker.",
-      "villkor": [
-        "Räddningstjänsten skriver att du behöver markägarens tillstånd för att elda på mark som inte är din.",
-        "De skriver också att det brukar gå bra att grilla i parker, även vid eldningsförbud.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Karlskrona kommun om att elda och grilla ute",
-          "url": "https://www.karlskrona.se/raddningstjansten/din-sakerhet/elda-eller-grilla-ute/"
-        },
-        {
-          "namn": "Karlskrona kommun om eldningsförbud",
-          "url": "https://www.karlskrona.se/raddningstjansten/din-sakerhet/eldningsforbud/"
-        },
-        {
-          "namn": "Karlskronas ordningsföreskrifter",
-          "url": "https://www.karlskrona.se/kommun-och-politik/sa-fungerar-kommunen/forfattningssamling/lokala-ordningsf%C3%B6reskrifter/"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte på Trossö och vid Amiralen.",
@@ -38,12 +15,42 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlskronas ordningsföreskrifter",
+          "url": "https://www.karlskrona.se/kommun-och-politik/sa-fungerar-kommunen/forfattningssamling/lokala-ordningsf%C3%B6reskrifter/"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
       "villkor": [
         "Koppel gäller på Trossö med omnejd, och på begravningsplatser, badplatser, campingplatser, idrottsplatser, motionsspår och lekplatser.",
         "Hundar får inte bada på badplatser 15 maj–15 september klockan 08.00–20.00, utom på hundbaden på Långö, Dragsö och Hästö."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlskronas ordningsföreskrifter",
+          "url": "https://www.karlskrona.se/kommun-och-politik/sa-fungerar-kommunen/forfattningssamling/lokala-ordningsf%C3%B6reskrifter/"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel, och inte bada på dagen på sommaren.",
+      "villkor": [
+        "Koppel gäller på Trossö med omnejd, och på begravningsplatser, badplatser, campingplatser, idrottsplatser, motionsspår och lekplatser.",
+        "Hundar får inte bada på badplatser 15 maj–15 september klockan 08.00–20.00, utom på hundbaden på Långö, Dragsö och Hästö.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -76,6 +83,29 @@
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
       ],
       "kallor": [
+        {
+          "namn": "Karlskronas ordningsföreskrifter",
+          "url": "https://www.karlskrona.se/kommun-och-politik/sa-fungerar-kommunen/forfattningssamling/lokala-ordningsf%C3%B6reskrifter/"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Kommunens sidor ger inget tydligt svar om egen grill i parker.",
+      "villkor": [
+        "Räddningstjänsten skriver att du behöver markägarens tillstånd för att elda på mark som inte är din.",
+        "De skriver också att det brukar gå bra att grilla i parker, även vid eldningsförbud.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlskrona kommun om att elda och grilla ute",
+          "url": "https://www.karlskrona.se/raddningstjansten/din-sakerhet/elda-eller-grilla-ute/"
+        },
+        {
+          "namn": "Karlskrona kommun om eldningsförbud",
+          "url": "https://www.karlskrona.se/raddningstjansten/din-sakerhet/eldningsforbud/"
+        },
         {
           "namn": "Karlskronas ordningsföreskrifter",
           "url": "https://www.karlskrona.se/kommun-och-politik/sa-fungerar-kommunen/forfattningssamling/lokala-ordningsf%C3%B6reskrifter/"

@@ -1,24 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "På badplatser får du bara grilla på fasta grillplatser. För parker har vi inte hittat någon regel.",
-      "villkor": [
-        "Engångsgrillar är inte tillåtna på andra ställen vid stadens badplatser.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Västerås stad om badplatser",
-          "url": "https://www.vasteras.se/uppleva-och-gora/idrott-motion-och-friluftsliv/bad-badhus-och-simning.html"
-        },
-        {
-          "namn": "Västerås ordningsföreskrifter (pdf)",
-          "url": "https://www.vasteras.se/download/18.5ce3063193901478b41403b/1733725967223/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4ster%C3%A5s%20241209.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrum och på flera andra platser.",
@@ -34,12 +16,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Västerås ordningsföreskrifter (pdf)",
+          "url": "https://www.vasteras.se/download/18.5ce3063193901478b41403b/1733725967223/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4ster%C3%A5s%20241209.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentliga platser i tätorterna.",
       "villkor": [
         "Koppel gäller på offentliga platser inom detaljplanerat område och i motionsspåren. Naturreservat har egna regler.",
         "Hundar får inte vara på badplatser 15 maj–15 september, utom på hundbad."
+      ],
+      "kallor": [
+        {
+          "namn": "Västerås ordningsföreskrifter (pdf)",
+          "url": "https://www.vasteras.se/download/18.5ce3063193901478b41403b/1733725967223/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4ster%C3%A5s%20241209.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 15 maj–15 september.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 15 maj–15 september, utom på hundbad.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -70,6 +81,24 @@
         "Förbudet gäller också stadens badplatser, idrottsplatser och motionsspår."
       ],
       "kallor": [
+        {
+          "namn": "Västerås ordningsföreskrifter (pdf)",
+          "url": "https://www.vasteras.se/download/18.5ce3063193901478b41403b/1733725967223/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4ster%C3%A5s%20241209.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "På badplatser får du bara grilla på fasta grillplatser. För parker har vi inte hittat någon regel.",
+      "villkor": [
+        "Engångsgrillar är inte tillåtna på andra ställen vid stadens badplatser.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Västerås stad om badplatser",
+          "url": "https://www.vasteras.se/uppleva-och-gora/idrott-motion-och-friluftsliv/bad-badhus-och-simning.html"
+        },
         {
           "namn": "Västerås ordningsföreskrifter (pdf)",
           "url": "https://www.vasteras.se/download/18.5ce3063193901478b41403b/1733725967223/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4ster%C3%A5s%20241209.pdf"

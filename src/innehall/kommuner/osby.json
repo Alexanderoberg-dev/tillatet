@@ -1,12 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Osby.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom vissa områden.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 2,8 procent är förbjudna inom de områden som är markerade på kartorna i bilaga 1–3, utom på serveringar."
       ],
       "kallor": [
         {
@@ -15,10 +14,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom vissa områden.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Drycker över 2,8 procent är förbjudna inom de områden som är markerade på kartorna i bilaga 1–3, utom på serveringar."
       ],
       "kallor": [
@@ -35,6 +35,20 @@
         "Koppel gäller på gångbanor, gator och torg och i parker i Osby, Lönsboda, Killeberg, Hökön och Visseltofta.",
         "Koppel gäller också på lekplatser, badplatser och motionsslingor med elljus.",
         "Hundar får inte vara på begravningsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Osbys ordningsföreskrifter (pdf)",
+          "url": "https://www.osby.se/download/18.50544c211605519723d1f2e0/1797496054955/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel.",
+      "villkor": [
+        "Koppel gäller också på lekplatser, badplatser och motionsslingor med elljus.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -62,6 +76,20 @@
       "status": "nej",
       "kort": "Nej, bara på campingplatsen i Ebbarp och i begränsad omfattning vid Hjärtasjöbadet i Lönsboda.",
       "villkor": [],
+      "kallor": [
+        {
+          "namn": "Osbys ordningsföreskrifter (pdf)",
+          "url": "https://www.osby.se/download/18.50544c211605519723d1f2e0/1797496054955/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Osby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
       "kallor": [
         {
           "namn": "Osbys ordningsföreskrifter (pdf)",

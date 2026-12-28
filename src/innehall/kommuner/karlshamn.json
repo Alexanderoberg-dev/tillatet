@@ -1,21 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Karlshamn.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Vid eldningsförbud kan det vara förbjudet att grilla även på egen tomt.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Karlshamns ordningsföreskrifter (pdf)",
-          "url": "https://www.karlshamn.se/wp-content/uploads/4.1-Lokala-ordningsforeskrifter-2022-11-07.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Karlshamn.",
@@ -30,12 +15,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlshamns ordningsföreskrifter (pdf)",
+          "url": "https://www.karlshamn.se/wp-content/uploads/4.1-Lokala-ordningsforeskrifter-2022-11-07.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
       "villkor": [
         "Koppel gäller i parker, på idrottsplatser, elljusspår och kyrkogårdar, vid torghandel och på parkeringar vid skolor och förskolor.",
         "Hundar får inte vara på lekplatser, skolgårdar och förskolegårdar, eller på badplatser där det finns en skylt om hundförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlshamns ordningsföreskrifter (pdf)",
+          "url": "https://www.karlshamn.se/wp-content/uploads/4.1-Lokala-ordningsforeskrifter-2022-11-07.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte där det finns en skylt om hundförbud.",
+      "villkor": [
+        "Hundar får inte vara på lekplatser, skolgårdar och förskolegårdar, eller på badplatser där det finns en skylt om hundförbud.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +79,21 @@
       "villkor": [
         "Undantag gäller uppmärkta ställplatser, eller om du har fått kommunens tillstånd.",
         "Förbudet gäller tält, husvagn och husbil."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlshamns ordningsföreskrifter (pdf)",
+          "url": "https://www.karlshamn.se/wp-content/uploads/4.1-Lokala-ordningsforeskrifter-2022-11-07.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Karlshamn.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Vid eldningsförbud kan det vara förbjudet att grilla även på egen tomt.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

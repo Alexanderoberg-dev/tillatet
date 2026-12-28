@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Jokkmokk.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Jokkmokks ordningsföreskrifter",
-          "url": "https://www.jokkmokk.se/kommun-och-politik/kommunala-fastigheter-och-mark/ordningsfoereskrifter/"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Jokkmokk.",
@@ -30,12 +16,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Jokkmokks ordningsföreskrifter",
+          "url": "https://www.jokkmokk.se/kommun-och-politik/kommunala-fastigheter-och-mark/ordningsfoereskrifter/"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Koppel gäller hela året, också på lekplatser och i tätorterna.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Jokkmokks ordningsföreskrifter",
+          "url": "https://www.jokkmokk.se/kommun-och-politik/kommunala-fastigheter-och-mark/ordningsfoereskrifter/"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Jokkmokk.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -65,6 +79,20 @@
       "kort": "Nej, bara på platser som är avsedda för camping.",
       "villkor": [
         "I naturen gäller allemansrätten och egna regler i nationalparker och naturreservat."
+      ],
+      "kallor": [
+        {
+          "namn": "Jokkmokks ordningsföreskrifter",
+          "url": "https://www.jokkmokk.se/kommun-och-politik/kommunala-fastigheter-och-mark/ordningsfoereskrifter/"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Jokkmokk.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

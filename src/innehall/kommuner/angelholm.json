@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i Ängelholms parker.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser i Ängelholms tätort.",
       "villkor": [
-        "På stränder får du bara elda på särskilda eldningsplatser, och aldrig vid sandklitterna.",
-        "Fråga kommunen om du vill vara säker."
+        "Platserna visas på kartan i bilaga 2. Serveringar med tillstånd är undantagna.",
+        "Förbudet gäller också gång- och cykelvägen från Kullavägen till ishallen, och parkeringarna runt arenan."
       ],
       "kallor": [
         {
@@ -15,12 +15,12 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte på vissa platser i Ängelholms tätort.",
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Ängelholm även gäller folköl.",
       "villkor": [
-        "Platserna visas på kartan i bilaga 2. Serveringar med tillstånd är undantagna.",
-        "Förbudet gäller också gång- och cykelvägen från Kullavägen till ishallen, och parkeringarna runt arenan."
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {
@@ -36,6 +36,20 @@
         "Koppel gäller på begravningsplatser, idrottsplatser och lekplatser.",
         "15 maj–15 september får hundar bara vara på tre strandsträckor: vid Hunnabadet, nedanför Friluftsbadet i Vejbystrand och söder om södra pirarmen.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Ängelholms ordningsföreskrifter (pdf)",
+          "url": "https://www.engelholm.se/download/18.1855d43719e967fe0e54d2e/1789136721906/Fastst%C3%A4llandeversion%20Lokala%20ordningsf%C3%B6reskrifter%20Beslutad%20KF%20260831.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på tre strandsträckor på sommaren.",
+      "villkor": [
+        "15 maj–15 september får hundar bara vara på tre strandsträckor: vid Hunnabadet, nedanför Friluftsbadet i Vejbystrand och söder om södra pirarmen.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +79,20 @@
       "villkor": [
         "Det gäller också att sova utomhus.",
         "Undantag finns på anvisade platser, till exempel ställplatser för husbil."
+      ],
+      "kallor": [
+        {
+          "namn": "Ängelholms ordningsföreskrifter (pdf)",
+          "url": "https://www.engelholm.se/download/18.1855d43719e967fe0e54d2e/1789136721906/Fastst%C3%A4llandeversion%20Lokala%20ordningsf%C3%B6reskrifter%20Beslutad%20KF%20260831.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i Ängelholms parker.",
+      "villkor": [
+        "På stränder får du bara elda på särskilda eldningsplatser, och aldrig vid sandklitterna.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

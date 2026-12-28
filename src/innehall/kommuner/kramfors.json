@@ -1,12 +1,14 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kramfors.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorternas centrum.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Även folköl är förbjudet där.",
+        "Det gäller i Kramfors, Bollstabruk, Nyland, Ullånger, Docksta och Nordingrå.",
+        "I hela kommunen gäller förbudet begravningsplatser, idrottsplatser, lekplatser och skolområden.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +17,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i tätorternas centrum.",
       "villkor": [
-        "Även folköl är förbjudet där.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Det gäller i Kramfors, Bollstabruk, Nyland, Ullånger, Docksta och Nordingrå.",
         "I hela kommunen gäller förbudet begravningsplatser, idrottsplatser, lekplatser och skolområden.",
         "Serveringar med tillstånd är undantagna."
@@ -37,6 +39,19 @@
       "villkor": [
         "Koppel gäller också på motionsspår.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Kramfors ordningsföreskrifter (pdf)",
+          "url": "https://www.kramfors.se/download/18.6462cb621623df1197732af4/1522247709316/Lokal-ordningsf%C3%B6reskrift-2018.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Kramfors.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -68,6 +83,20 @@
       "villkor": [
         "Camping är förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Kramfors ordningsföreskrifter (pdf)",
+          "url": "https://www.kramfors.se/download/18.6462cb621623df1197732af4/1522247709316/Lokal-ordningsf%C3%B6reskrift-2018.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kramfors.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

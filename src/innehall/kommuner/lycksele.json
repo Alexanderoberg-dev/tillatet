@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Lycksele.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Lyckseles ordningsföreskrifter (pdf)",
-          "url": "https://www.lycksele.se/globalassets/dokument/6-kommun-och-politik/ovrigt-material/allmanna-lokala-ordningsforeskrifter-inklusive-riktinljer-och-avgifter-for-torgplatser---2026.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Lycksele.",
@@ -30,11 +16,39 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Lycksele.",
+      "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
+        "Kartan finns i bilaga 7.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Lyckseles ordningsföreskrifter (pdf)",
+          "url": "https://www.lycksele.se/globalassets/dokument/6-kommun-och-politik/ovrigt-material/allmanna-lokala-ordningsforeskrifter-inklusive-riktinljer-och-avgifter-for-torgplatser---2026.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats i tätorterna.",
       "villkor": [
         "Koppel gäller också på begravningsplatser, lekplatser och motionsspår."
+      ],
+      "kallor": [
+        {
+          "namn": "Lyckseles ordningsföreskrifter (pdf)",
+          "url": "https://www.lycksele.se/globalassets/dokument/6-kommun-och-politik/ovrigt-material/allmanna-lokala-ordningsforeskrifter-inklusive-riktinljer-och-avgifter-for-torgplatser---2026.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Lycksele.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -64,6 +78,20 @@
       "villkor": [
         "Camping är förbjuden i kommunens fritidsområden, utom på platser och tider som kommunen har bestämt.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Lyckseles ordningsföreskrifter (pdf)",
+          "url": "https://www.lycksele.se/globalassets/dokument/6-kommun-och-politik/ovrigt-material/allmanna-lokala-ordningsforeskrifter-inklusive-riktinljer-och-avgifter-for-torgplatser---2026.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Lycksele.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

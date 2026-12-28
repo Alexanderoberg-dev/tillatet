@@ -1,29 +1,26 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sölvesborg.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom ett markerat område.",
       "villkor": [
-        "Kommunen har fasta grillplatser på allmän mark.",
-        "Fråga kommunen om du vill vara säker."
+        "Sprit, vin och starköl är förbjudet inom området på kartan i bilaga 4, utom på uteserveringar."
       ],
       "kallor": [
-        {
-          "namn": "Sölvesborgs kommun om grillplatser",
-          "url": "https://solvesborg.se/uppleva-och-gora/friluftsliv/grillplatser.html"
-        },
         {
           "namn": "Sölvesborgs ordningsföreskrifter (pdf)",
           "url": "https://solvesborg.se/download/18.20c796bf194998f129f27251/1738337365794/FFS%206.1%20Lokala%20allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20-%20beslutad%20%2020250127.pdf"
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte inom ett markerat område.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Sprit, vin och starköl är förbjudet inom området på kartan i bilaga 4, utom på uteserveringar."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -38,6 +35,20 @@
       "villkor": [
         "Koppel gäller i parker och planteringar, på begravningsplatser, vid torghandel och kring Slottsruinen och Slottsudden.",
         "Hundar får inte vara på lekplatser och badplatser 1 april–31 augusti, utom på hundbaden i Hällevik och Tredenborg."
+      ],
+      "kallor": [
+        {
+          "namn": "Sölvesborgs ordningsföreskrifter (pdf)",
+          "url": "https://solvesborg.se/download/18.20c796bf194998f129f27251/1738337365794/FFS%206.1%20Lokala%20allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20-%20beslutad%20%2020250127.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 april–31 augusti.",
+      "villkor": [
+        "Hundar får inte vara på lekplatser och badplatser 1 april–31 augusti, utom på hundbaden i Hällevik och Tredenborg.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -72,6 +83,24 @@
         "Förbudet gäller också badplatser och idrottsplatser."
       ],
       "kallor": [
+        {
+          "namn": "Sölvesborgs ordningsföreskrifter (pdf)",
+          "url": "https://solvesborg.se/download/18.20c796bf194998f129f27251/1738337365794/FFS%206.1%20Lokala%20allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20-%20beslutad%20%2020250127.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sölvesborg.",
+      "villkor": [
+        "Kommunen har fasta grillplatser på allmän mark.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Sölvesborgs kommun om grillplatser",
+          "url": "https://solvesborg.se/uppleva-och-gora/friluftsliv/grillplatser.html"
+        },
         {
           "namn": "Sölvesborgs ordningsföreskrifter (pdf)",
           "url": "https://solvesborg.se/download/18.20c796bf194998f129f27251/1738337365794/FFS%206.1%20Lokala%20allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20-%20beslutad%20%2020250127.pdf"

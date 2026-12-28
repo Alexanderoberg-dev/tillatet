@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Boxholm.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på några andra platser.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Alkohol är förbjudet i centrum, vid resecentrum och skateparken, i Dalstorp och på Timmeröbadet.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,12 +15,12 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte i centrum och på några andra platser.",
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Boxholm även gäller folköl.",
       "villkor": [
-        "Alkohol är förbjudet i centrum, vid resecentrum och skateparken, i Dalstorp och på Timmeröbadet.",
-        "Serveringar med tillstånd är undantagna."
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {
@@ -36,6 +36,19 @@
         "Koppel gäller i motionsspåren vid Motionsgården, Österskogen och Strålsnäs.",
         "Hundar får inte rastas på begravningsplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Boxholms ordningsföreskrifter (pdf)",
+          "url": "https://www.boxholm.se/download/18.6b494d4219cf58cce7883b/1773654850388/Lokala%20ordningsf%C3%B6reskrifter_6.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Boxholm.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -64,6 +77,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Undantag är Timmeröbadet och Malexanders badplats."
+      ],
+      "kallor": [
+        {
+          "namn": "Boxholms ordningsföreskrifter (pdf)",
+          "url": "https://www.boxholm.se/download/18.6b494d4219cf58cce7883b/1773654850388/Lokala%20ordningsf%C3%B6reskrifter_6.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Boxholm.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

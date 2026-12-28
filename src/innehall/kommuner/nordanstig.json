@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nordanstig.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Nordanstigs ordningsföreskrifter",
-          "url": "https://nordanstig.se/startsida/sidor/kommun-och-politik/forvaltning/lokala-foreskrifter.html"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i samhällenas centrum och på badplatser.",
@@ -30,12 +16,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordanstigs ordningsföreskrifter",
+          "url": "https://nordanstig.se/startsida/sidor/kommun-och-politik/forvaltning/lokala-foreskrifter.html"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats i tätorterna.",
       "villkor": [
         "Koppel gäller också på lekplatser, motionsspår och begravningsplatser och i vissa naturreservat.",
         "Hundar får inte vara på badplatser 15 maj–15 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordanstigs ordningsföreskrifter",
+          "url": "https://nordanstig.se/startsida/sidor/kommun-och-politik/forvaltning/lokala-foreskrifter.html"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 15 maj–15 september.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 15 maj–15 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +81,20 @@
         "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
         "Camping är också förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordanstigs ordningsföreskrifter",
+          "url": "https://nordanstig.se/startsida/sidor/kommun-och-politik/forvaltning/lokala-foreskrifter.html"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nordanstig.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

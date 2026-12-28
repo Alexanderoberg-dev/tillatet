@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kungälv.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Kungälvs ordningsföreskrifter (pdf)",
-          "url": "https://www.kungalv.se/siteassets/dokument/kommun-och-politik/styrdokument/trafik-gata-hamn-park/allmanna-lokala-ordningsforeskrifter-2024.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i markerade områden i Kungälv, Ytterby och Marstrand.",
@@ -30,12 +16,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Kungälvs ordningsföreskrifter (pdf)",
+          "url": "https://www.kungalv.se/siteassets/dokument/kommun-och-politik/styrdokument/trafik-gata-hamn-park/allmanna-lokala-ordningsforeskrifter-2024.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på gång- och cykelbanor, torg och i parker.",
       "villkor": [
         "Koppel gäller också på lekplatser, bollplaner och begravningsplatser.",
         "Hundar får inte vara på badplatser och lekplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Kungälvs ordningsföreskrifter (pdf)",
+          "url": "https://www.kungalv.se/siteassets/dokument/kommun-och-politik/styrdokument/trafik-gata-hamn-park/allmanna-lokala-ordningsforeskrifter-2024.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på badplatser och lekplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +80,20 @@
       "villkor": [
         "Förbudet gäller inom detaljplanerat område och på Koön, Marstrandsön, badplatser och i Fontins naturreservat.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Kungälvs ordningsföreskrifter (pdf)",
+          "url": "https://www.kungalv.se/siteassets/dokument/kommun-och-politik/styrdokument/trafik-gata-hamn-park/allmanna-lokala-ordningsforeskrifter-2024.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kungälv.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

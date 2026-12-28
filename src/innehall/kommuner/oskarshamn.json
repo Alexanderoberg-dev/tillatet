@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Oskarshamn.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på några andra platser.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 2,25 procent är förbjudna i centrala Oskarshamn, vid Norra hamnen och i ett par områden till. Även folköl omfattas. Kartor finns i bilaga 1 och 2.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,10 +15,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrum och på några andra platser.",
       "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Drycker över 2,25 procent är förbjudna i centrala Oskarshamn, vid Norra hamnen och i ett par områden till. Även folköl omfattas. Kartor finns i bilaga 1 och 2.",
         "Serveringar med tillstånd är undantagna."
       ],
@@ -35,6 +36,20 @@
       "villkor": [
         "Koppel gäller också på idrottsplatsen, vid Gunnarsö och Havslätt och i parkerna i Kolberga och Kolsö.",
         "Hundar får inte vara på begravningsplatser eller i Flanaden, och får inte bada på kommunens badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Oskarshamns ordningsföreskrifter (pdf)",
+          "url": "https://www.oskarshamn.se/globalassets/mer-om-kommunen/dokument/forfattningssamling/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men hunden får inte bada.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser eller i Flanaden, och får inte bada på kommunens badplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -63,6 +78,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Du får bara campa på platser som kommunen har upplåtit för det."
+      ],
+      "kallor": [
+        {
+          "namn": "Oskarshamns ordningsföreskrifter (pdf)",
+          "url": "https://www.oskarshamn.se/globalassets/mer-om-kommunen/dokument/forfattningssamling/lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Oskarshamn.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

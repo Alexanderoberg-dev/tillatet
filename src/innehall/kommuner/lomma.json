@@ -1,12 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i Lommas parker.",
+    "alkohol": {
+      "status": "ja",
+      "kort": "Ja. Kommunen har inte infört något alkoholförbud, så du får till exempel dricka vin på stranden.",
       "villkor": [
-        "Grillning finns inte med i kommunens lista över vad ordningsföreskrifterna gäller.",
-        "Fråga kommunen om du vill vara säker."
+        "Polisen kan ingripa om någon stör eller har druckit för mycket."
       ],
       "kallor": [
         {
@@ -15,11 +14,12 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja",
-      "kort": "Ja. Kommunen har inte infört något alkoholförbud, så du får till exempel dricka vin på stranden.",
+      "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
       "villkor": [
-        "Polisen kan ingripa om någon stör eller har druckit för mycket."
+        "Folköl är öl på högst 3,5 procent.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -34,6 +34,24 @@
       "villkor": [
         "Hundar får inte vara på badplatser med bryggor och sandstrand 1 maj–31 augusti.",
         "Naturreservaten har egna regler. I större delen av Södra Lommabukten är hundar förbjudna hela året."
+      ],
+      "kallor": [
+        {
+          "namn": "Lomma kommun om hundbad och koppel",
+          "url": "https://lomma.se/upplevaochgora/idrottmotionochfriluftsliv/friluftslivochmotion/hundrastplatser/hundbadplats.1067.html"
+        },
+        {
+          "namn": "Lomma kommun om ordningsregler",
+          "url": "https://lomma.se/kommunochpolitik/kommunfakta/ordningsregler.1283.html"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–31 augusti.",
+      "villkor": [
+        "Hundar får inte vara på badplatser med bryggor och sandstrand 1 maj–31 augusti.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -70,6 +88,20 @@
       "kort": "Kommunen har regler om camping, men vi har inte hittat vad de säger.",
       "villkor": [
         "Fråga kommunen innan du tältar."
+      ],
+      "kallor": [
+        {
+          "namn": "Lomma kommun om ordningsregler",
+          "url": "https://lomma.se/kommunochpolitik/kommunfakta/ordningsregler.1283.html"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i Lommas parker.",
+      "villkor": [
+        "Grillning finns inte med i kommunens lista över vad ordningsföreskrifterna gäller.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

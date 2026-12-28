@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nordmaling.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Nordmaling.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Även folköl är förbjudet där.",
+        "Alkohol är också förbjudet precis intill offentliga nöjestillställningar.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Nordmaling.",
       "villkor": [
-        "Även folköl är förbjudet där.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Alkohol är också förbjudet precis intill offentliga nöjestillställningar.",
         "Serveringar med tillstånd är undantagna."
       ],
@@ -38,6 +39,20 @@
         "15 maj–15 september gäller koppel också i centrum och på de platser som står i 3 §.",
         "Hundar får inte vara på begravningsplatser, badplatser och skidspår om inget annat är skyltat.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordmalings ordningsföreskrifter (pdf)",
+          "url": "https://nordmaling.se/download/18.475be63c1797613112670f/1622193646612/ALLM%C3%84NNA%20LOKALA%20ORDNINGSF%C3%96RESKRIFTER.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, om inget annat är skyltat.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser, badplatser och skidspår om inget annat är skyltat.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -68,6 +83,20 @@
         "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
         "Camping är också förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordmalings ordningsföreskrifter (pdf)",
+          "url": "https://nordmaling.se/download/18.475be63c1797613112670f/1622193646612/ALLM%C3%84NNA%20LOKALA%20ORDNINGSF%C3%96RESKRIFTER.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nordmaling.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

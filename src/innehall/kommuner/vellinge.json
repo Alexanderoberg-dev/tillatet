@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
+    "alkohol": {
       "status": "ja-men",
-      "kort": "Ja, på en egen grill men aldrig direkt på marken.",
+      "kort": "Ja, men inte på vissa torg och centrumområden.",
       "villkor": [
-        "På badplatser är grillning förbjuden klockan 10.00–16.00 under perioden 1 juni–31 augusti.",
-        "All eldning på stränderna är förbjuden."
+        "Sprit, vin och starköl är förbjudet på Stortorget i Vellinge, Bäckatorget i Skanör och Torget i Höllviken.",
+        "Förbudet gäller också området runt kommunhuset, Vanningen och Sundsgymnasiet i Vellinge."
       ],
       "kallor": [
         {
@@ -15,12 +15,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte på vissa torg och centrumområden.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Sprit, vin och starköl är förbjudet på Stortorget i Vellinge, Bäckatorget i Skanör och Torget i Höllviken.",
-        "Förbudet gäller också området runt kommunhuset, Vanningen och Sundsgymnasiet i Vellinge."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -36,6 +37,25 @@
         "Hundar får inte vara på badplatser 15 maj–31 augusti klockan 09.00–19.00.",
         "Vid Skanörs hamn finns ett hundbad som är öppet året om. Där gäller koppel 1 mars–31 oktober.",
         "På Måkläppen är hundar förbjudna hela året."
+      ],
+      "kallor": [
+        {
+          "namn": "Vellinge kommun om hundregler",
+          "url": "https://vellinge.se/bygga-och-bo/boendemiljo/djur/att-tanka-pa-som-hundagare"
+        },
+        {
+          "namn": "Vellinges ordningsföreskrifter",
+          "url": "https://vellinge.se/kommun-och-politik/kommunfakta/styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 15 maj–31 augusti klockan 09–19.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 15 maj–31 augusti klockan 09.00–19.00.",
+        "Vid Skanörs hamn finns ett hundbad som är öppet året om.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -70,6 +90,20 @@
       "villkor": [
         "Det gäller tält, husvagn, husbil och att sova utomhus.",
         "Undantag finns där marken är upplåten för camping."
+      ],
+      "kallor": [
+        {
+          "namn": "Vellinges ordningsföreskrifter",
+          "url": "https://vellinge.se/kommun-och-politik/kommunfakta/styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, på en egen grill men aldrig direkt på marken.",
+      "villkor": [
+        "På badplatser är grillning förbjuden klockan 10.00–16.00 under perioden 1 juni–31 augusti.",
+        "All eldning på stränderna är förbjuden."
       ],
       "kallor": [
         {

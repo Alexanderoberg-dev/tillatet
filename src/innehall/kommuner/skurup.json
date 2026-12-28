@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Skurup.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "I Skurup är sprit, vin och starköl förbjudet på Stortorget, Gågatan, Erikstorget, i Stadsparken, vid stationen och på friluftsbadet.",
+        "Förbudet gäller också stationen i Rydsgård, torget i Skivarp och kommunens idrottsplatser."
       ],
       "kallor": [
         {
@@ -15,12 +15,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte på vissa platser.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "I Skurup är sprit, vin och starköl förbjudet på Stortorget, Gågatan, Erikstorget, i Stadsparken, vid stationen och på friluftsbadet.",
-        "Förbudet gäller också stationen i Rydsgård, torget i Skivarp och kommunens idrottsplatser."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -36,6 +37,20 @@
         "Koppel gäller inom markerade områden i Skurup, Skivarp, Rydsgård och Abbekås.",
         "Koppel gäller 15 april–15 oktober på Bingsmarkens camping och stranden intill.",
         "Hundar får inte vara på badplatserna i Mossby och Mossbystrand 15 april–15 oktober, och aldrig på begravningsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Skurups ordningsföreskrifter (pdf)",
+          "url": "https://www.skurup.se/download/18.4325347919d9a4b4c3b4a6a0/1777034922380/KS%202025.297%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Skurups%20kommun,%20antagen%20av%20KF%202025-03-24,%20%C2%A7%2029%20(ny%20mall).pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Mossby och Mossbystrand 15 april–15 oktober.",
+      "villkor": [
+        "Hundar får inte vara på badplatserna i Mossby och Mossbystrand 15 april–15 oktober, och aldrig på begravningsplatser.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +79,20 @@
       "villkor": [
         "Det gäller tält, husvagn, husbil och att sova utomhus.",
         "Undantag finns där marken är upplåten för camping."
+      ],
+      "kallor": [
+        {
+          "namn": "Skurups ordningsföreskrifter (pdf)",
+          "url": "https://www.skurup.se/download/18.4325347919d9a4b4c3b4a6a0/1777034922380/KS%202025.297%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Skurups%20kommun,%20antagen%20av%20KF%202025-03-24,%20%C2%A7%2029%20(ny%20mall).pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Skurup.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

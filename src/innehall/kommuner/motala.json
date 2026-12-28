@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Motala.",
-      "villkor": [
-        "Vid Varamon, Jerusalemsbadet och Strandbadet får du 15 maj–15 september bara grilla på eldningsplatser eller med egen grill på anvisat område.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Motalas ordningsföreskrifter (pdf)",
-          "url": "https://www.motala.se/media/uploads/Allmanna-lokala-ordningsforeskrifter-for-Motala-kommun-med-bilagor.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Motala och på vissa andra platser.",
@@ -30,11 +16,40 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Motalas ordningsföreskrifter (pdf)",
+          "url": "https://www.motala.se/media/uploads/Allmanna-lokala-ordningsforeskrifter-for-Motala-kommun-med-bilagor.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på gator, torg och i parker.",
       "villkor": [
         "Koppel gäller också på gång- och cykelbanor, lekplatser, badplatser, begravningsplatser och flera motionsspår."
+      ],
+      "kallor": [
+        {
+          "namn": "Motalas ordningsföreskrifter (pdf)",
+          "url": "https://www.motala.se/media/uploads/Allmanna-lokala-ordningsforeskrifter-for-Motala-kommun-med-bilagor.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel.",
+      "villkor": [
+        "Koppel gäller också på gång- och cykelbanor, lekplatser, badplatser, begravningsplatser och flera motionsspår.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -64,6 +79,20 @@
       "villkor": [
         "Camping är förbjuden på badplatser.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Motalas ordningsföreskrifter (pdf)",
+          "url": "https://www.motala.se/media/uploads/Allmanna-lokala-ordningsforeskrifter-for-Motala-kommun-med-bilagor.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Motala.",
+      "villkor": [
+        "Vid Varamon, Jerusalemsbadet och Strandbadet får du 15 maj–15 september bara grilla på eldningsplatser eller med egen grill på anvisat område.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

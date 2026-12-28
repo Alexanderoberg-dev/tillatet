@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tranås.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Tranås ordningsföreskrifter (pdf)",
-          "url": "https://tranas.se/wp-content/dokument/5898f25410384fb3/regler-och-styrande-dokument/Lokala-ordningsforeskrifter-110404-1.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte på vissa platser.",
@@ -30,6 +16,20 @@
         }
       ]
     },
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Tranås även gäller folköl.",
+      "villkor": [
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Tranås ordningsföreskrifter (pdf)",
+          "url": "https://tranas.se/wp-content/dokument/5898f25410384fb3/regler-och-styrande-dokument/Lokala-ordningsforeskrifter-110404-1.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser och tider.",
@@ -37,6 +37,20 @@
         "Koppel gäller på lekplatser, i skidbackar och skidspår, på motionsslingor och vid torghandel, och i parker 1 mars–1 oktober.",
         "Hundar får inte vara på badplatser, skolgårdar och kyrkogårdar.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Tranås ordningsföreskrifter (pdf)",
+          "url": "https://tranas.se/wp-content/dokument/5898f25410384fb3/regler-och-styrande-dokument/Lokala-ordningsforeskrifter-110404-1.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på badplatser, skolgårdar och kyrkogårdar.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +80,20 @@
       "villkor": [
         "Camping är förbjuden på torg, begravningsplatser, kyrkogårdar och badplatser och i parker.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Tranås ordningsföreskrifter (pdf)",
+          "url": "https://tranas.se/wp-content/dokument/5898f25410384fb3/regler-och-styrande-dokument/Lokala-ordningsforeskrifter-110404-1.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tranås.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

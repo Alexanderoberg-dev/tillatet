@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Härjedalen.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorternas centrum och på vissa andra platser.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Även folköl är förbjudet där.",
+        "Förbudet gäller bland annat torg, parker, skolor och idrottsplatser i de områden som föreskrifterna räknar upp.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i tätorternas centrum och på vissa andra platser.",
       "villkor": [
-        "Även folköl är förbjudet där.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Förbudet gäller bland annat torg, parker, skolor och idrottsplatser i de områden som föreskrifterna räknar upp.",
         "Serveringar med tillstånd är undantagna."
       ],
@@ -37,6 +38,20 @@
         "Det gäller Sveg, Lillhärdal, Ytterhogdal, Lofsdalen, Vemdalen, Hede och Funäsdalen, och på skidspår, motionsspår, idrottsplatser och begravningsplatser.",
         "Hundar får inte vara på badplatser och i lekparker 1 maj–1 september.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Härjedalens ordningsföreskrifter",
+          "url": "https://www.herjedalen.se/kommun-och-politik/styrdokument-och-regler/att-vistas-i-harjedalens-kommun/allmanna-lokala-ordningsforeskrifter-for-harjedalens-kommun.html"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–1 september.",
+      "villkor": [
+        "Hundar får inte vara på badplatser och i lekparker 1 maj–1 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +81,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Härjedalens ordningsföreskrifter",
+          "url": "https://www.herjedalen.se/kommun-och-politik/styrdokument-och-regler/att-vistas-i-harjedalens-kommun/allmanna-lokala-ordningsforeskrifter-for-harjedalens-kommun.html"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Härjedalen.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

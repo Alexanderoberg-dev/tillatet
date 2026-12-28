@@ -1,12 +1,12 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mörbylånga.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Mörbylånga och Färjestaden.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 3,5 procent är förbjudna där och på skolgårdar och förskolegårdar.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,12 +15,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte i centrala Mörbylånga och Färjestaden.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Drycker över 3,5 procent är förbjudna där och på skolgårdar och förskolegårdar.",
-        "Serveringar med tillstånd är undantagna."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -36,6 +37,20 @@
         "Koppel gäller inom detaljplanerat område.",
         "Hundar får inte vara på lekplatser och begravningsplatser, eller på badplatser 15 maj–31 augusti om inget annat anges.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Mörbylångas ordningsföreskrifter (pdf)",
+          "url": "https://www.morbylanga.se/wp-content/uploads/2026/01/allmanna-lokala-ordningsforeskrifter-mbla-kommun-rev-efter-lansstyrelsens-beslut.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 15 maj–31 augusti.",
+      "villkor": [
+        "Hundar får inte vara på lekplatser och begravningsplatser, eller på badplatser 15 maj–31 augusti om inget annat anges.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +80,20 @@
       "villkor": [
         "Du får bara campa på platser som kommunen har upplåtit för det.",
         "Det gäller också att sova i bil, husbil eller husvagn."
+      ],
+      "kallor": [
+        {
+          "namn": "Mörbylångas ordningsföreskrifter (pdf)",
+          "url": "https://www.morbylanga.se/wp-content/uploads/2026/01/allmanna-lokala-ordningsforeskrifter-mbla-kommun-rev-efter-lansstyrelsens-beslut.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Mörbylånga.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

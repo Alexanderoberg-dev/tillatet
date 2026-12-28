@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Älvsbyn.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Älvsbyn och på vissa andra platser.",
       "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
+        "Även folköl är förbjudet där.",
+        "Förbudet gäller bland annat Storgatan, Konradsparken, busstationen, torget i Vidsel och vissa skolområden.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,11 +16,11 @@
         }
       ]
     },
-    "alkohol": {
+    "folkol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Älvsbyn och på vissa andra platser.",
       "villkor": [
-        "Även folköl är förbjudet där.",
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
         "Förbudet gäller bland annat Storgatan, Konradsparken, busstationen, torget i Vidsel och vissa skolområden.",
         "Serveringar med tillstånd är undantagna."
       ],
@@ -36,6 +37,19 @@
       "villkor": [
         "Hundar får inte vara på begravningsplatser.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvsbyns kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.lansstyrelsen.se/download/18.5e83a30f169d90292df18092/1556179794141/53%20A8%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%84lvsbyns%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Älvsbyn.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -66,6 +80,20 @@
       "villkor": [
         "Kommunens ordningsföreskrifter nämner inte camping.",
         "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Älvsbyns kommuns ordningsföreskrifter (pdf)",
+          "url": "https://www.lansstyrelsen.se/download/18.5e83a30f169d90292df18092/1556179794141/53%20A8%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%84lvsbyns%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Älvsbyn.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

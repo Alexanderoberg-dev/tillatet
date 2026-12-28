@@ -1,19 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "nej",
-      "kort": "Nej, bara på platser som är iordningställda för grillning.",
-      "villkor": [
-        "Regeln gäller på offentliga platser, även i parker."
-      ],
-      "kallor": [
-        {
-          "namn": "Solnas ordningsföreskrifter (pdf)",
-          "url": "https://www.solna.se/download/18.d0f0f45191975c9554e9203/1748600431083/Solna%20stads%20lokala%20ordningsf%C3%B6reskrifter.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom vissa områden.",
@@ -29,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Solnas ordningsföreskrifter (pdf)",
+          "url": "https://www.solna.se/download/18.d0f0f45191975c9554e9203/1748600431083/Solna%20stads%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
@@ -36,6 +38,19 @@
         "Koppel gäller också på motionsspår.",
         "Hundrastgårdar är undantagna.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Solnas ordningsföreskrifter (pdf)",
+          "url": "https://www.solna.se/download/18.d0f0f45191975c9554e9203/1748600431083/Solna%20stads%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Solna.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -64,6 +79,19 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Du får bara campa på särskilt anordnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Solnas ordningsföreskrifter (pdf)",
+          "url": "https://www.solna.se/download/18.d0f0f45191975c9554e9203/1748600431083/Solna%20stads%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "nej",
+      "kort": "Nej, bara på platser som är iordningställda för grillning.",
+      "villkor": [
+        "Regeln gäller på offentliga platser, även i parker."
       ],
       "kallor": [
         {

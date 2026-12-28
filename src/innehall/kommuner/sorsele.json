@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sorsele.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Sorseles ordningsföreskrifter (pdf)",
-          "url": "https://www.sorsele.se/media/4009/lokala-ordningsfoereskrifter-2021-09-27.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte på vissa platser i Sorsele.",
@@ -30,11 +16,39 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser i Sorsele.",
+      "villkor": [
+        "Alkoholförbudet omfattar även folköl. Samma platser gäller som för annan alkohol.",
+        "Förbudet gäller parken vid kommunhuset, parkeringarna vid Folkets hus och hotellet, skolgårdar, hembygdsområdet, butiker, bensinstationer och idrottsplatser.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Sorseles ordningsföreskrifter (pdf)",
+          "url": "https://www.sorsele.se/media/4009/lokala-ordningsfoereskrifter-2021-09-27.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på idrottsplatser och motionsspår.",
       "villkor": [
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Sorseles ordningsföreskrifter (pdf)",
+          "url": "https://www.sorsele.se/media/4009/lokala-ordningsfoereskrifter-2021-09-27.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om hundar på badplatser i Sorsele.",
+      "villkor": [
+        "Följ skyltarna på badplatsen, eller fråga kommunen."
       ],
       "kallor": [
         {
@@ -61,6 +75,20 @@
       "status": "nej",
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [],
+      "kallor": [
+        {
+          "namn": "Sorseles ordningsföreskrifter (pdf)",
+          "url": "https://www.sorsele.se/media/4009/lokala-ordningsfoereskrifter-2021-09-27.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sorsele.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
       "kallor": [
         {
           "namn": "Sorseles ordningsföreskrifter (pdf)",

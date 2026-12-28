@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hörby.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Hörbys ordningsföreskrifter (pdf)",
-          "url": "https://www.horby.se/wp-content/uploads/allmanna-lokala-ordningsforeskrifter-for-horby-kommun-kf-2025-04-28.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte på begravningsplatser och kyrkogårdar.",
@@ -29,11 +15,39 @@
         }
       ]
     },
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Hörby även gäller folköl.",
+      "villkor": [
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Hörbys ordningsföreskrifter (pdf)",
+          "url": "https://www.horby.se/wp-content/uploads/allmanna-lokala-ordningsforeskrifter-for-horby-kommun-kf-2025-04-28.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser.",
       "villkor": [
         "Koppel gäller i parker, på idrottsplatser, motionsslingor, badplatser, lekplatser och kyrkogårdar, och där det pågår torghandel."
+      ],
+      "kallor": [
+        {
+          "namn": "Hörbys ordningsföreskrifter (pdf)",
+          "url": "https://www.horby.se/wp-content/uploads/allmanna-lokala-ordningsforeskrifter-for-horby-kommun-kf-2025-04-28.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i koppel.",
+      "villkor": [
+        "Koppel gäller i parker, på idrottsplatser, motionsslingor, badplatser, lekplatser och kyrkogårdar, och där det pågår torghandel.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -61,6 +75,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Förbudet gäller också platser som kommunen jämställer med offentlig plats."
+      ],
+      "kallor": [
+        {
+          "namn": "Hörbys ordningsföreskrifter (pdf)",
+          "url": "https://www.horby.se/wp-content/uploads/allmanna-lokala-ordningsforeskrifter-for-horby-kommun-kf-2025-04-28.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hörby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

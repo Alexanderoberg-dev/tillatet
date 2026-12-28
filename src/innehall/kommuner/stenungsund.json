@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Stenungsund.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Stenungsunds ordningsföreskrifter (pdf)",
-          "url": "https://www.stenungsund.se/download/18.771f8a90199e85e0367ed808/1781187652804/Ordningsstadga%20-%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Stenungsunds%20kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte inom markerade områden i Stenungsund.",
@@ -30,6 +16,21 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Stenungsunds ordningsföreskrifter (pdf)",
+          "url": "https://www.stenungsund.se/download/18.771f8a90199e85e0367ed808/1781187652804/Ordningsstadga%20-%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Stenungsunds%20kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men bara på vissa platser och tider.",
@@ -37,6 +38,20 @@
         "Koppel gäller vid torghandel, och i parker 1 april–30 september.",
         "Hundar får inte vara på begravningsplatser, badplatser, lekplatser eller gräsmattor för lek.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Stenungsunds ordningsföreskrifter (pdf)",
+          "url": "https://www.stenungsund.se/download/18.771f8a90199e85e0367ed808/1781187652804/Ordningsstadga%20-%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Stenungsunds%20kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "nej",
+      "kort": "Nej, inte på kommunens badplatser.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser, badplatser, lekplatser eller gräsmattor för lek.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -65,6 +80,20 @@
       "kort": "Ja, men i fritidsområden bara på platser och tider som kommunen har bestämt.",
       "villkor": [
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Stenungsunds ordningsföreskrifter (pdf)",
+          "url": "https://www.stenungsund.se/download/18.771f8a90199e85e0367ed808/1781187652804/Ordningsstadga%20-%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Stenungsunds%20kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Stenungsund.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

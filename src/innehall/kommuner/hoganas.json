@@ -1,12 +1,11 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
+    "alkohol": {
       "status": "ja-men",
-      "kort": "Ja, men bara på grillplatser som kommunen har ordnat.",
+      "kort": "Ja, men inte inom ett markerat område.",
       "villkor": [
-        "Primuskök är tillåtet.",
-        "Du får inte ta död ved från naturen för att grilla."
+        "Området framgår av kartan i bilaga 3. Vid evenemang får du dricka på serveringar med tillstånd."
       ],
       "kallor": [
         {
@@ -15,11 +14,12 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte inom ett markerat område.",
+    "folkol": {
+      "status": "oklart",
+      "kort": "Vi vet inte om alkoholförbudet i Höganäs även gäller folköl.",
       "villkor": [
-        "Området framgår av kartan i bilaga 3. Vid evenemang får du dricka på serveringar med tillstånd."
+        "Kommunen förbjuder alkohol på vissa platser, men vi har inte sett vilken alkoholhalt som gäller.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {
@@ -35,6 +35,20 @@
         "Koppel gäller inom de områden som räknas upp i bilaga 1, men inte i hundrastgårdar.",
         "Hundar får inte vara på badplatser 15 maj–15 september eller på motionsslingan i Lerbergsskogen.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Höganäs ordningsföreskrifter (pdf)",
+          "url": "https://www.hoganas.se/download/18.3d4a511a188bd9ee1364e17/1795081452651/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%B6gan%C3%A4s%20kommun%20KFS%202026.20.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 15 maj–15 september.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 15 maj–15 september eller på motionsslingan i Lerbergsskogen.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -63,6 +77,20 @@
       "villkor": [
         "Det gäller också att sova utomhus eller i fordon.",
         "Kommunen hänvisar till campingplatser och till ställplatser för husbilar."
+      ],
+      "kallor": [
+        {
+          "namn": "Höganäs ordningsföreskrifter (pdf)",
+          "url": "https://www.hoganas.se/download/18.3d4a511a188bd9ee1364e17/1795081452651/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%B6gan%C3%A4s%20kommun%20KFS%202026.20.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på grillplatser som kommunen har ordnat.",
+      "villkor": [
+        "Primuskök är tillåtet.",
+        "Du får inte ta död ved från naturen för att grilla."
       ],
       "kallor": [
         {

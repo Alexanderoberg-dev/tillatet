@@ -1,12 +1,13 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Lysekil.",
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Lysekils tätort.",
       "villkor": [
-        "Du får inte ta plats med bord, stolar och grill på bland annat badplatser, parkeringar och i småbåtshamnar.",
-        "Fråga kommunen om du vill vara säker."
+        "Drycker över 3,5 procent är förbjudna där.",
+        "Kartan finns i bilaga 2.",
+        "Serveringar med tillstånd är undantagna."
       ],
       "kallor": [
         {
@@ -15,13 +16,13 @@
         }
       ]
     },
-    "alkohol": {
-      "status": "ja-men",
-      "kort": "Ja, men inte i Lysekils tätort.",
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
       "villkor": [
-        "Drycker över 3,5 procent är förbjudna där.",
-        "Kartan finns i bilaga 2.",
-        "Serveringar med tillstånd är undantagna."
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
       ],
       "kallor": [
         {
@@ -38,6 +39,20 @@
         "Hundar får inte vara på begravningsplatser och lekplatser, eller på badplatser 1 maj–30 september, utom hundbad.",
         "I Stadsparken, Engelska parken och Havsbadsparken får du bara gå på promenadstråken med hund.",
         "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Lysekils ordningsföreskrifter (pdf)",
+          "url": "https://www.lysekil.se/download/18.142123f119f8169029d906bd/1786690760182/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lysekils%20kommun%20med%20r%C3%A4tt%20bilagor.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–30 september.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser och lekplatser, eller på badplatser 1 maj–30 september, utom hundbad.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -67,6 +82,20 @@
       "villkor": [
         "Camping är förbjuden på allmänna parkeringar, badplatser, idrottsplatser, festplatser, begravningsplatser och i småbåtshamnar och parker.",
         "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Lysekils ordningsföreskrifter (pdf)",
+          "url": "https://www.lysekil.se/download/18.142123f119f8169029d906bd/1786690760182/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lysekils%20kommun%20med%20r%C3%A4tt%20bilagor.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Lysekil.",
+      "villkor": [
+        "Du får inte ta plats med bord, stolar och grill på bland annat badplatser, parkeringar och i småbåtshamnar.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

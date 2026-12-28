@@ -1,20 +1,6 @@
 {
   "kontrollerad": "2026-12-28",
   "regler": {
-    "grilla": {
-      "status": "oklart",
-      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hjo.",
-      "villkor": [
-        "Kommunens ordningsföreskrifter nämner inte grillning.",
-        "Fråga kommunen om du vill vara säker."
-      ],
-      "kallor": [
-        {
-          "namn": "Hjos ordningsföreskrifter (pdf)",
-          "url": "https://www.hjo.se/globalassets/dokument/styrdokument/ordningsforeskrifter/allmanna-lokala-ordningsforeskrifter-for-hjo-kommun.pdf"
-        }
-      ]
-    },
     "alkohol": {
       "status": "ja-men",
       "kort": "Ja, men inte i centrala Hjo och på Guldkroksbadet.",
@@ -30,12 +16,41 @@
         }
       ]
     },
+    "folkol": {
+      "status": "ja",
+      "kort": "Ja, det kommunala alkoholförbudet gäller bara starkare drycker.",
+      "villkor": [
+        "Folköl är öl på högst 3,5 procent.",
+        "På vissa platser är starköl, vin och sprit ändå förbjudet. Se svaret om alkohol.",
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Hjos ordningsföreskrifter (pdf)",
+          "url": "https://www.hjo.se/globalassets/dokument/styrdokument/ordningsforeskrifter/allmanna-lokala-ordningsforeskrifter-for-hjo-kommun.pdf"
+        }
+      ]
+    },
     "hund": {
       "status": "ja-men",
       "kort": "Ja, men inte på offentlig plats.",
       "villkor": [
         "Hundar får inte vara på kommunens badplatser 30 april–1 september.",
         "Det finns fler platser där hundar inte får vara. De står i 3 § i föreskrifterna."
+      ],
+      "kallor": [
+        {
+          "namn": "Hjos ordningsföreskrifter (pdf)",
+          "url": "https://www.hjo.se/globalassets/dokument/styrdokument/ordningsforeskrifter/allmanna-lokala-ordningsforeskrifter-for-hjo-kommun.pdf"
+        }
+      ]
+    },
+    "badplats": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 30 april–1 september.",
+      "villkor": [
+        "Hundar får inte vara på kommunens badplatser 30 april–1 september.",
+        "Skyltar på badplatsen gäller före det som står här."
       ],
       "kallor": [
         {
@@ -66,6 +81,20 @@
       "kort": "Nej, inte på offentlig plats.",
       "villkor": [
         "Du behöver polisens tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Hjos ordningsföreskrifter (pdf)",
+          "url": "https://www.hjo.se/globalassets/dokument/styrdokument/ordningsforeskrifter/allmanna-lokala-ordningsforeskrifter-for-hjo-kommun.pdf"
+        }
+      ]
+    },
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hjo.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
       ],
       "kallor": [
         {

@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "För parker har vi inte hittat någon regel. Längs kanot- och vandringslederna finns en.",
+      "villkor": [
+        "Där får du grilla på medhavd grill eller på ordnade grillplatser, men aldrig direkt på marken eller med engångsgrill.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Olofströms ordningsföreskrifter (pdf)",
+          "url": "https://olofstrom.se/download/18.64a05af218d872499d7b098/1708950191633/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Olofstr%C3%B6ms%20kommun.PDF"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på flera andra platser.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna inom området på kartan i bilaga 1.",
+        "Förbudet gäller också lekplatser, badplatser, idrottsanläggningar, begravningsplatser, skolor och förskolor."
+      ],
+      "kallor": [
+        {
+          "namn": "Olofströms ordningsföreskrifter (pdf)",
+          "url": "https://olofstrom.se/download/18.64a05af218d872499d7b098/1708950191633/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Olofstr%C3%B6ms%20kommun.PDF"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på idrottsanläggningar utomhus och vid torghandel.",
+        "Hundar får inte vara på lekplatser, fotbollsplaner, löparbanor och tennisbanor, eller på badplatser om inget annat anges."
+      ],
+      "kallor": [
+        {
+          "namn": "Olofströms ordningsföreskrifter (pdf)",
+          "url": "https://olofstrom.se/download/18.64a05af218d872499d7b098/1708950191633/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Olofstr%C3%B6ms%20kommun.PDF"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men bara utanför tätorterna.",
+      "villkor": [
+        "Inom detaljplanerat område krävs alltid polisens tillstånd, även på nyårsafton.",
+        "Utanför krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Olofströms ordningsföreskrifter (pdf)",
+          "url": "https://olofstrom.se/download/18.64a05af218d872499d7b098/1708950191633/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Olofstr%C3%B6ms%20kommun.PDF"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte vid kommunens badplatser.",
+      "villkor": [
+        "Förbudet gäller Oredsjön, Södersjön, Orlunden, Abborrsjön, Slagesnässjön och Halen, utom på ställplatser och campingplatser.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Olofströms ordningsföreskrifter (pdf)",
+          "url": "https://olofstrom.se/download/18.64a05af218d872499d7b098/1708950191633/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Olofstr%C3%B6ms%20kommun.PDF"
+        }
+      ]
+    }
+  }
+}

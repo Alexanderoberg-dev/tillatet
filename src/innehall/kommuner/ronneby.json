@@ -1,0 +1,78 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ronneby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Ronnebys ordningsföreskrifter (pdf)",
+          "url": "https://www.ronneby.se/download/18.1357fa49193df02b7b23486/1734619418894/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Ronneby%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Ronneby och Kallinge.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet i centrum, i Snäckebacken, runt stadshuset och vid Kallinge torg och busstation. Kartor finns i bilaga 2–4.",
+        "1 maj–30 juni gäller förbudet också ett område mellan Blasius Königsgatan, Övre Brunnsvägen och Götgatan."
+      ],
+      "kallor": [
+        {
+          "namn": "Ronnebys ordningsföreskrifter (pdf)",
+          "url": "https://www.ronneby.se/download/18.1357fa49193df02b7b23486/1734619418894/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Ronneby%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller i Brunnsparken, Brunnsskogen och på alla motionsspår.",
+        "Hundar får inte vara på begravningsplatser eller rastas i kommunens beteshagar.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Ronnebys ordningsföreskrifter (pdf)",
+          "url": "https://www.ronneby.se/download/18.1357fa49193df02b7b23486/1734619418894/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Ronneby%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Ronneby och Kallinge.",
+      "villkor": [
+        "Där krävs polisens tillstånd, även på nyårsafton. Kartor finns i bilaga 2 och 3.",
+        "Alltid förbjudet inom 200 meter från kommunens vård- och omsorgsboenden.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Ronnebys ordningsföreskrifter (pdf)",
+          "url": "https://www.ronneby.se/download/18.1357fa49193df02b7b23486/1734619418894/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Ronneby%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i kommunens parker.",
+      "villkor": [
+        "Där krävs kommunens tillstånd.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Ronnebys ordningsföreskrifter (pdf)",
+          "url": "https://www.ronneby.se/download/18.1357fa49193df02b7b23486/1734619418894/Allm%C3%A4nna%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Ronneby%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

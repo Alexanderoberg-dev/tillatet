@@ -13,6 +13,7 @@
     "karta": "node scripts/bygg-karta.mjs"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
     "@fontsource-variable/overpass": "^6.0.1",
     "astro": "^7.5.3"
   }

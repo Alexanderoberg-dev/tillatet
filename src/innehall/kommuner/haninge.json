@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Haninge.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Haninges ordningsföreskrifter (pdf)",
+          "url": "https://www.haninge.se/49b786/globalassets/dokument/styrdokument/politiska-styrdokument/ovrigt/allmanna-lokala-ordningsforeskrifter-for-haninge-kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i kommunens centrum.",
+      "villkor": [
+        "Alkohol är förbjudet inom områden i Vendelsö, Brandbergen, Handen, Jordbro, Västerhaninge, Tungelsta, Dalarö och Vega. Kartor finns i bilaga 4.",
+        "På Rudans friluftsanläggning gäller förbudet klockan 00.00–07.00.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Haninges ordningsföreskrifter (pdf)",
+          "url": "https://www.haninge.se/49b786/globalassets/dokument/styrdokument/politiska-styrdokument/ovrigt/allmanna-lokala-ordningsforeskrifter-for-haninge-kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på hundrastplatser.",
+      "villkor": [
+        "På all annan offentlig plats ska hunden vara kopplad. Det gäller också badplatser, idrottsplatser, campingplatser och motionsspår.",
+        "Hundar får inte vara på begravningsplatser, eller på markerade delar av badplatserna 1 maj–30 september.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Haninges ordningsföreskrifter (pdf)",
+          "url": "https://www.haninge.se/49b786/globalassets/dokument/styrdokument/politiska-styrdokument/ovrigt/allmanna-lokala-ordningsforeskrifter-for-haninge-kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "I tätorterna bara på valborg och nyårsafton, från klockan 18.00 till 01.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd inom detaljplanerat område på fastlandet och Dalarö.",
+        "I kommunens centrum, vid Handens sjukhus och runt äldreboenden krävs alltid tillstånd. Kartor finns i bilaga 6.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Haninges ordningsföreskrifter (pdf)",
+          "url": "https://www.haninge.se/49b786/globalassets/dokument/styrdokument/politiska-styrdokument/ovrigt/allmanna-lokala-ordningsforeskrifter-for-haninge-kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats. Du får bara campa på iordningställda campingplatser.",
+      "villkor": [
+        "Det finns campingplatser i bland annat Östnora och på Björkholmen, Fjärdlång, Gålö, Nåttarö och Rånö."
+      ],
+      "kallor": [
+        {
+          "namn": "Haninges ordningsföreskrifter (pdf)",
+          "url": "https://www.haninge.se/49b786/globalassets/dokument/styrdokument/politiska-styrdokument/ovrigt/allmanna-lokala-ordningsforeskrifter-for-haninge-kommun.pdf"
+        }
+      ]
+    }
+  }
+}

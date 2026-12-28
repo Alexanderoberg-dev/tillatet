@@ -1,0 +1,80 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, men inte vid skärpt eldningsförbud.",
+      "villkor": [
+        "Då är det förbjudet att grilla på allmän plats, både på grillplatser och i egen grill.",
+        "Ordningsföreskrifterna nämner inte grillning."
+      ],
+      "kallor": [
+        {
+          "namn": "Eskilstuna kommun om eldningsförbud",
+          "url": "https://www.eskilstuna.se/bygga-bo-och-miljo/brandskydd/eldningsforbud"
+        },
+        {
+          "namn": "Eskilstunas ordningsföreskrifter (pdf)",
+          "url": "https://www.eskilstuna.se/download/18.368ff5bc17f44a78fbe1e10a/1791901565429/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Eskilstuna%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Eskilstuna och Torshälla.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet där, och på skolgårdar och idrottsanläggningar. Kartor finns i bilagorna.",
+        "I juli får du dricka i Stadsparken öster om Nybron, måndag–torsdag klockan 17.00–22.00, men inte i lekparken.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Eskilstunas ordningsföreskrifter (pdf)",
+          "url": "https://www.eskilstuna.se/download/18.368ff5bc17f44a78fbe1e10a/1791901565429/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Eskilstuna%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentliga platser i tätorterna.",
+      "villkor": [
+        "Koppel gäller också i motionsspår, på badplatser och i naturreservaten Vilsta och Årby.",
+        "På en del av Djurgården får hunden vara lös. Kartan finns i bilaga 4.",
+        "Hundar får inte bada på badplatserna 15 maj–15 september, utom på hundbad."
+      ],
+      "kallor": [
+        {
+          "namn": "Eskilstunas ordningsföreskrifter (pdf)",
+          "url": "https://www.eskilstuna.se/download/18.368ff5bc17f44a78fbe1e10a/1791901565429/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Eskilstuna%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Eskilstuna och Torshälla.",
+      "villkor": [
+        "Där krävs polisens tillstånd, även på nyårsafton.",
+        "I ett område runt Nygatan, Kriebsensgatan, Hamngatan och Careliigatan är det helt förbjudet från klockan 12.00 på nyårsafton till 12.00 på nyårsdagen.",
+        "På andra platser krävs tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Eskilstunas ordningsföreskrifter (pdf)",
+          "url": "https://www.eskilstuna.se/download/18.368ff5bc17f44a78fbe1e10a/1791901565429/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Eskilstuna%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Eskilstunas ordningsföreskrifter (pdf)",
+          "url": "https://www.eskilstuna.se/download/18.368ff5bc17f44a78fbe1e10a/1791901565429/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Eskilstuna%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

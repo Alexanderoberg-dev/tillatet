@@ -1,0 +1,83 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "I skogen får du göra upp eld om du är försiktig. För parker har vi inte hittat någon regel.",
+      "villkor": [
+        "Kommunen har över 100 grillplatser.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Borås Stad om vett och allemansrätt",
+          "url": "https://www.boras.se/upplevaochgora/friluftslivochnatur/vettochallemansratt.4.1601545718c38a990ab44564.html"
+        },
+        {
+          "namn": "Borås ordningsföreskrifter (pdf)",
+          "url": "https://www.boras.se/download/18.5b4fa15a177cda291b0bfa1c/1791888964804/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, i parker, men inte på gator och torg i centrum.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet i centrum, på torg, kyrkogårdar, idrottsplatser och kommunens badplatser.",
+        "I parker med lekplats ska du hålla dig minst 30 meter från lekplatsen.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Borås ordningsföreskrifter (pdf)",
+          "url": "https://www.boras.se/download/18.5b4fa15a177cda291b0bfa1c/1791888964804/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på torg, i parker, på badplatser, lekplatser, idrottsplatser och kyrkogårdar, och i kommunens friluftsområden.",
+        "Hundar får inte bada på kommunens badplatser 15 maj–31 augusti, utom vid Sjöbo och Furusjön.",
+        "Almenäs badplats har hundförbud samma tid, utom på Almenäs udde."
+      ],
+      "kallor": [
+        {
+          "namn": "Borås ordningsföreskrifter (pdf)",
+          "url": "https://www.boras.se/download/18.5b4fa15a177cda291b0bfa1c/1791888964804/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte om det finns risk att någon skadas.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Fyrverkerier är förbjudna på kommunens idrottsarenor.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Borås ordningsföreskrifter (pdf)",
+          "url": "https://www.boras.se/download/18.5b4fa15a177cda291b0bfa1c/1791888964804/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i parker, på torg, badplatser eller parkeringar.",
+      "villkor": [
+        "Förbudet gäller också kyrkogårdar, lekplatser och idrottsplatser. Husbilar får stå på uppmärkta ställplatser.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Borås ordningsföreskrifter (pdf)",
+          "url": "https://www.boras.se/download/18.5b4fa15a177cda291b0bfa1c/1791888964804/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

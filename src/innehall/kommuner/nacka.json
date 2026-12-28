@@ -1,0 +1,73 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, på kommunens grillplatser och där allemansrätten gäller.",
+      "villkor": [
+        "All annan eldning, till exempel majbrasa, kräver polisens tillstånd.",
+        "Naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Nackas ordningsföreskrifter (pdf)",
+          "url": "https://www.nacka.se/4a7beb/globalassets/kommun-politik/dokument/styrdokument/foreskrifter/lokala-ordningsforeskrifter-for-nacka-kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i fyra centrum.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet inom områden i Centrala parken i Orminge, Fisksätra, Tippens centrum och Nacka centrum."
+      ],
+      "kallor": [
+        {
+          "namn": "Nackas ordningsföreskrifter (pdf)",
+          "url": "https://www.nacka.se/4a7beb/globalassets/kommun-politik/dokument/styrdokument/foreskrifter/lokala-ordningsforeskrifter-for-nacka-kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på hundrastplatser.",
+      "villkor": [
+        "På all annan offentlig plats ska hunden vara kopplad, året runt.",
+        "Hundar får bara vara på kommunens badplatser 1 oktober–30 april."
+      ],
+      "kallor": [
+        {
+          "namn": "Nackas ordningsföreskrifter (pdf)",
+          "url": "https://www.nacka.se/4a7beb/globalassets/kommun-politik/dokument/styrdokument/foreskrifter/lokala-ordningsforeskrifter-for-nacka-kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats utan polisens tillstånd. Reglerna har inget undantag för nyårsafton.",
+      "villkor": [
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Nackas ordningsföreskrifter (pdf)",
+          "url": "https://www.nacka.se/4a7beb/globalassets/kommun-politik/dokument/styrdokument/foreskrifter/lokala-ordningsforeskrifter-for-nacka-kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, i högst tre dygn och utom synhåll från bostadshus.",
+      "villkor": [
+        "I parker, på torg, badplatser och lekplatser krävs polisens tillstånd.",
+        "Naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Nackas ordningsföreskrifter (pdf)",
+          "url": "https://www.nacka.se/4a7beb/globalassets/kommun-politik/dokument/styrdokument/foreskrifter/lokala-ordningsforeskrifter-for-nacka-kommun.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Örebro.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Det finns grillplatser på flera badplatser och i bland annat Karlaparken.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Örebros ordningsföreskrifter (pdf)",
+          "url": "https://www.orebro.se/download/18.1d8f9a39155628f738416831/1725432645217/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%96rebro%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom vissa områden.",
+      "villkor": [
+        "Drycker över 2,25 procent är förbjudna inom området på kartan i bilaga B och på de platser som räknas upp i bilaga A.",
+        "Gränsen är lägre än i många andra kommuner, så även folköl omfattas.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Örebros ordningsföreskrifter (pdf)",
+          "url": "https://www.orebro.se/download/18.1d8f9a39155628f738416831/1725432645217/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%96rebro%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Där ska hunden vara kopplad.",
+        "Hundar får inte vara på lekplatser eller badplatser som är offentlig plats.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Örebros ordningsföreskrifter (pdf)",
+          "url": "https://www.orebro.se/download/18.1d8f9a39155628f738416831/1725432645217/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%96rebro%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara utanför tätorterna, och bara tre kvällar om året.",
+      "villkor": [
+        "Utanför detaljplanerat område får du skjuta på påskafton, valborgsmässoafton och nyårsafton från klockan 20.00 till 01.00.",
+        "Inom detaljplanerat område krävs alltid polisens tillstånd, även på nyårsafton.",
+        "Håll minst 350 meters avstånd till sjukhus och 500 meter till djurhållning. Det är en rekommendation.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Örebros ordningsföreskrifter (pdf)",
+          "url": "https://www.orebro.se/download/18.1d8f9a39155628f738416831/1725432645217/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%96rebro%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Örebros ordningsföreskrifter (pdf)",
+          "url": "https://www.orebro.se/download/18.1d8f9a39155628f738416831/1725432645217/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%96rebro%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

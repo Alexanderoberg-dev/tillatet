@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Växjö.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Vid eldningsförbud gäller särskilda regler.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Växjös ordningsföreskrifter (pdf)",
+          "url": "https://www.vaxjo.se/download/18.313cf36515d1bde9ee3225f3/1726840385997/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4xj%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Växjö.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet i centrum ner till Växjösjöns strand, och vid Strandvägen och Strandbjörket.",
+        "Exakta gränser finns i 11 §.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Växjös ordningsföreskrifter (pdf)",
+          "url": "https://www.vaxjo.se/download/18.313cf36515d1bde9ee3225f3/1726840385997/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4xj%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på gator, torg och cykelvägar i tätorterna.",
+      "villkor": [
+        "Koppel gäller också på lekplatser, idrottsplatser, motionsspår och kyrkogårdar, och i sju utpekade parker, bland annat Linnéparken och Teleborgs slottspark.",
+        "Hundar får inte vara på kommunens badplatser 1 maj–15 september, utom på hundbad.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Växjös ordningsföreskrifter (pdf)",
+          "url": "https://www.vaxjo.se/download/18.313cf36515d1bde9ee3225f3/1726840385997/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4xj%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på påskafton, valborgsmässoafton och nyårsafton, från klockan 18.00 till 03.00.",
+      "villkor": [
+        "Inom området på kartan i bilaga 5 krävs alltid polisens tillstånd. Andra dagar krävs tillstånd överallt.",
+        "Alltid förbjudet inom 200 meter från Centrallasarettet.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Växjös ordningsföreskrifter (pdf)",
+          "url": "https://www.vaxjo.se/download/18.313cf36515d1bde9ee3225f3/1726840385997/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4xj%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på badplatser och i vissa parker.",
+      "villkor": [
+        "Förbudet gäller Linnéparken, Strandbjörket, Teleborgs slottspark, Arabyparken, Museiparken och Spetsamossen, och även att sova i bil.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Växjös ordningsföreskrifter (pdf)",
+          "url": "https://www.vaxjo.se/download/18.313cf36515d1bde9ee3225f3/1726840385997/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4xj%C3%B6%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Huddinge.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Huddinges ordningsföreskrifter (pdf)",
+          "url": "https://www.huddinge.se/download/18.5b265d7b19bafeb4365201e3/1782976805674/HKF%201100%2C%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Huddinge%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum, på badplatser och på flera andra platser.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna i bland annat Huddinge centrum, Skogås, Trångsund, Vårby, Visättra, Flemingsberg och Segeltorp.",
+        "Förbudet gäller också badplatser, idrottsplatser, skolgårdar och begravningsplatser. Hela listan finns i bilaga 1 och 2.",
+        "I Flemingsbergsparken, Fullerstaparken, Nytorps mosse, Rosendalsparken, Rådsparken, Sjödalsparken och Vårbystranden är det tillåtet, men inte på lekplatserna där."
+      ],
+      "kallor": [
+        {
+          "namn": "Huddinges ordningsföreskrifter (pdf)",
+          "url": "https://www.huddinge.se/download/18.5b265d7b19bafeb4365201e3/1782976805674/HKF%201100%2C%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Huddinge%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Där ska hunden vara kopplad, året runt. Det gäller också badplatser och idrottsplatser.",
+        "Reglerna gäller från 22 juni 2026."
+      ],
+      "kallor": [
+        {
+          "namn": "Huddinges ordningsföreskrifter (pdf)",
+          "url": "https://www.huddinge.se/download/18.5b265d7b19bafeb4365201e3/1782976805674/HKF%201100%2C%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Huddinge%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära sjukhus och äldreboenden.",
+      "villkor": [
+        "Alltid förbjudet inom 300 meter från Huddinge sjukhus, äldreboenden och LSS-boenden. Kartor finns i bilaga 3.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Huddinge kommun om fyrverkerier",
+          "url": "https://www.huddinge.se/bostad-och-miljo/miljo-och-halsa/fyrverkerier/"
+        },
+        {
+          "namn": "Huddinges ordningsföreskrifter (pdf)",
+          "url": "https://www.huddinge.se/download/18.5b265d7b19bafeb4365201e3/1782976805674/HKF%201100%2C%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Huddinge%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, du får bara campa på platser som är ordnade för det.",
+      "villkor": [
+        "Förbudet gäller också badplatser och idrottsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Huddinges ordningsföreskrifter (pdf)",
+          "url": "https://www.huddinge.se/download/18.5b265d7b19bafeb4365201e3/1782976805674/HKF%201100%2C%20Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Huddinge%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

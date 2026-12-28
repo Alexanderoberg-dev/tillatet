@@ -1,0 +1,80 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "På badplatser får du bara grilla på fasta grillplatser. För parker har vi inte hittat någon regel.",
+      "villkor": [
+        "Engångsgrillar är inte tillåtna på andra ställen vid stadens badplatser.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Västerås stad om badplatser",
+          "url": "https://www.vasteras.se/uppleva-och-gora/idrott-motion-och-friluftsliv/bad-badhus-och-simning.html"
+        },
+        {
+          "namn": "Västerås ordningsföreskrifter (pdf)",
+          "url": "https://www.vasteras.se/download/18.5ce3063193901478b41403b/1733725967223/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4ster%C3%A5s%20241209.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på flera andra platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet på offentliga platser innanför Cityringen, i Hökåsengropen, på idrottsplatser och i ett femtontal stadsdelscentrum.",
+        "I Vasaparken och på Djäkneberget får du dricka på helger och röda dagar, och på vardagar efter klockan 17.00.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Västerås ordningsföreskrifter (pdf)",
+          "url": "https://www.vasteras.se/download/18.5ce3063193901478b41403b/1733725967223/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4ster%C3%A5s%20241209.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentliga platser i tätorterna.",
+      "villkor": [
+        "Koppel gäller på offentliga platser inom detaljplanerat område och i motionsspåren. Naturreservat har egna regler.",
+        "Hundar får inte vara på badplatser 15 maj–15 september, utom på hundbad."
+      ],
+      "kallor": [
+        {
+          "namn": "Västerås ordningsföreskrifter (pdf)",
+          "url": "https://www.vasteras.se/download/18.5ce3063193901478b41403b/1733725967223/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4ster%C3%A5s%20241209.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 20.00 till 01.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Tiden gäller inom detaljplanerat område. Innanför Cityringen krävs alltid polisens tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Västerås ordningsföreskrifter (pdf)",
+          "url": "https://www.vasteras.se/download/18.5ce3063193901478b41403b/1733725967223/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4ster%C3%A5s%20241209.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Förbudet gäller också stadens badplatser, idrottsplatser och motionsspår."
+      ],
+      "kallor": [
+        {
+          "namn": "Västerås ordningsföreskrifter (pdf)",
+          "url": "https://www.vasteras.se/download/18.5ce3063193901478b41403b/1733725967223/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4ster%C3%A5s%20241209.pdf"
+        }
+      ]
+    }
+  }
+}

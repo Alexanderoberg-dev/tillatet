@@ -1,0 +1,84 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, om det kan ske säkert och det inte är eldningsförbud.",
+      "villkor": [
+        "Välj grus eller sand. Elda inte på mossa, torvmark eller berghällar.",
+        "Var extra försiktig med engångsgrill. Släck den med vatten och ta med den när du går.",
+        "Kommunen har många grillplatser som är öppna för alla."
+      ],
+      "kallor": [
+        {
+          "namn": "Umeå kommun om att elda utomhus",
+          "url": "https://www.umea.se/byggaboochmiljo/brandskyddochforebyggaolycka/eldningutomhus.html"
+        },
+        {
+          "namn": "Umeås ordningsföreskrifter (pdf)",
+          "url": "https://www.umea.se/download/18.65a72e98193d271e31ea1b2/1750837500628/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Ume%C3%A5%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på flera andra platser.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna i centrumfyrkanten, på delar av strandpromenaden, på Bölesholmarna, i Nydalaområdet och runt universitetssjukhuset.",
+        "Förbudet gäller också vissa parker, resecentrum och platser i Holmsund, Sävar och Hörnefors. Hela listan finns i 12 §.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Umeås ordningsföreskrifter (pdf)",
+          "url": "https://www.umea.se/download/18.65a72e98193d271e31ea1b2/1750837500628/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Ume%C3%A5%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller i parker och planteringar 1 maj–15 september.",
+        "Koppel gäller året runt i centrumfyrkanten, på badplatser, Bölesholmarna och strandpromenaden mellan Lundabron och Strömpilsplatsen, och i skidspår, skidbackar och motionsslingor.",
+        "Hundar får inte vara på begravningsplatser och lekparker."
+      ],
+      "kallor": [
+        {
+          "namn": "Umeås ordningsföreskrifter (pdf)",
+          "url": "https://www.umea.se/download/18.65a72e98193d271e31ea1b2/1750837500628/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Ume%C3%A5%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum eller nära sjukhus och äldreboenden.",
+      "villkor": [
+        "I centrumfyrkanten, på Gammlias fotbollsarena och i Tegs ishall krävs polisens tillstånd.",
+        "Alltid förbjudet inom 150 meter från universitetssjukhuset, vård- och omsorgsboenden, Umåkers travbana och två ridhus. Hela listan finns i 21 §.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Umeås ordningsföreskrifter (pdf)",
+          "url": "https://www.umea.se/download/18.65a72e98193d271e31ea1b2/1750837500628/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Ume%C3%A5%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte vid Nydalasjön, Norrmjöle och Bettnessand.",
+      "villkor": [
+        "Förbudet gäller de områden som är markerade på kartorna i bilaga 8.",
+        "På annan mark gäller allemansrätten. Den gäller inte på andras tomter eller nära bostadshus."
+      ],
+      "kallor": [
+        {
+          "namn": "Umeås ordningsföreskrifter (pdf)",
+          "url": "https://www.umea.se/download/18.65a72e98193d271e31ea1b2/1750837500628/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Ume%C3%A5%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

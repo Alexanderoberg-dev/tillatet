@@ -1,0 +1,94 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Karlstad.",
+      "villkor": [
+        "Kommunen har många grillplatser i naturen.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlstads kommun om grillplatser",
+          "url": "https://karlstad.se/uppleva-och-gora/friluftsliv-och-motion/vandringsleder-och-strovomraden/grillplatser-i-karlstadsnatur"
+        },
+        {
+          "namn": "Karlstads kommun om lokala föreskrifter",
+          "url": "https://karlstad.se/kommun-och-politik/lagar-och-regler/lokala-foreskrifter-ordningsregler-reglementen-och-avgifter"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på flera platser i centrum.",
+      "villkor": [
+        "Vin, öl och sprit är förbjudet i bland annat Sandgrundsparken, Museiparken, Våxnäsparken, Stadsträdgården, Tingvallastaden, Tyggårdsviken och vid inre hamn.",
+        "Förbudet gäller också skolgårdar, förskolegårdar, lekparker och parklekar. Kartan finns på kommunens webbplats."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlstads kommun om alkoholförbud",
+          "url": "https://karlstad.se/trafik-och-gator/alkoholforbud-pa-allman-plats"
+        },
+        {
+          "namn": "Karlstads kommun om lokala föreskrifter",
+          "url": "https://karlstad.se/kommun-och-politik/lagar-och-regler/lokala-foreskrifter-ordningsregler-reglementen-och-avgifter"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller inom detaljplanerat område, i stadsdelscentrum och på parklekar.",
+        "Koppel gäller också på kommunens badplatser 1 juni–31 augusti.",
+        "Kommunen har hundrastgårdar och hundbad."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlstads kommun om hundar",
+          "url": "https://karlstad.se/uppleva-och-gora/friluftsliv-och-motion/hundrastning-och-hundbad"
+        },
+        {
+          "namn": "Karlstads kommun om lokala föreskrifter",
+          "url": "https://karlstad.se/kommun-och-politik/lagar-och-regler/lokala-foreskrifter-ordningsregler-reglementen-och-avgifter"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och nära sjukhuset.",
+      "villkor": [
+        "Polisens tillstånd krävs på Klara, Tingvallastaden, Haga, Tyggårdsviken och Tullholmen, i delar av Herrhagen och i Kronoparkens och Våxnäs centrum.",
+        "Förbjudet på offentlig plats inom 200 meter från Centralsjukhuset.",
+        "I övriga stadsdelar behöver privatpersoner inget tillstånd.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlstads kommun om fyrverkerier",
+          "url": "https://karlstad.se/bygga-bo-och-leva-hallbart/bostader-och-boendemiljo/brandskydd-och-sotning/fyrverkerier"
+        },
+        {
+          "namn": "Karlstads kommun om lokala föreskrifter",
+          "url": "https://karlstad.se/kommun-och-politik/lagar-och-regler/lokala-foreskrifter-ordningsregler-reglementen-och-avgifter"
+        }
+      ]
+    },
+    "talta": {
+      "status": "oklart",
+      "kort": "Vi har inte kunnat läsa Karlstads regler om camping.",
+      "villkor": [
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus.",
+        "Fråga kommunen innan du tältar i en park eller på en badplats."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlstads kommun om lokala föreskrifter",
+          "url": "https://karlstad.se/kommun-och-politik/lagar-och-regler/lokala-foreskrifter-ordningsregler-reglementen-och-avgifter"
+        }
+      ]
+    }
+  }
+}

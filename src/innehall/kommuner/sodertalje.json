@@ -1,0 +1,79 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "På badplatser får du bara grilla på kommunens grillplatser. För parker har vi inte hittat någon regel.",
+      "villkor": [
+        "På badplatsernas grillplatser går det bra med egen grill.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Södertäljes ordningsföreskrifter (pdf)",
+          "url": "https://www.sodertalje.se/contentassets/c47a2d24514342788d11c20d4b34f31c/lokalaordnforeskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum och på flera andra platser.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet i centrala Södertälje och i ett tiotal stadsdelscentrum, bland annat i Geneta, Hovsjö, Ronna och Järna.",
+        "Förbudet gäller också Badparken, Dalparken, Folkparksområdet, Galgbacken, Tobaksbacken och Torekällberget.",
+        "I centrala Södertälje och Järna centrum gäller förbudet allt över 2,25 procent, även folköl.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Södertäljes ordningsföreskrifter (pdf)",
+          "url": "https://www.sodertalje.se/contentassets/c47a2d24514342788d11c20d4b34f31c/lokalaordnforeskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentliga platser i tätorterna.",
+      "villkor": [
+        "Koppel gäller också i kommunens friluftsområden och på badplatser.",
+        "Hundar får inte vara på badplatser 1 juni–31 augusti.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Södertäljes ordningsföreskrifter (pdf)",
+          "url": "https://www.sodertalje.se/contentassets/c47a2d24514342788d11c20d4b34f31c/lokalaordnforeskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum, utom runt midnatt på nyårsafton.",
+      "villkor": [
+        "I centrala Södertälje och i stadsdelarnas centrum får du bara skjuta från klockan 23.00 på nyårsafton till 01.00.",
+        "Undantaget gäller inte inom 100 meter från Södertälje sjukhus.",
+        "På andra platser krävs polisens tillstånd om det finns risk för skada eller störning.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Södertäljes ordningsföreskrifter (pdf)",
+          "url": "https://www.sodertalje.se/contentassets/c47a2d24514342788d11c20d4b34f31c/lokalaordnforeskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats utan polisens tillstånd.",
+      "villkor": [
+        "Det gäller tält, husvagn och husbil, och även kommunens friluftsområden och badplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Södertäljes ordningsföreskrifter (pdf)",
+          "url": "https://www.sodertalje.se/contentassets/c47a2d24514342788d11c20d4b34f31c/lokalaordnforeskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

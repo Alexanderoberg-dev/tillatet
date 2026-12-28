@@ -1,0 +1,82 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Stockholm.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Naturreservat har egna regler.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Stockholms ordningsföreskrifter",
+          "url": "https://start.stockholm/om-stockholms-stad/politik-och-demokrati/styrdokument/allmanna-lokala-ordningsforeskrifter-i-stockholm/"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i vissa parker, centrum och badplatser.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna på skolgårdar, i parklekar och på lekparker.",
+        "Förbudet gäller också de parker, badplatser och centrumanläggningar som är markerade på stadens kartor för varje stadsdel.",
+        "Begravningsplatser omfattas också. Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Stockholms ordningsföreskrifter",
+          "url": "https://start.stockholm/om-stockholms-stad/politik-och-demokrati/styrdokument/allmanna-lokala-ordningsforeskrifter-i-stockholm/"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på hundrastplatser.",
+      "villkor": [
+        "På all annan offentlig plats ska hunden vara kopplad, året runt.",
+        "Hundar får inte vara på badplatser 1 juni–31 augusti, inom de områden som är markerade på stadens karta.",
+        "Tikar som löper ska vara kopplade utanför inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Stockholms ordningsföreskrifter",
+          "url": "https://start.stockholm/om-stockholms-stad/politik-och-demokrati/styrdokument/allmanna-lokala-ordningsforeskrifter-i-stockholm/"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte om det finns risk att någon skadas.",
+      "villkor": [
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Stockholms stad om fyrverkerier",
+          "url": "https://tillstand.stockholm/tillstand-regler-och-tillsyn/anvanda-offentlig-plats/fyrverkerier/"
+        },
+        {
+          "namn": "Stockholms ordningsföreskrifter",
+          "url": "https://start.stockholm/om-stockholms-stad/politik-och-demokrati/styrdokument/allmanna-lokala-ordningsforeskrifter-i-stockholm/"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Föreskrifterna har inget undantag."
+      ],
+      "kallor": [
+        {
+          "namn": "Stockholms ordningsföreskrifter",
+          "url": "https://start.stockholm/om-stockholms-stad/politik-och-demokrati/styrdokument/allmanna-lokala-ordningsforeskrifter-i-stockholm/"
+        }
+      ]
+    }
+  }
+}

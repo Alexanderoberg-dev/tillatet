@@ -1,0 +1,84 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Uppsala.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Vid eldningsförbud gäller särskilda regler.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Uppsalas ordningsföreskrifter (pdf)",
+          "url": "https://www.uppsala.se/contentassets/d4f7e2b5cc144f0685ec82b9346f2935/lokala-ordningsforeskrifter-for-uppsala-kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom vissa områden.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna på lekplatser, idrottsplatser, skolgårdar, begravningsplatser, järnvägsområden och kommunens friluftsbad.",
+        "Förbudet gäller också områdena på kartan i bilaga 1.",
+        "I Ekonomikumparken, Observatorieparken och Stadsträdgården får du dricka mellan klockan 07.00 och 24.00."
+      ],
+      "kallor": [
+        {
+          "namn": "Uppsalas ordningsföreskrifter (pdf)",
+          "url": "https://www.uppsala.se/contentassets/d4f7e2b5cc144f0685ec82b9346f2935/lokala-ordningsforeskrifter-for-uppsala-kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Där ska hunden vara kopplad, eller hållas under liknande kontroll. Det gäller också friluftsbad, lekplatser och kommunens friluftsområden.",
+        "Hundar får inte vara på begravningsplatser.",
+        "Tikar som löper ska vara kopplade utanför inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Uppsalas ordningsföreskrifter (pdf)",
+          "url": "https://www.uppsala.se/contentassets/d4f7e2b5cc144f0685ec82b9346f2935/lokala-ordningsforeskrifter-for-uppsala-kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig nära sjukhuset och djursjukhuset.",
+      "villkor": [
+        "Alltid förbjudet inom 200 meter från Akademiska sjukhuset, Hospice Palliativt centrum och SLU:s djursjukhus.",
+        "Polisens tillstånd krävs om platsen eller tiden innebär risk för människor, djur eller egendom.",
+        "Kommunen har inga egna tider eller dagar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Uppsala kommun om fyrverkerier",
+          "url": "https://www.uppsala.se/fyrverkerier"
+        },
+        {
+          "namn": "Uppsalas ordningsföreskrifter (pdf)",
+          "url": "https://www.uppsala.se/contentassets/d4f7e2b5cc144f0685ec82b9346f2935/lokala-ordningsforeskrifter-for-uppsala-kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men bara i vissa friluftsområden.",
+      "villkor": [
+        "Tält är tillåtet i till exempel Björklinge friluftsområde, Granebergsskogen, Kronåsen, Ulva kvarn och Vedyxaskogen. Hela listan finns i 3 § e.",
+        "På annan offentlig plats är det förbjudet att tälta, campa i bil eller husvagn och sova utomhus, om inte marken är upplåten för det."
+      ],
+      "kallor": [
+        {
+          "namn": "Uppsalas ordningsföreskrifter (pdf)",
+          "url": "https://www.uppsala.se/contentassets/d4f7e2b5cc144f0685ec82b9346f2935/lokala-ordningsforeskrifter-for-uppsala-kommun.pdf"
+        }
+      ]
+    }
+  }
+}

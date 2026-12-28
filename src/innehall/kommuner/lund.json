@@ -1,0 +1,92 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i Lunds parker.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Kommunen rekommenderar sina iordningställda grillplatser, och grillar på ben eller stativ som inte värmer upp marken.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Lunds ordningsföreskrifter (pdf)",
+          "url": "https://lund.se/download/18.27a83861a04205000a5c1/1788167705058/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lunds%20kommun.pdf"
+        },
+        {
+          "namn": "Lunds kommun om grillning och eldning",
+          "url": "https://lund.se/nyheter/nyheter/2024-08-19-var-mycket-forsiktig-vid-grillning-och-eldning-i-lunds-kommun"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja",
+      "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
+      "villkor": [
+        "Vid evenemang kan arrangören ha egna regler.",
+        "Lustgas i berusningssyfte är däremot förbjudet på offentlig plats i Lund och kommunens övriga tätorter."
+      ],
+      "kallor": [
+        {
+          "namn": "Lunds ordningsföreskrifter (pdf)",
+          "url": "https://lund.se/download/18.27a83861a04205000a5c1/1788167705058/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lunds%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller 1 mars–15 oktober i parker och anlagda grönområden.",
+        "Koppel gäller året runt i Stadsparken, Lundagård och på centrala torg, samt på kyrkogårdar, skolgårdar, idrottsplatser, campingplatser och andra fritidsområden.",
+        "Hundar får inte vara på badplatser, lekplatser eller i fågelområden i parker.",
+        "I kommunens hundrastgårdar får hunden vara lös."
+      ],
+      "kallor": [
+        {
+          "namn": "Lunds kommun om hundar",
+          "url": "https://lund.se/uppleva-och-gora/natur-lekplatser-och-parker/hundar-regler-och-hundrastgardar"
+        },
+        {
+          "namn": "Lunds ordningsföreskrifter (pdf)",
+          "url": "https://lund.se/download/18.27a83861a04205000a5c1/1788167705058/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lunds%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 18.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Alltid förbjudet vid sjukhus och särskilda boenden, och inom 50 meter från deras byggnader.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Lunds kommun om fyrverkerier",
+          "url": "https://lund.se/stadsutveckling-och-trafik/gator-och-torg/detta-galler-for-fyrverkerier"
+        },
+        {
+          "namn": "Lunds ordningsföreskrifter (pdf)",
+          "url": "https://lund.se/download/18.27a83861a04205000a5c1/1788167705058/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lunds%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men i Skrylle och andra fritidsområden bara på platser som kommunen anvisar.",
+      "villkor": [
+        "I Skrylle anvisas platserna genom Skryllegården.",
+        "Detsamma gäller andra områden som är upplåtna för fritid eller för allmänheten.",
+        "Naturreservat och nationalparker har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Lunds ordningsföreskrifter (pdf)",
+          "url": "https://lund.se/download/18.27a83861a04205000a5c1/1788167705058/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lunds%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

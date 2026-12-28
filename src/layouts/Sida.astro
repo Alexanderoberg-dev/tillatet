@@ -1,0 +1,47 @@
+---
+import '@fontsource-variable/overpass';
+import '../styles/sida.css';
+import Karta from '../components/Karta.astro';
+import { helaSverige } from '../data/karta.js';
+
+const { titel, beskrivning, lan, start = helaSverige, index = true } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titel}</title>
+    <meta name="description" content={beskrivning} />
+    {!index && <meta name="robots" content="noindex, follow" />}
+    <link rel="canonical" href={url} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:title" content={titel} />
+    <meta property="og:description" content={beskrivning} />
+    <meta property="og:url" content={url} />
+  </head>
+  <body data-niva={lan ? 'lan' : 'sverige'} data-lan={lan?.slug} data-vy={start}>
+    <a class="hoppa" href="#panel">Hoppa till innehållet</a>
+    <header>
+      <a class="logga" href="/">tillåtet<span>.se</span></a>
+      <form id="sok" role="search">
+        <label for="sokfalt">Sök kommun</label>
+        <input id="sokfalt" type="search" autocomplete="off" placeholder="Sök kommun" />
+        <ul id="traffar" hidden></ul>
+      </form>
+    </header>
+    <main>
+      <Karta lan={lan} start={start} />
+      <div id="panel" tabindex="-1">
+        <slot />
+        <footer>
+          <p>Tillåtet.se drivs inte av någon kommun eller myndighet. Reglerna kan ändras, så kontrollera alltid källan. <a href="/om/">Om sajten</a></p>
+        </footer>
+      </div>
+    </main>
+    <script>
+      import '../scripts/karta.js';
+    </script>
+  </body>
+</html>

@@ -1,0 +1,496 @@
+// Kartan fungerar som vanliga länkar även utan JavaScript.
+// Här läggs det till att bitarna lyfter, att kartan zoomar och att sidan byts utan omladdning.
+const svg = document.querySelector('#karta');
+const namnlager = document.querySelector('#namn');
+const lyftlager = document.querySelector('#lyft');
+const etikett = document.querySelector('#etikett');
+const panel = document.querySelector('#panel');
+const yta = svg.parentElement; // hela kartrutan
+const SVG = 'http://www.w3.org/2000/svg';
+const lugn = matchMedia('(prefers-reduced-motion: reduce)');
+const SIDOR = 6; // antal lager som bildar kanten på en lyft bit
+
+// Hela landet får en tjock kant, så att det ligger som en skiva på bordet
+const land = [...svg.querySelectorAll('#lan path')].map((p) => p.getAttribute('d')).join('');
+for (const i of [1, 0.66, 0.33]) {
+  const p = document.createElementNS(SVG, 'path');
+  p.setAttribute('d', land);
+  p.style.setProperty('--i', i);
+  svg.querySelector('#sockel').append(p);
+}
+
+/* ---------- Lyfta bitar ---------- */
+
+// Originalet ligger kvar och tar emot musen. En kopia ovanpå lyfter,
+// så att biten inte glider undan under muspekaren.
+function lyft(lank, klass) {
+  const bana = lank.querySelector('path').getAttribute('d');
+  const g = document.createElementNS(SVG, 'g');
+  if (lank.dataset.status) g.dataset.status = lank.dataset.status;
+  g.setAttribute('class', `bit ${klass} ${lank.classList.contains('ifylld') ? 'ifylld' : ''}`);
+  for (let i = 0; i <= SIDOR; i++) {
+    const p = document.createElementNS(SVG, 'path');
+    p.setAttribute('d', bana);
+    p.style.setProperty('--i', i / SIDOR);
+    p.setAttribute('class', i === SIDOR ? 'topp' : i === 0 ? 'skugga' : 'kant');
+    g.append(p);
+  }
+  lyftlager.append(g);
+  g.getBoundingClientRect(); // tvingar fram startläget så att rörelsen syns
+  g.classList.add('uppe');
+  return g;
+}
+
+function sank(g) {
+  if (!g) return;
+  g.classList.remove('uppe');
+  setTimeout(() => g.remove(), lugn.matches ? 0 : 200);
+}
+
+// Kommunens namn på kartan följer med biten upp
+const namnFor = (lank) => namnlager.querySelector(`[data-namn="${lank.dataset.namn}"]:not([hidden])`);
+
+let hovrad = null; // { lank, g }
+let vald = null;
+
+function peka(lank) {
+  if (hovrad?.lank === lank) return;
+  sank(hovrad?.g);
+  hovrad = null;
+  namnlager.querySelector('.hovrad')?.classList.remove('hovrad');
+  // Etiketten behövs bara när namnet inte redan syns på kartan
+  const namn = lank && namnFor(lank);
+  const svar = lank && svarstext(lank);
+  etikett.hidden = !lank || Boolean(namn && !svar);
+  if (!lank) return;
+  etikett.textContent = svar ? `${lank.dataset.namn}: ${svar}` : lank.dataset.namn;
+  if (lank === vald?.lank) return;
+  hovrad = { lank, g: lyft(lank, 'hovrad') };
+  namn?.classList.add('hovrad');
+}
+
+function flyttaEtikett(x, y) {
+  const ram = yta.getBoundingClientRect();
+  etikett.style.translate = `calc(${x - ram.left}px - 50%) calc(${y - ram.top}px - 100% - 22px)`;
+}
+
+// Det län man redan är inne i ska inte lyfta
+const bitUnder = (mal) => {
+  const lank = mal.closest?.('#karta a');
+  return lank && !(lank.dataset.slug && lank.dataset.slug === document.body.dataset.lan) ? lank : null;
+};
+
+svg.addEventListener('pointermove', (e) => {
+  if (e.pointerType === 'touch' || drag) return;
+  peka(bitUnder(e.target));
+  flyttaEtikett(e.clientX, e.clientY);
+});
+svg.addEventListener('pointerleave', () => peka(null));
+svg.addEventListener('focusin', (e) => {
+  const lank = bitUnder(e.target);
+  if (!lank?.matches(':focus-visible')) return;
+  peka(lank);
+  const r = lank.getBoundingClientRect();
+  flyttaEtikett(r.left + r.width / 2, r.top + r.height / 2);
+});
+svg.addEventListener('focusout', () => peka(null));
+
+// Hovrar man ett namn i listan lyfter samma bit på kartan
+const bitForLank = (mal) => {
+  const a = mal.closest?.('.lista a');
+  return a && svg.querySelector(`a[href="${a.getAttribute('href')}"]`);
+};
+panel.addEventListener('pointerover', (e) => {
+  const bit = e.pointerType !== 'touch' && bitForLank(e.target);
+  peka(bit || null);
+  if (!bit) return;
+  const r = bit.getBoundingClientRect();
+  flyttaEtikett(r.left + r.width / 2, r.top + r.height / 2);
+});
+panel.addEventListener('pointerleave', () => peka(null));
+
+/* ---------- Filter ---------- */
+
+const filterval = document.querySelector('#filter');
+const statusText = Object.fromEntries(
+  [...yta.querySelectorAll('.med-filter [data-status]')].map((p) => [p.dataset.status, p.dataset.text]),
+);
+let filter = ''; // id på vald regel, t.ex. 'grilla'
+
+// { 'ja-men': 2, oklart: 1 } för vald regel, vanligaste svaret först
+function svarFor(lank) {
+  if (!filter || !lank.dataset.svar) return [];
+  return Object.entries(JSON.parse(lank.dataset.svar)[filter]).sort((a, b) => b[1] - a[1]);
+}
+
+function svarstext(lank) {
+  if (!filter) return '';
+  const svar = svarFor(lank);
+  if (!svar.length) return 'inte kontrollerat';
+  if (!lank.dataset.slug) return statusText[svar[0][0]];
+  return svar.map(([status, antal]) => `${statusText[status]} (${antal})`).join(' / ');
+}
+
+// Ett län får färg efter det vanligaste svaret bland kommunerna
+function fargaKartan() {
+  if (filter) document.body.dataset.filter = filter;
+  else delete document.body.dataset.filter;
+  const satt = (el, status) => (status ? (el.dataset.status = status) : delete el.dataset.status);
+  for (const bit of svg.querySelectorAll('#lan a, #kommuner a')) {
+    const status = svarFor(bit)[0]?.[0];
+    satt(bit, status);
+    const ilista = panel.querySelector(`.lista a[href="${bit.getAttribute('href')}"]`);
+    if (ilista) satt(ilista, status);
+    const namn = !bit.dataset.slug && namnlager.querySelector(`[data-namn="${bit.dataset.namn}"]`);
+    if (namn) satt(namn, status);
+  }
+}
+
+// På en kommunsida öppnas svaret man filtrerar på
+function visaValdRegel() {
+  panel.querySelector('.aktuell')?.classList.remove('aktuell');
+  const rad = filter && panel.querySelector(`.regler > #${filter}`);
+  if (!rad) return;
+  rad.classList.add('aktuell');
+  rad.querySelector('details').open = true;
+  if (panel.scrollHeight > panel.clientHeight) {
+    panel.scrollTop += rad.getBoundingClientRect().top - panel.getBoundingClientRect().top - 24;
+  }
+}
+
+function lasFilter() {
+  const onskat = new URLSearchParams(location.search).get('visa') ?? '';
+  const val = [...filterval.elements.visa];
+  const knapp = val.find((r) => r.value === onskat) ?? val.at(-1); // sist ligger "Visa allt"
+  knapp.checked = true;
+  // På smala skärmar är filtret en rad, dra fram det valda
+  const rad = filterval.querySelector('.val');
+  rad.scrollLeft = onskat ? knapp.parentElement.offsetLeft - rad.clientWidth / 2 : 0;
+  filter = knapp.value;
+}
+
+filterval.addEventListener('change', () => {
+  filter = filterval.elements.visa.value;
+  history.replaceState(null, '', location.pathname + (filter ? `?visa=${filter}` : ''));
+  peka(null);
+  fargaKartan();
+  markeraVald();
+  visaValdRegel();
+});
+filterval.addEventListener('submit', (e) => e.preventDefault());
+
+/* ---------- Zoom ---------- */
+
+// Höjd, skugga och text anges i pixlar men ritas i kartans enheter
+function anpassaSkala() {
+  // Räknas på kartans egen yta, eftersom lutningen gör skärmmåtten missvisande
+  const [x0, y0, b, h] = svg.getAttribute('viewBox').split(' ').map(Number);
+  const skala = Math.min(svg.clientWidth / b, svg.clientHeight / h);
+  svg.style.setProperty('--px', 1 / skala);
+
+  // Namnen ligger ovanpå den lutande kartan, så att de alltid är raka och skarpa.
+  // Här räknas ut var på skärmen varje kommun hamnar.
+  const lutning = new DOMMatrix(getComputedStyle(svg).transform);
+  const avstand = parseFloat(getComputedStyle(yta).perspective);
+  for (const n of namnlager.children) {
+    const p = lutning.transformPoint({
+      x: (n.dataset.x - x0 - b / 2) * skala,
+      y: (n.dataset.y - y0 - h / 2) * skala,
+    });
+    const narhet = avstand / (avstand - p.z); // över 1 = nära betraktaren
+    n.style.translate = `calc(${p.x * narhet}px - 50%) calc(${p.y * narhet}px - 50%)`;
+    n.hidden = n.textContent.length * 7.6 > n.dataset.bredd * skala * narhet * 0.8;
+  }
+}
+
+let pagaende = 0;
+let ruta = svg.getAttribute('viewBox'); // dit kartan är på väg eller redan är
+function zooma(till) {
+  cancelAnimationFrame(pagaende);
+  ruta = till;
+  visaZoomlage();
+  const mal = till.split(' ').map(Number);
+  const fran = svg.getAttribute('viewBox').split(' ').map(Number);
+  const klar = () => { svg.setAttribute('viewBox', till); anpassaSkala(); };
+  if (lugn.matches || fran.every((v, i) => v === mal[i])) return klar();
+  const start = performance.now();
+  const steg = (nu) => {
+    const t = Math.min(1, (nu - start) / 650);
+    if (t === 1) return klar();
+    const e = t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2;
+    svg.setAttribute('viewBox', fran.map((v, i) => v + (mal[i] - v) * e).join(' '));
+    anpassaSkala();
+    pagaende = requestAnimationFrame(steg);
+  };
+  pagaende = requestAnimationFrame(steg);
+}
+new ResizeObserver(anpassaSkala).observe(svg);
+
+/* ---------- Zooma och dra själv ---------- */
+
+const MAX = 8; // hur många gånger större än grundläget
+const tal = (text) => text.split(' ').map(Number);
+const grund = () => tal(document.body.dataset.vy);
+const zoomgrad = () => grund()[2] / tal(ruta)[2];
+const inUt = { in: document.querySelector('#zooma-in'), ut: document.querySelector('#zooma-ut') };
+
+function visaZoomlage() {
+  const grad = zoomgrad();
+  yta.classList.toggle('inzoomad', grad > 1.01);
+  inUt.in.disabled = grad > MAX * 0.99;
+  inUt.ut.disabled = grad < 1.01 && document.body.dataset.niva === 'sverige';
+}
+
+// Från en punkt på skärmen till avståndet från kartans mitt, med lutningen borträknad
+function paKartan(klientX, klientY) {
+  const ram = yta.getBoundingClientRect();
+  // #namn ligger i kartans mittpunkt
+  const x = klientX - ram.left - namnlager.offsetLeft;
+  const y = klientY - ram.top - namnlager.offsetTop;
+  const m = new DOMMatrix(getComputedStyle(svg).transform);
+  const avstand = parseFloat(getComputedStyle(yta).perspective);
+  const dy = (avstand * (y - m.m42)) / (avstand * m.m22 + y * m.m23);
+  return [(x * (avstand - dy * m.m23)) / avstand, dy];
+}
+
+const skalaFor = ([, , b, h]) => Math.min(svg.clientWidth / b, svg.clientHeight / h);
+
+// Kartpunkten som ligger under muspekaren
+function punktUnder(klientX, klientY, r = tal(ruta)) {
+  const [dx, dy] = paKartan(klientX, klientY);
+  const s = skalaFor(r);
+  return [r[0] + r[2] / 2 + dx / s, r[1] + r[3] / 2 + dy / s];
+}
+
+// Räknar ut rutan där kartpunkten hamnar under (klientX, klientY) vid en viss zoom
+function rutaDar(punkt, klientX, klientY, grad) {
+  const [gx, gy, gb, gh] = grund();
+  grad = Math.max(1, Math.min(MAX, grad));
+  const b = gb / grad, h = gh / grad;
+  const [dx, dy] = paKartan(klientX, klientY);
+  const s = skalaFor([0, 0, b, h]);
+  const inom = (v, min, max) => Math.max(min, Math.min(max, v));
+  return [
+    inom(punkt[0] - dx / s - b / 2, gx, gx + gb - b),
+    inom(punkt[1] - dy / s - h / 2, gy, gy + gh - h),
+    b, h,
+  ].join(' ');
+}
+
+function hoppaTill(r) {
+  cancelAnimationFrame(pagaende);
+  ruta = r;
+  pagaende = requestAnimationFrame(() => {
+    svg.setAttribute('viewBox', ruta);
+    anpassaSkala();
+    visaZoomlage();
+  });
+}
+
+// Är man redan helt utzoomad i ett län går man tillbaka till hela Sverige
+const uppEttSteg = () => document.body.dataset.niva === 'lan' && visa('/');
+
+function knappzoom(faktor) {
+  if (faktor < 1 && zoomgrad() < 1.01) return uppEttSteg();
+  const ram = yta.getBoundingClientRect();
+  const mitt = [ram.left + namnlager.offsetLeft, ram.top + namnlager.offsetTop];
+  zooma(rutaDar(punktUnder(...mitt), ...mitt, zoomgrad() * faktor));
+}
+inUt.in.addEventListener('click', () => knappzoom(1.6));
+inUt.ut.addEventListener('click', () => knappzoom(1 / 1.6));
+
+let senasteHjul = 0;
+yta.addEventListener('wheel', (e) => {
+  if (e.target.closest('#filter')) return;
+  // På smala skärmar scrollar hjulet sidan, om man inte nyper eller håller Ctrl
+  if (!e.ctrlKey && matchMedia('(max-width: 860px)').matches) return;
+  e.preventDefault();
+  const nyRorelse = e.timeStamp - senasteHjul > 300;
+  senasteHjul = e.timeStamp;
+  const steg = e.deltaY * (e.deltaMode === 1 ? 16 : 1) * (e.ctrlKey ? 5 : 1);
+  if (steg > 0 && zoomgrad() < 1.01) {
+    if (nyRorelse) uppEttSteg();
+    return;
+  }
+  const faktor = Math.exp(-Math.max(-160, Math.min(160, steg)) * 0.002);
+  // Utgår från det som syns just nu, även mitt i en animering
+  ruta = svg.getAttribute('viewBox');
+  hoppaTill(rutaDar(punktUnder(e.clientX, e.clientY), e.clientX, e.clientY, zoomgrad() * faktor));
+}, { passive: false });
+
+// Dra med musen eller ett finger, nyp med två fingrar
+const pekare = new Map();
+let drag = null; // { punkt, fran, avstand, grad }
+let nyssDragen = false;
+
+function borjaDra() {
+  const p = [...pekare.values()];
+  const mitt = p.length > 1 ? [(p[0].x + p[1].x) / 2, (p[0].y + p[1].y) / 2] : [p[0].x, p[0].y];
+  return {
+    punkt: punktUnder(...mitt),
+    avstand: p.length > 1 ? Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y) : 0,
+    grad: zoomgrad(),
+  };
+}
+
+yta.addEventListener('pointerdown', (e) => {
+  if (e.button || e.target.closest('.zoom, #filter')) return;
+  nyssDragen = false;
+  pekare.set(e.pointerId, { x: e.clientX, y: e.clientY, startX: e.clientX, startY: e.clientY });
+  if (pekare.size === 2) drag = borjaDra();
+});
+yta.addEventListener('pointermove', (e) => {
+  const p = pekare.get(e.pointerId);
+  if (!p) return;
+  if (!drag) {
+    if (zoomgrad() < 1.01 || Math.hypot(e.clientX - p.startX, e.clientY - p.startY) < 6) return;
+    drag = borjaDra();
+  }
+  if (!nyssDragen) {
+    nyssDragen = true;
+    peka(null);
+    yta.classList.add('drar');
+    for (const id of pekare.keys()) yta.setPointerCapture(id);
+  }
+  p.x = e.clientX;
+  p.y = e.clientY;
+  const alla = [...pekare.values()];
+  if (alla.length > 1) {
+    const [a, b] = alla;
+    const grad = drag.avstand ? (drag.grad * Math.hypot(a.x - b.x, a.y - b.y)) / drag.avstand : drag.grad;
+    hoppaTill(rutaDar(drag.punkt, (a.x + b.x) / 2, (a.y + b.y) / 2, grad));
+  } else {
+    hoppaTill(rutaDar(drag.punkt, p.x, p.y, drag.grad));
+  }
+});
+for (const typ of ['pointerup', 'pointercancel']) {
+  yta.addEventListener(typ, (e) => {
+    if (!pekare.delete(e.pointerId)) return;
+    drag = drag && pekare.size ? borjaDra() : null;
+    if (!drag) yta.classList.remove('drar');
+  });
+}
+yta.addEventListener('dragstart', (e) => e.preventDefault());
+// Ett drag ska inte räknas som ett klick på länet man släpper på
+yta.addEventListener('click', (e) => {
+  if (nyssDragen) { e.preventDefault(); e.stopPropagation(); nyssDragen = false; }
+}, true);
+
+/* ---------- Byta sida ---------- */
+
+function markeraVald() {
+  sank(vald?.g);
+  vald = null;
+  svg.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  const lank = svg.querySelector(`#kommuner a[href="${location.pathname}"]`);
+  if (!lank) return;
+  lank.setAttribute('aria-current', 'page');
+  vald = { lank, g: lyft(lank, 'vald') };
+  namnlager.querySelector(`[data-namn="${lank.dataset.namn}"]`)?.classList.add('vald');
+}
+
+let senaste = 0;
+async function visa(adress, { spara = true } = {}) {
+  const nummer = ++senaste;
+  let sida;
+  try {
+    const svar = await fetch(adress);
+    if (!svar.ok) throw new Error(svar.status);
+    sida = new DOMParser().parseFromString(await svar.text(), 'text/html');
+  } catch {
+    location.href = adress;
+    return;
+  }
+  if (nummer !== senaste) return; // användaren hann klicka på något annat
+  if (spara) history.pushState(null, '', adress + (filter ? `?visa=${filter}` : ''));
+
+  const gammalVy = document.body.dataset.vy;
+  peka(null);
+  document.title = sida.title;
+  for (const namn of ['niva', 'lan', 'vy']) {
+    if (sida.body.dataset[namn]) document.body.dataset[namn] = sida.body.dataset[namn];
+    else delete document.body.dataset[namn];
+  }
+  for (const id of ['kommuner', 'namn', 'panel']) {
+    document.getElementById(id).replaceChildren(...sida.getElementById(id).childNodes);
+  }
+  fargaKartan();
+  markeraVald();
+  // Byter man kommun inom samma län behålls zoomen
+  if (gammalVy === document.body.dataset.vy) anpassaSkala();
+  else zooma(document.body.dataset.vy);
+  panel.scrollTop = 0;
+  visaValdRegel();
+  if (matchMedia('(max-width: 860px)').matches && vald) panel.scrollIntoView({ behavior: lugn.matches ? 'auto' : 'smooth' });
+  else scrollTo(0, 0);
+  panel.focus({ preventScroll: true });
+}
+
+document.addEventListener('click', (e) => {
+  const a = e.target.closest?.('a');
+  if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const url = new URL(a.getAttribute('href'), location.href);
+  if (url.origin !== location.origin || url.hash) return;
+  e.preventDefault();
+  if (url.pathname !== location.pathname) visa(url.pathname);
+});
+addEventListener('popstate', () => {
+  lasFilter();
+  visa(location.pathname, { spara: false });
+});
+
+/* ---------- Sök ---------- */
+
+const falt = document.querySelector('#sokfalt');
+const traffar = document.querySelector('#traffar');
+let lista;
+
+async function sok() {
+  lista ??= fetch('/kommuner.json').then((s) => s.json());
+  const alla = await lista;
+  const ord = falt.value.trim().toLocaleLowerCase('sv');
+  const hittade = ord
+    ? alla.filter((k) => k.namn.toLocaleLowerCase('sv').includes(ord))
+        .sort((a, b) => b.namn.toLocaleLowerCase('sv').startsWith(ord) - a.namn.toLocaleLowerCase('sv').startsWith(ord))
+        .slice(0, 6)
+    : [];
+  traffar.replaceChildren(...hittade.map((k) => {
+    const li = document.createElement('li');
+    const a = document.createElement('a');
+    a.href = k.adress;
+    a.className = k.ifylld ? 'ifylld' : '';
+    a.append(k.namn, Object.assign(document.createElement('small'), { textContent: k.lan }));
+    li.append(a);
+    return li;
+  }));
+  if (ord && !hittade.length) {
+    traffar.append(Object.assign(document.createElement('li'), { textContent: 'Ingen kommun med det namnet' }));
+  }
+  traffar.hidden = !ord;
+}
+const stangSok = () => { traffar.hidden = true; falt.value = ''; };
+falt.addEventListener('input', sok);
+document.querySelector('#sok').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  await sok();
+  traffar.querySelector('a')?.click();
+});
+document.querySelector('#sok').addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') { stangSok(); falt.focus(); }
+  const steg = { ArrowDown: 1, ArrowUp: -1 }[e.key];
+  if (!steg || traffar.hidden) return;
+  e.preventDefault();
+  const val = [falt, ...traffar.querySelectorAll('a')];
+  val[Math.max(0, Math.min(val.length - 1, val.indexOf(document.activeElement) + steg))].focus();
+});
+document.addEventListener('click', (e) => {
+  if (traffar.contains(e.target) || !e.target.closest('#sok')) stangSok();
+});
+
+filterval.hidden = false;
+lasFilter();
+fargaKartan();
+markeraVald();
+anpassaSkala();
+visaZoomlage();
+visaValdRegel();

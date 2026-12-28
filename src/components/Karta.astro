@@ -1,0 +1,47 @@
+---
+import { lan as allaLan, svarFor } from '../data/karta.js';
+import { regler, statusText } from '../data/regler.js';
+const { lan, start } = Astro.props;
+---
+<div class="karta">
+  <svg id="karta" viewBox={start} aria-label="Karta över Sveriges län och kommuner">
+    <g id="sockel" aria-hidden="true"></g>
+    <g id="lan">
+      {allaLan.map((l) => (
+        <a href={l.adress} data-namn={l.namn} data-slug={l.slug} data-svar={svarFor(l.kommuner)} class:list={{ ifylld: l.antalIfyllda > 0 }}>
+          <title>{l.namn}</title><path d={l.bana} />
+        </a>
+      ))}
+    </g>
+    <g id="kommuner">
+      {lan?.kommuner.map((k) => (
+        <a href={k.adress} data-namn={k.namn} data-svar={svarFor([k])} class:list={{ ifylld: k.innehall }}>
+          <title>{k.namn}</title><path d={k.bana} />
+        </a>
+      ))}
+    </g>
+    <g id="lyft" aria-hidden="true"></g>
+  </svg>
+  <div id="namn" aria-hidden="true">
+    {lan?.kommuner.map((k) => <span data-x={k.punkt[0]} data-y={k.punkt[1]} data-bredd={k.ruta[2]} data-namn={k.namn} hidden>{k.namn}</span>)}
+  </div>
+  <div class="zoom">
+    <button type="button" id="zooma-in" aria-label="Zooma in"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14" /></svg></button>
+    <button type="button" id="zooma-ut" aria-label="Zooma ut"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14" /></svg></button>
+  </div>
+  <p id="etikett" aria-hidden="true" hidden></p>
+  <form id="filter" hidden>
+    <fieldset>
+      <legend>Får man …</legend>
+      <div class="val">
+        {regler.map((r) => <label><input type="radio" name="visa" value={r.id} /><span>{r.filter}</span></label>)}
+        <label class="allt"><input type="radio" name="visa" value="" checked /><span>Visa allt</span></label>
+      </div>
+    </fieldset>
+  </form>
+  <p class="forklaring utan-filter"><span><i class="prov"></i>Regler finns</span><span><i class="prov tom"></i>Kommer senare</span></p>
+  <p class="forklaring med-filter">
+    {Object.entries(statusText).map(([status, text]) => <span><i class="prov" data-status={status} data-text={text}></i>{text}</span>)}
+    <span><i class="prov tom"></i>Inte kontrollerat</span>
+  </p>
+</div>

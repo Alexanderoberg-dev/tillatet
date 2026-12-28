@@ -1,0 +1,31 @@
+---
+import Sida from '../../layouts/Sida.astro';
+import { lan as allaLan, vy } from '../../data/karta.js';
+
+export function getStaticPaths() {
+  return allaLan.map((l) => ({ params: { lan: l.slug }, props: { l } }));
+}
+const { l } = Astro.props;
+const klara = l.kommuner.filter((k) => k.innehall);
+const antal = l.kommuner.length;
+---
+<Sida
+  titel={`Vad är tillåtet i ${l.namn}? | Tillåtet.se`}
+  beskrivning={`Välj kommun i ${l.namn} och se vad som gäller för grillning, alkohol, hundar, fyrverkerier och tältning.`}
+  lan={l}
+  start={vy(l.ruta)}
+  index={klara.length > 0}
+>
+  <p class="stig"><a href="/">Hela Sverige</a></p>
+  <h1>{l.namn}</h1>
+  <p class="ingress">
+    {antal === 1 ? 'Länet har en kommun.' : `Länet har ${antal} kommuner. Välj en på kartan eller i listan.`}
+    {klara.length === 0
+      ? ' Vi har inte fyllt i några regler här ännu.'
+      : ` Regler finns för ${new Intl.ListFormat('sv').format(klara.map((k) => k.namn))}.`}
+  </p>
+  <h2>Kommuner</h2>
+  <ul class="lista">
+    {l.kommuner.map((k) => <li><a href={k.adress} class:list={{ ifylld: k.innehall }}>{k.namn}</a></li>)}
+  </ul>
+</Sida>

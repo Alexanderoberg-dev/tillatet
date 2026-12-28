@@ -1,0 +1,92 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, men aldrig direkt på marken i tätbebyggt område.",
+      "villkor": [
+        "I övrigt får du grilla var som helst på offentlig plats, dygnet runt, utom på stränderna.",
+        "På Ribersborgsstranden, i Sibbarp och på Klagshamns badplats får du mellan 9 och 17 bara grilla på de markerade grillplatserna. Övriga tider går det bra med egen grill även utanför dem.",
+        "I naturreservat gäller särskilda regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Malmö stad om grillning",
+          "url": "https://malmo.se/Bo-och-leva/Stadsmiljo-och-trafik/Regler-pa-offentliga-platser/Grilla-pa-offentlig-plats.html"
+        },
+        {
+          "namn": "Malmös ordningsföreskrifter (pdf)",
+          "url": "https://malmo.se/download/18.7e4bdcf31a182891259248f/1793603813401/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Malm%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men i stora delar av staden är det förbjudet om drickandet stör ordningen.",
+      "villkor": [
+        "Förbudet gäller sprit, vin och starköl på offentlig plats.",
+        "Området omfattar bland annat det som ligger innanför Inre Ringvägen och sträcker sig ner till Sibbarp. Exakta gränser finns i 13 § och på kommunens karta (bilaga 2).",
+        "Skolgårdar och begravningsplatser som är öppna för allmänheten räknas också."
+      ],
+      "kallor": [
+        {
+          "namn": "Malmös ordningsföreskrifter (pdf)",
+          "url": "https://malmo.se/download/18.7e4bdcf31a182891259248f/1793603813401/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Malm%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller 15 mars–30 september i alla tätbebyggda områden, parker och på campingplatser.",
+        "Koppel gäller året runt i bland annat innerstaden, Västra Hamnen, naturreservat, naturområden, rekreationsområden, på motionsspår, skolgårdar och kyrkogårdar.",
+        "Hundar får inte vara på stränder och badplatser 15 mars–30 september, och aldrig på lekplatser.",
+        "Det finns hundrastplatser och 61 inhägnade hundrastgårdar där hunden får vara lös."
+      ],
+      "kallor": [
+        {
+          "namn": "Malmö stad om hundrastning",
+          "url": "https://malmo.se/Bo-och-leva/Stadsmiljo-och-trafik/Regler-pa-offentliga-platser/Hundrastning.html"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 22.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Alltid förbjudet på kyrkogårdar och begravningsplatser, inomhus på offentlig plats och närmare än 200 meter från sjukhusområdet.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Malmö stad om fyrverkerier",
+          "url": "https://malmo.se/Bo-och-leva/Stadsmiljo-och-trafik/Regler-pa-offentliga-platser/Fyrverkerier.html"
+        },
+        {
+          "namn": "Malmös ordningsföreskrifter (pdf)",
+          "url": "https://malmo.se/download/18.7e4bdcf31a182891259248f/1793603813401/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Malm%C3%B6%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats. Du får bara campa på iordningställda campingplatser.",
+      "villkor": [
+        "Förbudet gäller även att sova i bil, husbil, husvagn eller taktält.",
+        "Kommunen hänvisar till First Camp Sibbarp."
+      ],
+      "kallor": [
+        {
+          "namn": "Malmö stad om att tälta och campa",
+          "url": "https://malmo.se/Bo-och-leva/Stadsmiljo-och-trafik/Regler-pa-offentliga-platser/Talta-och-campa-.html"
+        },
+        {
+          "namn": "Malmös ordningsföreskrifter (pdf)",
+          "url": "https://malmo.se/download/18.7e4bdcf31a182891259248f/1793603813401/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Malm%C3%B6%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+---
+import Sida from '../layouts/Sida.astro';
+import { lan } from '../data/karta.js';
+---
+<Sida
+  titel="Tillåtet.se: vad är tillåtet i din kommun?"
+  beskrivning="Får man grilla, dricka alkohol, släppa hunden, skjuta fyrverkerier eller tälta i din kommun? Klicka på kartan och se vad som gäller."
+>
+  <h1>Vad är tillåtet där du är?</h1>
+  <p class="ingress">Reglerna för grillning, alkohol, hundar, fyrverkerier och tältning skiljer sig mellan kommuner. Klicka på ett län och sedan på en kommun.</p>
+  <h2>Alla län</h2>
+  <ul class="lista">
+    {lan.map((l) => <li><a href={l.adress} class:list={{ ifylld: l.antalIfyllda > 0 }}>{l.namn}</a></li>)}
+  </ul>
+</Sida>

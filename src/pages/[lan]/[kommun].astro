@@ -1,0 +1,62 @@
+---
+import Sida from '../../layouts/Sida.astro';
+import Skylt from '../../components/Skylt.astro';
+import { lan as allaLan, vy } from '../../data/karta.js';
+import { regler, statusText } from '../../data/regler.js';
+
+export function getStaticPaths() {
+  return allaLan.flatMap((l) =>
+    l.kommuner.map((k) => ({ params: { lan: l.slug, kommun: k.slug }, props: { l, k } })),
+  );
+}
+const { l, k } = Astro.props;
+const datum = k.innehall &&
+  new Date(k.innehall.kontrollerad).toLocaleDateString('sv-SE', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Sida
+  titel={`Vad är tillåtet i ${k.namn}? | Tillåtet.se`}
+  beskrivning={`Se vad som gäller i ${k.namn} för grillning, alkohol, hundar, fyrverkerier och tältning.`}
+  lan={l}
+  start={vy(l.ruta)}
+  index={Boolean(k.innehall)}
+>
+  <p class="stig"><a href="/">Hela Sverige</a> <span aria-hidden="true">›</span> <a href={l.adress}>{l.namn}</a></p>
+  <h1>{k.namn}</h1>
+  {k.innehall ? (
+    <>
+      <p class="kontroll">Kontrollerat mot kommunens källor {datum}</p>
+      <ol class="regler">
+        {regler.map((r) => {
+          const svar = k.innehall.regler[r.id];
+          return (
+            <li id={r.id}>
+              <Skylt status={svar.status} />
+              <div>
+                <h2>{r.fraga}</h2>
+                <p class="kort">{svar.kort}</p>
+                <details>
+                  <summary>Villkor och källor</summary>
+                  <ul>{svar.villkor.map((v) => <li>{v}</li>)}</ul>
+                  <p><strong>I hela Sverige:</strong> {r.landet.text} <a href={r.landet.kalla.url}>{r.landet.kalla.namn}</a></p>
+                  <p class="kallor">Källa: {svar.kallor.map((s, i) => <>{i > 0 && ', '}<a href={s.url}>{s.namn}</a></>)}</p>
+                </details>
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+      <h2>Så läser du skyltarna</h2>
+      <ul class="skyltar">
+        {Object.entries(statusText).map(([s, t]) => <li><Skylt status={s} />{t}</li>)}
+      </ul>
+    </>
+  ) : (
+    <>
+      <p class="ingress">Vi har inte kontrollerat reglerna i {k.namn} ännu.</p>
+      <p>Sök efter ”lokala ordningsföreskrifter” på kommunens webbplats så länge. Det här gäller i hela Sverige:</p>
+      <ul class="landet">
+        {regler.map((r) => <li>{r.landet.text} <a href={r.landet.kalla.url}>{r.landet.kalla.namn}</a></li>)}
+      </ul>
+    </>
+  )}
+</Sida>

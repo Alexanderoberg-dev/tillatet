@@ -25,8 +25,14 @@ const banaFor = (lank) => lank.querySelector('path').getAttribute('d');
 const land = lanbitar.map(banaFor).join('');
 
 // Grunt vatten längs kusten, en mjuk skugga och ljus som faller in från norr
-for (const bredd of [44, 26, 11]) rita(svg.querySelector('#kust'), land, { '--bredd': bredd });
-rita(svg.querySelector('#kust'), land).setAttribute('class', 'markskugga');
+// Ett streck per län, så att webbläsaren kan hoppa över de län som inte syns när man zoomat in.
+for (const bredd of [44, 26, 11, 0]) {
+  const g = document.createElementNS(SVG, 'g');
+  g.setAttribute('class', bredd ? 'grunt' : 'markskugga');
+  g.style.setProperty('--bredd', bredd || 6);
+  for (const lank of lanbitar) rita(g, banaFor(lank));
+  svg.querySelector('#kust').append(g);
+}
 svg.querySelector('#dager').setAttribute('d', land);
 
 // Varje län får en tjock kant i sin egen färg, så att landet ligger som en skiva på bordet
@@ -160,7 +166,7 @@ function fargaKartan() {
   else delete document.body.dataset.filter;
   const satt = (el, status) => (status ? (el.dataset.status = status) : delete el.dataset.status);
   // En tydlig ram runt länet man är inne i
-  lansram.setAttribute('d', '');
+  lansram.setAttribute('d', yta.classList.contains('narbild') && kommunerInne ? land : '');
   for (const bit of svg.querySelectorAll('#lan a, #kommuner a')) {
     const status = svarFor(bit)[0]?.[0];
     satt(bit, status);
@@ -176,6 +182,12 @@ function fargaKartan() {
     if (ilista) satt(ilista, status);
     const namn = !bit.dataset.slug && namnlager.querySelector(`[data-namn="${bit.dataset.namn}"]`);
     if (namn) satt(namn, status);
+  }
+  // I närbild har staden samma färg som sin kommun, annars som länet
+  if (!kommunerInne || !yta.classList.contains('narbild')) return;
+  for (const s of stader) {
+    const kommun = svg.querySelector(`#kommuner a[data-namn="${s.textContent}"]`);
+    if (kommun) satt(s, svarFor(kommun)[0]?.[0]);
   }
 }
 
@@ -212,6 +224,52 @@ filterval.addEventListener('change', () => {
 });
 filterval.addEventListener('submit', (e) => e.preventDefault());
 
+/* ---------- Alla kommuner när man zoomar in på Sverige ---------- */
+
+const NARBILD = 2; // så många gånger man ska ha zoomat in
+let kommundata;
+let kommunerInne = false;
+
+function visaNarbild() {
+  const nara = zoomgrad() >= NARBILD;
+  if (nara === yta.classList.contains('narbild')) return;
+  yta.classList.toggle('narbild', nara);
+  if (nara) laggInKommuner();
+  if (kommunerInne) fargaKartan();
+}
+
+async function laggInKommuner() {
+  if (kommunerInne) return;
+  try {
+    kommundata ??= fetch('/kommunkarta.json').then((s) => (s.ok ? s.json() : Promise.reject(s.status)));
+    const alla = await kommundata;
+    // Användaren kan ha bytt sida eller zoomat ut medan formerna hämtades
+    if (kommunerInne || document.body.dataset.niva !== 'sverige') return;
+    svg.querySelector('#kommuner').replaceChildren(...alla.map((k) => {
+      const a = document.createElementNS(SVG, 'a');
+      a.setAttribute('href', k.adress);
+      a.setAttribute('tabindex', '-1'); // med tangentbord når man kommunerna via sökrutan och listorna
+      a.setAttribute('class', k.ifylld ? 'ifylld' : '');
+      a.dataset.namn = k.namn;
+      if (k.svar) a.dataset.svar = k.svar;
+      rita(a, k.bana);
+      return a;
+    }));
+    namnlager.replaceChildren(...alla.map((k) => {
+      const s = document.createElement('span');
+      Object.assign(s.dataset, { x: k.punkt[0], y: k.punkt[1], bredd: k.bredd, namn: k.namn });
+      s.textContent = k.namn;
+      return s;
+    }));
+    kommunerInne = true;
+    peka(null);
+    fargaKartan();
+    anpassaSkala();
+  } catch {
+    kommundata = undefined; // försök igen nästa gång man zoomar in
+  }
+}
+
 /* ---------- Städer ---------- */
 
 // Namnet hamnar till höger, till vänster, ovanför eller under punkten, där det finns plats.
@@ -223,10 +281,30 @@ function placeraStader(paSkarmen) {
     const r = el.getBoundingClientRect();
     return [r.left - mitt.left, r.top - mitt.top, r.right - mitt.left, r.bottom - mitt.top];
   });
+  // I närbild syns kommunernas namn. Då behövs staden bara om kommunens namn inte fick plats.
+  const synliga = new Map(); // kommunnamn -> ytan som texten tar
+  if (kommunerInne && yta.classList.contains('narbild')) {
+    for (const n of namnlager.children) {
+      if (n.hidden) continue;
+      const [x, y] = paSkarmen(n.dataset);
+      const w = n.textContent.length * 4;
+      synliga.set(n.dataset.namn, { n, yta: [x - w, y - 9, x + w, y + 9] });
+    }
+  }
   const inzoomad = grund()[2] / tal(svg.getAttribute('viewBox'))[2] > 1.3;
-  const krockar = (r) => upptaget.some((u) => r[0] < u[2] && r[2] > u[0] && r[1] < u[3] && r[3] > u[1]);
+  const overlappar = (r) => (u) => r[0] < u[2] && r[2] > u[0] && r[1] < u[3] && r[3] > u[1];
+  const krockar = (r) => upptaget.some(overlappar(r));
+  let mindre = false;
   for (const s of stader) {
-    s.hidden = s.dataset.mindre === 'true' && !inzoomad;
+    // De stora städerna går före kommunnamnen runt om, de mindre får ta den plats som blir över
+    if (s.dataset.mindre === 'true' && !mindre) {
+      mindre = true;
+      for (const { n, yta: r } of synliga.values()) {
+        if (krockar(r)) n.hidden = true;
+        else upptaget.push(r);
+      }
+    }
+    s.hidden = (s.dataset.mindre === 'true' && !inzoomad) || synliga.has(s.textContent);
     if (s.hidden) continue;
     const [x, y] = paSkarmen(s.dataset);
     const w = s.textContent.length * 7 + 2;
@@ -264,11 +342,14 @@ function anpassaSkala() {
     const narhet = avstand / (avstand - p.z); // över 1 = nära betraktaren
     return [p.x * narhet, p.y * narhet, narhet];
   };
-  if (document.body.dataset.niva === 'sverige') placeraStader(paSkarmen);
   for (const n of namnlager.children) {
     const [x, y, narhet] = paSkarmen(n.dataset);
     n.style.translate = `calc(${x}px - 50%) calc(${y}px - 50%)`;
     n.hidden = n.textContent.length * 7.6 > n.dataset.bredd * skala * narhet * 0.8;
+  }
+  if (document.body.dataset.niva === 'sverige') {
+    visaNarbild();
+    placeraStader(paSkarmen);
   }
 }
 
@@ -302,7 +383,8 @@ new ResizeObserver(anpassaSkala).observe(svg);
 
 /* ---------- Zooma och dra själv ---------- */
 
-const MAX = 8; // hur många gånger större än grundläget
+// Hur många gånger större än grundläget. Från hela Sverige behövs mer för att nå de minsta kommunerna.
+const maxZoom = () => (document.body.dataset.niva === 'sverige' ? 12 : 8);
 const tal = (text) => text.split(' ').map(Number);
 const grund = () => tal(document.body.dataset.vy);
 const zoomgrad = () => grund()[2] / tal(ruta)[2];
@@ -311,7 +393,7 @@ const inUt = { in: document.querySelector('#zooma-in'), ut: document.querySelect
 function visaZoomlage() {
   const grad = zoomgrad();
   yta.classList.toggle('inzoomad', grad > 1.01);
-  inUt.in.disabled = grad > MAX * 0.99;
+  inUt.in.disabled = grad > maxZoom() * 0.99;
   inUt.ut.disabled = grad < 1.01 && document.body.dataset.niva === 'sverige';
 }
 
@@ -339,7 +421,7 @@ function punktUnder(klientX, klientY, r = tal(ruta)) {
 // Räknar ut rutan där kartpunkten hamnar under (klientX, klientY) vid en viss zoom
 function rutaDar(punkt, klientX, klientY, grad) {
   const [gx, gy, gb, gh] = grund();
-  grad = Math.max(1, Math.min(MAX, grad));
+  grad = Math.max(1, Math.min(maxZoom(), grad));
   const b = gb / grad, h = gh / grad;
   const [dx, dy] = paKartan(klientX, klientY);
   const s = skalaFor([0, 0, b, h]);
@@ -488,6 +570,8 @@ async function visa(adress, { spara = true } = {}) {
   for (const id of ['kommuner', 'namn', 'panel']) {
     document.getElementById(id).replaceChildren(...sida.getElementById(id).childNodes);
   }
+  kommunerInne = false;
+  yta.classList.remove('narbild');
   fargaKartan();
   markeraVald();
   // Byter man kommun inom samma län behålls zoomen

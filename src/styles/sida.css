@@ -90,8 +90,10 @@ details li, .landet li { margin-bottom: 0.5rem; }
 #karta #lansram { fill: none; stroke: var(--black); stroke-width: 2; pointer-events: none; }
 #karta #sockel path { fill: var(--landsida); stroke: var(--landsida); transition: fill 0.4s, stroke 0.4s; transform: translateY(calc(var(--px) * var(--i) * 10px)); }
 [data-niva='sverige'] #karta #sockel .ifylld path, #karta #sockel .ifylld.oppen path { fill: var(--sida); stroke: var(--sida); }
-#karta #kust path { fill: none; stroke: #fff; stroke-width: calc(var(--bredd) * 1px); opacity: 0.17; }
-#karta #kust .markskugga { fill: var(--black); stroke: var(--black); stroke-width: 6; opacity: 0.16; transform: translate(calc(var(--px) * 5px), calc(var(--px) * 17px)); }
+#karta #kust path { fill: none; stroke: #fff; stroke-width: calc(var(--px) * var(--bredd) * 1px); vector-effect: none; }
+#kust .grunt { opacity: 0.17; }
+#karta #kust .markskugga path { fill: var(--black); stroke: var(--black); }
+#kust .markskugga { opacity: 0.16; transform: translate(calc(var(--px) * 5px), calc(var(--px) * 17px)); }
 #karta #dager { fill: url(#ljus); stroke: none; pointer-events: none; }
 [data-niva='lan'] #karta #dager { display: none; }
 
@@ -115,7 +117,12 @@ details li, .landet li { margin-bottom: 0.5rem; }
 #namn [data-status='oklart'] { --fyll: #5d7078; }
 #namn .hovrad { transform: translateY(-17px); }
 #namn .vald { transform: translateY(-12px); }
-[data-niva='sverige'] #namn, [data-niva='lan'] #stader { visibility: hidden; }
+[data-niva='sverige'] .karta:not(.narbild) #namn, [data-niva='lan'] #stader { visibility: hidden; }
+/* Inzoomad på Sverigekartan syns alla kommuner */
+[data-niva='sverige'] .karta:not(.narbild) #kommuner { display: none; }
+.narbild #kommuner { animation: tona 0.3s; }
+@keyframes tona { from { opacity: 0; } }
+[data-filter][data-niva='sverige'] .narbild #karta #sockel .ifylld path { fill: var(--landsida); stroke: var(--landsida); }
 
 #stader { position: absolute; left: var(--mitt); top: 50%; pointer-events: none; }
 #stader span { position: absolute; transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.3, 1); }
@@ -134,6 +141,9 @@ details li, .landet li { margin-bottom: 0.5rem; }
 .karta { touch-action: pan-y; }
 .karta.inzoomad { touch-action: none; cursor: grab; }
 .karta.drar, .karta.drar #karta a { cursor: grabbing; }
+/* Namn och knappar ska alltid ligga ovanpå kartan, även när den lutar mot en i närbild */
+#namn, #stader { z-index: 1; transform: translateZ(0); }
+.zoom, #filter, #etikett, .forklaring { z-index: 2; transform: translateZ(0); }
 .zoom { position: absolute; top: 20px; right: 24px; border-radius: 8px; overflow: hidden; background: var(--panel); box-shadow: 0 2px 10px rgb(18 48 60 / 0.25); }
 .zoom button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; color: var(--black); background: none; border: 0; cursor: pointer; }
 .zoom button + button { border-top: 1px solid var(--linje); }
@@ -159,16 +169,15 @@ body:not([data-filter]) .med-filter, [data-filter] .utan-filter { display: none;
 
 #etikett { position: absolute; inset: 0 auto auto 0; margin: 0; padding: 7px 12px 4px; font-weight: 750; white-space: nowrap; color: #fff; background: var(--black); border-radius: 6px; box-shadow: 0 4px 14px rgb(18 48 60 / 0.3); pointer-events: none; }
 #etikett::after { content: ''; position: absolute; left: 50%; top: 100%; border: 6px solid transparent; border-top-color: var(--black); translate: -50% -1px; }
-.forklaring { position: absolute; right: 24px; bottom: 20px; display: flex; align-items: center; gap: 6px 18px; margin: 0; font-size: 0.9375rem; }
+.forklaring { position: absolute; right: 24px; bottom: 20px; padding: 9px 14px 6px; background: var(--panel); border-radius: 8px; box-shadow: 0 2px 10px rgb(18 48 60 / 0.25); display: flex; align-items: center; gap: 6px 18px; margin: 0; font-size: 0.9375rem; }
 .forklaring span { display: flex; align-items: center; gap: 8px; }
 .prov { width: 16px; height: 16px; background: var(--fyll); border: 1.5px solid var(--sida); border-radius: 3px; }
-.prov.tom { background: var(--land); border-color: var(--landkant); }
 
 /* När det är trångt blir filtret en rad som går att dra i sidled */
 @media (max-width: 1180px) {
   .karta { --hoger: 0px; }
   #filter { top: 20px; left: 16px; right: 84px; width: auto; padding: 0; background: none; box-shadow: none; }
-  #filter legend { float: left; padding: 10px 10px 0 0; }
+  #filter legend { float: left; margin: 3px 6px 0 0; padding: 10px 12px 7px; background: var(--panel); border-radius: 99px; box-shadow: 0 1px 4px rgb(18 48 60 / 0.25); }
   #filter .val { display: flex; gap: 6px; overflow-x: auto; padding: 3px; scrollbar-width: none; }
   #filter .allt { margin: 0; padding: 0; border: 0; }
   #filter label span { padding: 10px 14px 7px; background: var(--panel); border-radius: 99px; box-shadow: 0 1px 4px rgb(18 48 60 / 0.25); }

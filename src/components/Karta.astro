@@ -55,6 +55,5 @@ const { lan, start } = Astro.props;
   </form>
   <p class="forklaring med-filter">
     {Object.entries(statusText).map(([status, text]) => <span><i class="prov" data-status={status} data-text={text}></i>{text}</span>)}
-    <span><i class="prov tom"></i>Inte kontrollerat</span>
   </p>
 </div>

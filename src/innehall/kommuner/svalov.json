@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Svalöv.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Svalövs ordningsföreskrifter (pdf)",
+          "url": "https://svalov.se/download/18.20a0845b18fa3fd4d0c604ed/1717423262031/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sval%C3%B6vs%20kommun,%20antagna%20av%20KF%20240527%20%C2%A7%20165,%20inkl.%20bilagor-komprimerad.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Svalövs centrum eller vid tåg- och busstationer.",
+      "villkor": [
+        "Förbudet vid stationer gäller i alla tätorter. Kartorna finns i bilaga 2.",
+        "Förbudet gäller drycker över 3,5 procent."
+      ],
+      "kallor": [
+        {
+          "namn": "Svalövs ordningsföreskrifter (pdf)",
+          "url": "https://svalov.se/download/18.20a0845b18fa3fd4d0c604ed/1717423262031/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sval%C3%B6vs%20kommun,%20antagna%20av%20KF%20240527%20%C2%A7%20165,%20inkl.%20bilagor-komprimerad.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats i tätorterna.",
+      "villkor": [
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Svalövs ordningsföreskrifter (pdf)",
+          "url": "https://svalov.se/download/18.20a0845b18fa3fd4d0c604ed/1717423262031/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sval%C3%B6vs%20kommun,%20antagna%20av%20KF%20240527%20%C2%A7%20165,%20inkl.%20bilagor-komprimerad.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 23.00 till 01.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Alltid förbjudet inom 50 meter från vårdanläggningar och vårdboenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Svalövs ordningsföreskrifter (pdf)",
+          "url": "https://svalov.se/download/18.20a0845b18fa3fd4d0c604ed/1717423262031/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sval%C3%B6vs%20kommun,%20antagna%20av%20KF%20240527%20%C2%A7%20165,%20inkl.%20bilagor-komprimerad.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Förbudet gäller också idrottsplatser, lekplatser, motionsspår och Hjalmar Nilssons park i Svalöv."
+      ],
+      "kallor": [
+        {
+          "namn": "Svalövs ordningsföreskrifter (pdf)",
+          "url": "https://svalov.se/download/18.20a0845b18fa3fd4d0c604ed/1717423262031/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sval%C3%B6vs%20kommun,%20antagna%20av%20KF%20240527%20%C2%A7%20165,%20inkl.%20bilagor-komprimerad.pdf"
+        }
+      ]
+    }
+  }
+}

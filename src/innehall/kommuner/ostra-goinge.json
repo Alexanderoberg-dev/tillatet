@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon regel för egen grill i Östra Göinges parker.",
+      "villkor": [
+        "Vid sjön Immeln gäller särskilda regler 1 april–30 september. Där får du bara grilla på iordningställda platser eller på en egen grill med ben, och engångsgrill är förbjudet.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Östra Göinges styrdokument (sök på ordningsföreskrifter)",
+          "url": "https://www.ostragoinge.se/kommun-och-politik/politik-och-demokrati/styrande-dokument-och-kommunala-forfattningar"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom ett markerat område i Broby.",
+      "villkor": [
+        "Området visas på kartan i bilaga 1. Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Östra Göinges styrdokument (sök på ordningsföreskrifter)",
+          "url": "https://www.ostragoinge.se/kommun-och-politik/politik-och-demokrati/styrande-dokument-och-kommunala-forfattningar"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller 1 mars–30 september i parker och planteringar.",
+        "Koppel gäller året runt på idrottsplatser och utmärkta motionsslingor.",
+        "Hundar får inte vara på badplatser 1 maj–31 augusti, och aldrig på lekplatser och begravningsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Östra Göinges styrdokument (sök på ordningsföreskrifter)",
+          "url": "https://www.ostragoinge.se/kommun-och-politik/politik-och-demokrati/styrande-dokument-och-kommunala-forfattningar"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 18.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Alltid förbjudet inom 100 meter från skolor, äldreboenden och vårdinrättningar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Östra Göinge kommun om fyrverkerier",
+          "url": "https://www.ostragoinge.se/bygga-bo-och-miljo/bostad-och-boendemiljo/fyrverkerier"
+        },
+        {
+          "namn": "Östra Göinges styrdokument (sök på ordningsföreskrifter)",
+          "url": "https://www.ostragoinge.se/kommun-och-politik/politik-och-demokrati/styrande-dokument-och-kommunala-forfattningar"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Östra Göinges styrdokument (sök på ordningsföreskrifter)",
+          "url": "https://www.ostragoinge.se/kommun-och-politik/politik-och-demokrati/styrande-dokument-och-kommunala-forfattningar"
+        }
+      ]
+    }
+  }
+}

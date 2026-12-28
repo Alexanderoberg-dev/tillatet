@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Klippan.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Klippans ordningsföreskrifter (pdf)",
+          "url": "https://www.klippan.se/download/18.38ab488919afcbb434c2693/1765885606738/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Klippan.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet inom ett område kring Torget, Storgatan, Allétorget och Åbyparken. Kartan finns i bilaga 2."
+      ],
+      "kallor": [
+        {
+          "namn": "Klippans ordningsföreskrifter (pdf)",
+          "url": "https://www.klippan.se/download/18.38ab488919afcbb434c2693/1765885606738/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "Koppel gäller också på idrottsplatser, motionsspår och begravningsplatser.",
+        "Hundar får inte vara på lekplatser.",
+        "På friluftsbaden i Ljungbyhed och Östra Ljungby och badplatsen vid Bandsjön är hundar förbjudna 15 maj–15 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Klippans ordningsföreskrifter (pdf)",
+          "url": "https://www.klippan.se/download/18.38ab488919afcbb434c2693/1765885606738/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 23.00 till 01.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Alltid förbjudet inom 30 meter från Åbyhem, Bågen, Ljungåsen och Ljungbygården.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Klippans ordningsföreskrifter (pdf)",
+          "url": "https://www.klippan.se/download/18.38ab488919afcbb434c2693/1765885606738/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats inom detaljplanelagt område.",
+      "villkor": [
+        "Utanför tätorterna gäller allemansrätten."
+      ],
+      "kallor": [
+        {
+          "namn": "Klippans ordningsföreskrifter (pdf)",
+          "url": "https://www.klippan.se/download/18.38ab488919afcbb434c2693/1765885606738/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

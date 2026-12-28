@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hässleholm.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Hässleholms ordningsföreskrifter (pdf)",
+          "url": "https://www.hassleholm.se/download/18.28c96a201840e272ce56aff/1750611674225/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A4ssleholms%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom vissa områden.",
+      "villkor": [
+        "Alkohol är förbjudet inom de områden som är markerade på kartan i föreskrifterna, utom på serveringar."
+      ],
+      "kallor": [
+        {
+          "namn": "Hässleholms ordningsföreskrifter (pdf)",
+          "url": "https://www.hassleholm.se/download/18.28c96a201840e272ce56aff/1750611674225/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A4ssleholms%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på lekplatser, badplatser och idrottsplatser, i parker och på utmärkta motionsslingor.",
+        "Hundar får inte vara på begravningsplatser.",
+        "På 13 badplatser, bland annat Björkviken och Mjölkalånga vid Finjasjön, är hundar förbjudna 15 maj–15 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Hässleholms ordningsföreskrifter (pdf)",
+          "url": "https://www.hassleholm.se/download/18.28c96a201840e272ce56aff/1750611674225/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A4ssleholms%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 18.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Alltid förbjudet inom 100 meter från sjukhus, äldreboenden och andra vårdinrättningar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Hässleholms ordningsföreskrifter (pdf)",
+          "url": "https://www.hassleholm.se/download/18.28c96a201840e272ce56aff/1750611674225/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A4ssleholms%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på torg, badplatser, kyrkogårdar eller i parker.",
+      "villkor": [
+        "På annan mark gäller allemansrätten."
+      ],
+      "kallor": [
+        {
+          "namn": "Hässleholms ordningsföreskrifter (pdf)",
+          "url": "https://www.hassleholm.se/download/18.28c96a201840e272ce56aff/1750611674225/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20H%C3%A4ssleholms%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

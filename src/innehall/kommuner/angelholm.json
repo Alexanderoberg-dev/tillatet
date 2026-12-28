@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i Ängelholms parker.",
+      "villkor": [
+        "På stränder får du bara elda på särskilda eldningsplatser, och aldrig vid sandklitterna.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Ängelholms ordningsföreskrifter (pdf)",
+          "url": "https://www.engelholm.se/download/18.1855d43719e967fe0e54d2e/1789136721906/Fastst%C3%A4llandeversion%20Lokala%20ordningsf%C3%B6reskrifter%20Beslutad%20KF%20260831.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser i Ängelholms tätort.",
+      "villkor": [
+        "Platserna visas på kartan i bilaga 2. Serveringar med tillstånd är undantagna.",
+        "Förbudet gäller också gång- och cykelvägen från Kullavägen till ishallen, och parkeringarna runt arenan."
+      ],
+      "kallor": [
+        {
+          "namn": "Ängelholms ordningsföreskrifter (pdf)",
+          "url": "https://www.engelholm.se/download/18.1855d43719e967fe0e54d2e/1789136721906/Fastst%C3%A4llandeversion%20Lokala%20ordningsf%C3%B6reskrifter%20Beslutad%20KF%20260831.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller på begravningsplatser, idrottsplatser och lekplatser.",
+        "15 maj–15 september får hundar bara vara på tre strandsträckor: vid Hunnabadet, nedanför Friluftsbadet i Vejbystrand och söder om södra pirarmen.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Ängelholms ordningsföreskrifter (pdf)",
+          "url": "https://www.engelholm.se/download/18.1855d43719e967fe0e54d2e/1789136721906/Fastst%C3%A4llandeversion%20Lokala%20ordningsf%C3%B6reskrifter%20Beslutad%20KF%20260831.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 21.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Alltid förbjudet inom 200 meter från lasarettet, vårdboenden, förskolor och skolor.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Ängelholms ordningsföreskrifter (pdf)",
+          "url": "https://www.engelholm.se/download/18.1855d43719e967fe0e54d2e/1789136721906/Fastst%C3%A4llandeversion%20Lokala%20ordningsf%C3%B6reskrifter%20Beslutad%20KF%20260831.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Det gäller också att sova utomhus.",
+        "Undantag finns på anvisade platser, till exempel ställplatser för husbil."
+      ],
+      "kallor": [
+        {
+          "namn": "Ängelholms ordningsföreskrifter (pdf)",
+          "url": "https://www.engelholm.se/download/18.1855d43719e967fe0e54d2e/1789136721906/Fastst%C3%A4llandeversion%20Lokala%20ordningsf%C3%B6reskrifter%20Beslutad%20KF%20260831.pdf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "På badplatser får du bara grilla på fasta grillplatser. För parker har vi inte hittat någon regel.",
+      "villkor": [
+        "Regeln gäller de allmänna badplatser som kommunen räknar upp i 3 §.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Båstads ordningsföreskrifter (pdf)",
+          "url": "https://www.bastad.se/download/18.767116d318b37dcb738885a/1697614773823/Allmanna-lokala-ordningsforeskrifter-for-Bastads-kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i delar av Båstads tätort.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet inom de områden som är markerade på kartan i bilaga A, utom på serveringar."
+      ],
+      "kallor": [
+        {
+          "namn": "Båstads ordningsföreskrifter (pdf)",
+          "url": "https://www.bastad.se/download/18.767116d318b37dcb738885a/1697614773823/Allmanna-lokala-ordningsforeskrifter-for-Bastads-kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på badplatser på sommaren.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 1 maj–15 september klockan 08.00–18.00, utom på hundbad.",
+        "Kommunens föreskrifter har inget eget koppeltvång, men naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Båstads ordningsföreskrifter (pdf)",
+          "url": "https://www.bastad.se/download/18.767116d318b37dcb738885a/1697614773823/Allmanna-lokala-ordningsforeskrifter-for-Bastads-kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 18.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Tiden gäller inom detaljplanerat område.",
+        "Alltid förbjudet inom 200 meter från Åsliden, Skogsliden, Ängagården, Haga park och Almgården.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Båstads ordningsföreskrifter (pdf)",
+          "url": "https://www.bastad.se/download/18.767116d318b37dcb738885a/1697614773823/Allmanna-lokala-ordningsforeskrifter-for-Bastads-kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Förbudet gäller också badplatser, lekplatser och andra platser som räknas som offentliga."
+      ],
+      "kallor": [
+        {
+          "namn": "Båstads ordningsföreskrifter (pdf)",
+          "url": "https://www.bastad.se/download/18.767116d318b37dcb738885a/1697614773823/Allmanna-lokala-ordningsforeskrifter-for-Bastads-kommun.pdf"
+        }
+      ]
+    }
+  }
+}

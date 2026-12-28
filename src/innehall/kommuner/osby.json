@@ -1,0 +1,73 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Osby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Osbys ordningsföreskrifter (pdf)",
+          "url": "https://www.osby.se/download/18.50544c211605519723d1f2e0/1797496054955/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom vissa områden.",
+      "villkor": [
+        "Drycker över 2,8 procent är förbjudna inom de områden som är markerade på kartorna i bilaga 1–3, utom på serveringar."
+      ],
+      "kallor": [
+        {
+          "namn": "Osbys ordningsföreskrifter (pdf)",
+          "url": "https://www.osby.se/download/18.50544c211605519723d1f2e0/1797496054955/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorterna.",
+      "villkor": [
+        "Koppel gäller på gångbanor, gator och torg och i parker i Osby, Lönsboda, Killeberg, Hökön och Visseltofta.",
+        "Koppel gäller också på lekplatser, badplatser och motionsslingor med elljus.",
+        "Hundar får inte vara på begravningsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Osbys ordningsföreskrifter (pdf)",
+          "url": "https://www.osby.se/download/18.50544c211605519723d1f2e0/1797496054955/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 21.00 till 01.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Alltid förbjudet inom 100 meter från vård- och omsorgsboenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Osbys ordningsföreskrifter (pdf)",
+          "url": "https://www.osby.se/download/18.50544c211605519723d1f2e0/1797496054955/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, bara på campingplatsen i Ebbarp och i begränsad omfattning vid Hjärtasjöbadet i Lönsboda.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Osbys ordningsföreskrifter (pdf)",
+          "url": "https://www.osby.se/download/18.50544c211605519723d1f2e0/1797496054955/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

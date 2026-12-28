@@ -1,0 +1,73 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Örkelljunga.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Örkelljungas ordningsstadga (pdf)",
+          "url": "https://www.orkelljunga.se/download/18.482b8c9f177612ac802552ac/1612363537352/Lokal%20ordningsstadga.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom ett markerat område.",
+      "villkor": [
+        "Området visas på kartan i ordningsstadgan."
+      ],
+      "kallor": [
+        {
+          "namn": "Örkelljungas ordningsstadga (pdf)",
+          "url": "https://www.orkelljunga.se/download/18.482b8c9f177612ac802552ac/1612363537352/Lokal%20ordningsstadga.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på badplatser på sommaren.",
+      "villkor": [
+        "Koppel gäller 15 maj–15 september på badplatserna vid Fedingesjön, Åsljungasjön, Hultasjön, Vemmentorpsjön och Hjälmsjön."
+      ],
+      "kallor": [
+        {
+          "namn": "Örkelljungas ordningsstadga (pdf)",
+          "url": "https://www.orkelljunga.se/download/18.482b8c9f177612ac802552ac/1612363537352/Lokal%20ordningsstadga.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 16.00 till 04.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Örkelljungas ordningsstadga (pdf)",
+          "url": "https://www.orkelljunga.se/download/18.482b8c9f177612ac802552ac/1612363537352/Lokal%20ordningsstadga.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Örkelljungas ordningsstadga (pdf)",
+          "url": "https://www.orkelljunga.se/download/18.482b8c9f177612ac802552ac/1612363537352/Lokal%20ordningsstadga.pdf"
+        }
+      ]
+    }
+  }
+}

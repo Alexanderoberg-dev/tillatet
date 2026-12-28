@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Burlöv.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Burlövs ordningsföreskrifter (pdf)",
+          "url": "https://burlov.se/download/18.3c57967e19873675f2269e4/1754383272671/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Burl%C3%B6vs%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja",
+      "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
+      "villkor": [
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Burlövs ordningsföreskrifter (pdf)",
+          "url": "https://burlov.se/download/18.3c57967e19873675f2269e4/1754383272671/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Burl%C3%B6vs%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på kyrkogårdar, skolgårdar, motionsspår och i naturreservat, och i centrala Arlöv och Åkarp.",
+        "Hundar får inte vara på lekplatser, vid plaskdammar eller på idrottsplatserna i Arlöv och Åkarp.",
+        "På Tågarps hed är hundar förbjudna 15 mars–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Burlövs ordningsföreskrifter (pdf)",
+          "url": "https://burlov.se/download/18.3c57967e19873675f2269e4/1754383272671/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Burl%C3%B6vs%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 18.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Alltid förbjudet inom 100 meter från Harakärrsgården, Svenshög, Boklunden, Ugglan och Granliden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Burlövs ordningsföreskrifter (pdf)",
+          "url": "https://burlov.se/download/18.3c57967e19873675f2269e4/1754383272671/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Burl%C3%B6vs%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Det gäller tält, husvagn, husbil och att sova utomhus.",
+        "Undantag finns där marken är upplåten för camping."
+      ],
+      "kallor": [
+        {
+          "namn": "Burlövs ordningsföreskrifter (pdf)",
+          "url": "https://burlov.se/download/18.3c57967e19873675f2269e4/1754383272671/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Burl%C3%B6vs%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

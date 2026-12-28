@@ -1,0 +1,82 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i Lommas parker.",
+      "villkor": [
+        "Grillning finns inte med i kommunens lista över vad ordningsföreskrifterna gäller.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Lomma kommun om ordningsregler",
+          "url": "https://lomma.se/kommunochpolitik/kommunfakta/ordningsregler.1283.html"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja",
+      "kort": "Ja. Kommunen har inte infört något alkoholförbud, så du får till exempel dricka vin på stranden.",
+      "villkor": [
+        "Polisen kan ingripa om någon stör eller har druckit för mycket."
+      ],
+      "kallor": [
+        {
+          "namn": "Lomma kommun om ordningsregler",
+          "url": "https://lomma.se/kommunochpolitik/kommunfakta/ordningsregler.1283.html"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Hundar får inte vara på badplatser med bryggor och sandstrand 1 maj–31 augusti.",
+        "Naturreservaten har egna regler. I större delen av Södra Lommabukten är hundar förbjudna hela året."
+      ],
+      "kallor": [
+        {
+          "namn": "Lomma kommun om hundbad och koppel",
+          "url": "https://lomma.se/upplevaochgora/idrottmotionochfriluftsliv/friluftslivochmotion/hundrastplatser/hundbadplats.1067.html"
+        },
+        {
+          "namn": "Lomma kommun om ordningsregler",
+          "url": "https://lomma.se/kommunochpolitik/kommunfakta/ordningsregler.1283.html"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 18.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Alltid förbjudet inom 100 meter från vårdboendena Havsblick, Strandängsgatan 2, Vega, Orion och Jonasgården.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Lomma kommun om fyrverkerier",
+          "url": "https://lomma.se/byggaboochmiljo/brandskyddsotning/fyrverkerier.1544.html"
+        },
+        {
+          "namn": "Lomma kommun om ordningsregler",
+          "url": "https://lomma.se/kommunochpolitik/kommunfakta/ordningsregler.1283.html"
+        }
+      ]
+    },
+    "talta": {
+      "status": "oklart",
+      "kort": "Kommunen har regler om camping, men vi har inte hittat vad de säger.",
+      "villkor": [
+        "Fråga kommunen innan du tältar."
+      ],
+      "kallor": [
+        {
+          "namn": "Lomma kommun om ordningsregler",
+          "url": "https://lomma.se/kommunochpolitik/kommunfakta/ordningsregler.1283.html"
+        }
+      ]
+    }
+  }
+}

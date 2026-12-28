@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Trelleborg.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Trelleborgs ordningsföreskrifter (pdf)",
+          "url": "https://www.trelleborg.se/wp-content/uploads/2020/06/allmanna-lokala-ordningsforeskrifter-beslutade-i-juni-2023.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom ett markerat område.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet inom det område som visas på kartan i föreskrifterna, utom på serveringar."
+      ],
+      "kallor": [
+        {
+          "namn": "Trelleborgs ordningsföreskrifter (pdf)",
+          "url": "https://www.trelleborg.se/wp-content/uploads/2020/06/allmanna-lokala-ordningsforeskrifter-beslutade-i-juni-2023.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller 1 maj–31 augusti i parker och på rekreationsplatser.",
+        "Koppel gäller året runt i Stadsparken, Östervångsparken, Albäck, Flaningen och Sumpen, och på campingplatser.",
+        "Hundar får inte vara på badstränder 1 maj–31 augusti klockan 08.00–20.00, och aldrig på lekplatser, skolgårdar, kyrkogårdar och idrottsanläggningar.",
+        "I hundrastgårdar får hunden vara lös."
+      ],
+      "kallor": [
+        {
+          "namn": "Trelleborgs ordningsföreskrifter (pdf)",
+          "url": "https://www.trelleborg.se/wp-content/uploads/2020/06/allmanna-lokala-ordningsforeskrifter-beslutade-i-juni-2023.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorterna utan polisens tillstånd. Reglerna har inget undantag för nyårsafton.",
+      "villkor": [
+        "Kravet på tillstånd gäller inom detaljplanelagt område.",
+        "Alltid förbjudet på området vid Trelleborgs lasarett.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Trelleborgs ordningsföreskrifter (pdf)",
+          "url": "https://www.trelleborg.se/wp-content/uploads/2020/06/allmanna-lokala-ordningsforeskrifter-beslutade-i-juni-2023.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på torg, i parker eller på andra allmänna platser i detaljplan.",
+      "villkor": [
+        "På annan mark gäller allemansrätten."
+      ],
+      "kallor": [
+        {
+          "namn": "Trelleborgs ordningsföreskrifter (pdf)",
+          "url": "https://www.trelleborg.se/wp-content/uploads/2020/06/allmanna-lokala-ordningsforeskrifter-beslutade-i-juni-2023.pdf"
+        }
+      ]
+    }
+  }
+}

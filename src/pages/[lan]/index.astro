@@ -22,7 +22,9 @@ const antal = l.kommuner.length;
     {antal === 1 ? 'Länet har en kommun.' : `Länet har ${antal} kommuner. Välj en på kartan eller i listan.`}
     {klara.length === 0
       ? ' Vi har inte fyllt i några regler här ännu.'
-      : ` Regler finns för ${new Intl.ListFormat('sv').format(klara.map((k) => k.namn))}.`}
+      : klara.length === antal
+        ? ' Regler finns för alla.'
+        : ` Regler finns för ${new Intl.ListFormat('sv').format(klara.map((k) => k.namn))}.`}
   </p>
   <h2>Kommuner</h2>
   <ul class="lista">

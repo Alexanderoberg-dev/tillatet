@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Eslöv.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Eslövs ordningsföreskrifter (pdf)",
+          "url": "https://www.eslov.se/wp-content/uploads/eslovs-kommuns-forfattningssamling.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Eslöv.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet inom ett område som avgränsas av bland annat Smålandsvägen, Östergatan, Kvarngatan och Västerlånggatan. Kartan finns i bilaga 2.",
+        "Serveringar med tillstånd är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Eslövs ordningsföreskrifter (pdf)",
+          "url": "https://www.eslov.se/wp-content/uploads/eslovs-kommuns-forfattningssamling.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller i centrala Eslöv, på Trollsjöområdet, Gröna torg, Sundelius park i Marieholm och Gamla torget i Löberöd.",
+        "Koppel gäller också på lekplatser, idrottsplatser, motionsslingor och begravningsplatser, och kring kyrkor och skolor.",
+        "Hundar får inte vara på badplatsen Sjöholmen 1 juni–30 augusti."
+      ],
+      "kallor": [
+        {
+          "namn": "Eslövs ordningsföreskrifter (pdf)",
+          "url": "https://www.eslov.se/wp-content/uploads/eslovs-kommuns-forfattningssamling.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 18.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Eslövs ordningsföreskrifter (pdf)",
+          "url": "https://www.eslov.se/wp-content/uploads/eslovs-kommuns-forfattningssamling.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Eslövs ordningsföreskrifter (pdf)",
+          "url": "https://www.eslov.se/wp-content/uploads/eslovs-kommuns-forfattningssamling.pdf"
+        }
+      ]
+    }
+  }
+}

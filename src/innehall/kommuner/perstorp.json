@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Perstorp.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Perstorps ordningsföreskrifter (pdf)",
+          "url": "https://www.perstorp.se/download/18.bbcdfa172274bb5b463a1/1609248509406/Ordningsf%C3%B6reskrifter%20Perstorps%20kommun20.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser i centrala Perstorp.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet på Torget, Ybbes plats, i Wilhelm Wendts park, Stadsparken och Lundholms Hörna.",
+        "Förbudet gäller också offentliga platser vid Möllestigen och korsningen Köpmangatan/Stockholmsvägen."
+      ],
+      "kallor": [
+        {
+          "namn": "Perstorps ordningsföreskrifter (pdf)",
+          "url": "https://www.perstorp.se/download/18.bbcdfa172274bb5b463a1/1609248509406/Ordningsf%C3%B6reskrifter%20Perstorps%20kommun20.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte inom detaljplanelagt område.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser och lekplatser.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Perstorps ordningsföreskrifter (pdf)",
+          "url": "https://www.perstorp.se/download/18.bbcdfa172274bb5b463a1/1609248509406/Ordningsf%C3%B6reskrifter%20Perstorps%20kommun20.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 23.00 till 01.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Tiden gäller inom detaljplanelagt område.",
+        "Alltid förbjudet inom 200 meter från Ybbåsen, Österbo, Bokeliden, Björkhaga rehabcenter och kyrkogårdar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Perstorps ordningsföreskrifter (pdf)",
+          "url": "https://www.perstorp.se/download/18.bbcdfa172274bb5b463a1/1609248509406/Ordningsf%C3%B6reskrifter%20Perstorps%20kommun20.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, du får bara campa på platser som är avsedda för det.",
+      "villkor": [],
+      "kallor": [
+        {
+          "namn": "Perstorps ordningsföreskrifter (pdf)",
+          "url": "https://www.perstorp.se/download/18.bbcdfa172274bb5b463a1/1609248509406/Ordningsf%C3%B6reskrifter%20Perstorps%20kommun20.pdf"
+        }
+      ]
+    }
+  }
+}

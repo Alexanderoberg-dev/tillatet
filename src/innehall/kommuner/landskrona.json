@@ -1,0 +1,76 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i Landskronas parker.",
+      "villkor": [
+        "Ordningsföreskrifterna hänvisar bara till stadens regler om eldningsförbud.",
+        "Fråga staden om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Landskronas ordningsföreskrifter (pdf)",
+          "url": "https://cms.landskrona.se/wp-content/uploads/2024/04/lokala-ordningsforeskrifter-regler_kf_2023-11-27.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Landskrona.",
+      "villkor": [
+        "Förbudet gäller inom ett område kring Borgmästargatan, Eriksgatan, Storgatan, Drottninggatan, Järnvägsgatan och Östergatan. Kartan finns i bilaga 4.",
+        "Alkohol är också förbjudet på skolgårdar, förskolegårdar, lekplatser och kyrkogårdar."
+      ],
+      "kallor": [
+        {
+          "namn": "Landskronas ordningsföreskrifter (pdf)",
+          "url": "https://cms.landskrona.se/wp-content/uploads/2024/04/lokala-ordningsforeskrifter-regler_kf_2023-11-27.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller på begravningsplatser och i 14 parker och områden, bland annat Slottsparken, Stadsparken, Teaterparken och Citadellet.",
+        "Hundar får inte vara på skolgårdar, lekplatser eller idrottsanläggningar.",
+        "Hundar får inte vara på badplatser 1 maj–30 september, utom på hundbaden."
+      ],
+      "kallor": [
+        {
+          "namn": "Landskronas ordningsföreskrifter (pdf)",
+          "url": "https://cms.landskrona.se/wp-content/uploads/2024/04/lokala-ordningsforeskrifter-regler_kf_2023-11-27.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats utan polisens tillstånd. Reglerna har inget undantag för nyårsafton.",
+      "villkor": [
+        "Alltid förbjudet vid Landskrona lasarett och vid stadens omsorgsboenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Landskronas ordningsföreskrifter (pdf)",
+          "url": "https://cms.landskrona.se/wp-content/uploads/2024/04/lokala-ordningsforeskrifter-regler_kf_2023-11-27.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentliga platser i staden.",
+      "villkor": [
+        "Inom detaljplanelagt område är camping förbjuden på badplatser, torg, kyrkogårdar, idrottsanläggningar och i parker.",
+        "Staden hänvisar till Borstahusen, Vens camping, Glumslövs camping och ställplatsen i Lundåkrahamnen."
+      ],
+      "kallor": [
+        {
+          "namn": "Landskronas ordningsföreskrifter (pdf)",
+          "url": "https://cms.landskrona.se/wp-content/uploads/2024/04/lokala-ordningsforeskrifter-regler_kf_2023-11-27.pdf"
+        }
+      ]
+    }
+  }
+}

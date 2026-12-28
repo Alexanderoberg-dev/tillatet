@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Bromölla.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Bromöllas ordningsföreskrifter (pdf)",
+          "url": "https://www.bromolla.se/globalassets/kommun-och-politik/regler-och-styrande-dokument/lokala-foreskrifter/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrala Bromölla.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet inom det område som är markerat på kartan i föreskrifterna, utom på uteserveringar."
+      ],
+      "kallor": [
+        {
+          "namn": "Bromöllas ordningsföreskrifter (pdf)",
+          "url": "https://www.bromolla.se/globalassets/kommun-och-politik/regler-och-styrande-dokument/lokala-foreskrifter/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på torgplatser och lekplatser.",
+      "villkor": [
+        "Hundar får inte vara på begravningsplatser.",
+        "Hundar får inte vara på kommunens badplatser 15 maj–15 september, utom på hundbadet på Strandängens norra del.",
+        "Tikar som löper ska vara kopplade i hela kommunen, utom på inhägnade områden."
+      ],
+      "kallor": [
+        {
+          "namn": "Bromöllas ordningsföreskrifter (pdf)",
+          "url": "https://www.bromolla.se/globalassets/kommun-och-politik/regler-och-styrande-dokument/lokala-foreskrifter/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 21.00 till 01.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Alltid förbjudet inom 50 meter från sjukhem, vårdhem, ålderdomshem, skolor och begravningsplatser.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Bromöllas ordningsföreskrifter (pdf)",
+          "url": "https://www.bromolla.se/globalassets/kommun-och-politik/regler-och-styrande-dokument/lokala-foreskrifter/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, du får bara campa på anvisade campingplatser.",
+      "villkor": [
+        "Strandängens camping är en av dem."
+      ],
+      "kallor": [
+        {
+          "namn": "Bromöllas ordningsföreskrifter (pdf)",
+          "url": "https://www.bromolla.se/globalassets/kommun-och-politik/regler-och-styrande-dokument/lokala-foreskrifter/allmanna-lokala-ordningsforeskrifter.pdf"
+        }
+      ]
+    }
+  }
+}

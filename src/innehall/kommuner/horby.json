@@ -1,0 +1,73 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Hörby.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Hörbys ordningsföreskrifter (pdf)",
+          "url": "https://www.horby.se/wp-content/uploads/allmanna-lokala-ordningsforeskrifter-for-horby-kommun-kf-2025-04-28.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på begravningsplatser och kyrkogårdar.",
+      "villkor": [
+        "Vid evenemang kan arrangören ha egna regler.",
+        "Lustgas i berusningssyfte är däremot förbjudet på offentlig plats i Hörby och flera andra tätorter."
+      ],
+      "kallor": [
+        {
+          "namn": "Hörbys ordningsföreskrifter (pdf)",
+          "url": "https://www.horby.se/wp-content/uploads/allmanna-lokala-ordningsforeskrifter-for-horby-kommun-kf-2025-04-28.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller i parker, på idrottsplatser, motionsslingor, badplatser, lekplatser och kyrkogårdar, och där det pågår torghandel."
+      ],
+      "kallor": [
+        {
+          "namn": "Hörbys ordningsföreskrifter (pdf)",
+          "url": "https://www.horby.se/wp-content/uploads/allmanna-lokala-ordningsforeskrifter-for-horby-kommun-kf-2025-04-28.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 18.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Hörbys ordningsföreskrifter (pdf)",
+          "url": "https://www.horby.se/wp-content/uploads/allmanna-lokala-ordningsforeskrifter-for-horby-kommun-kf-2025-04-28.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Förbudet gäller också platser som kommunen jämställer med offentlig plats."
+      ],
+      "kallor": [
+        {
+          "namn": "Hörbys ordningsföreskrifter (pdf)",
+          "url": "https://www.horby.se/wp-content/uploads/allmanna-lokala-ordningsforeskrifter-for-horby-kommun-kf-2025-04-28.pdf"
+        }
+      ]
+    }
+  }
+}

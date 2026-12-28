@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Simrishamn.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Simrishamns ordningsföreskrifter",
+          "url": "https://www.simrishamn.se/gata-park-och-natur/offentlig-plats/allmanna-lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser i Simrishamn.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet på Stortorget, Hamnplan, Suckarnas gång, stationsområdet, en del av Storgatan, i Brunnsparken och Bergengrenska trädgården.",
+        "I hela kommunen är det förbjudet på lekplatser, utegym, skolgårdar, förskolegårdar och begravningsplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Simrishamns ordningsföreskrifter",
+          "url": "https://www.simrishamn.se/gata-park-och-natur/offentlig-plats/allmanna-lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser och tider.",
+      "villkor": [
+        "Koppel gäller 15 mars–31 oktober i parker och på badplatser, utom på hundbad som Vårhallarna.",
+        "Koppel gäller året runt på kyrkogårdar, skolgårdar, motionsspår och idrottsplatser.",
+        "Hundar får inte vara på badplatser 1 juni–31 augusti klockan 08.00–20.00, och aldrig på lekplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Simrishamns ordningsföreskrifter",
+          "url": "https://www.simrishamn.se/gata-park-och-natur/offentlig-plats/allmanna-lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats utan polisens tillstånd. Reglerna har inget undantag för nyårsafton.",
+      "villkor": [
+        "Alltid förbjudet inom 50 meter från sjukhus och särskilda boenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Simrishamns ordningsföreskrifter",
+          "url": "https://www.simrishamn.se/gata-park-och-natur/offentlig-plats/allmanna-lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats eller vid EU-bad utan polisens tillstånd.",
+      "villkor": [
+        "Platser som är avsedda för camping är undantagna."
+      ],
+      "kallor": [
+        {
+          "namn": "Simrishamns ordningsföreskrifter",
+          "url": "https://www.simrishamn.se/gata-park-och-natur/offentlig-plats/allmanna-lokala-ordningsforeskrifter"
+        }
+      ]
+    }
+  }
+}

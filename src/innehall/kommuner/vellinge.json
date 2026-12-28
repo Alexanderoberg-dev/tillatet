@@ -1,0 +1,82 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, på en egen grill men aldrig direkt på marken.",
+      "villkor": [
+        "På badplatser är grillning förbjuden klockan 10.00–16.00 under perioden 1 juni–31 augusti.",
+        "All eldning på stränderna är förbjuden."
+      ],
+      "kallor": [
+        {
+          "namn": "Vellinges ordningsföreskrifter",
+          "url": "https://vellinge.se/kommun-och-politik/kommunfakta/styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa torg och centrumområden.",
+      "villkor": [
+        "Sprit, vin och starköl är förbjudet på Stortorget i Vellinge, Bäckatorget i Skanör och Torget i Höllviken.",
+        "Förbudet gäller också området runt kommunhuset, Vanningen och Sundsgymnasiet i Vellinge."
+      ],
+      "kallor": [
+        {
+          "namn": "Vellinges ordningsföreskrifter",
+          "url": "https://vellinge.se/kommun-och-politik/kommunfakta/styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på badplatser på sommaren eller i många naturreservat.",
+      "villkor": [
+        "Hundar får inte vara på badplatser 15 maj–31 augusti klockan 09.00–19.00.",
+        "Vid Skanörs hamn finns ett hundbad som är öppet året om. Där gäller koppel 1 mars–31 oktober.",
+        "På Måkläppen är hundar förbjudna hela året."
+      ],
+      "kallor": [
+        {
+          "namn": "Vellinge kommun om hundregler",
+          "url": "https://vellinge.se/bygga-och-bo/boendemiljo/djur/att-tanka-pa-som-hundagare"
+        },
+        {
+          "namn": "Vellinges ordningsföreskrifter",
+          "url": "https://vellinge.se/kommun-och-politik/kommunfakta/styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 23.00 till 01.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Tiden gäller inom detaljplanelagt område.",
+        "Alltid förbjudet inom 200 meter från vård- och omsorgsboendena S:t Knut, Aspen, Omtankens hus, Månstorps ängar, Postiljonen och Attendo på Mejerigatan.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Vellinges ordningsföreskrifter",
+          "url": "https://vellinge.se/kommun-och-politik/kommunfakta/styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    },
+    "talta": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Det gäller tält, husvagn, husbil och att sova utomhus.",
+        "Undantag finns där marken är upplåten för camping."
+      ],
+      "kallor": [
+        {
+          "namn": "Vellinges ordningsföreskrifter",
+          "url": "https://vellinge.se/kommun-och-politik/kommunfakta/styrande-dokument/lokala-ordningsforeskrifter"
+        }
+      ]
+    }
+  }
+}

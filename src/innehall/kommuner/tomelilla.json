@@ -1,0 +1,74 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Tomelilla.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Tomelillas ordningsföreskrifter (pdf)",
+          "url": "https://tomelilla.se/download/18.398b0c521900fce4d5762d94/1719491301909/A%201601%20Reglemente%20med%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tomelilla%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på vissa platser i Tomelilla.",
+      "villkor": [
+        "Alkohol är förbjudet vid järnvägsstationen, på Torget, kring fritidsgården Soffta, på västra delen av Gustafs Torg och längs Välabäcken till Skogsbacken.",
+        "I hela kommunen är alkohol förbjudet på skolgårdar och lekplatser."
+      ],
+      "kallor": [
+        {
+          "namn": "Tomelillas ordningsföreskrifter (pdf)",
+          "url": "https://tomelilla.se/download/18.398b0c521900fce4d5762d94/1719491301909/A%201601%20Reglemente%20med%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tomelilla%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på offentlig plats.",
+      "villkor": [
+        "På platser som är särskilt ordnade för hundrastning får hunden vara lös."
+      ],
+      "kallor": [
+        {
+          "namn": "Tomelillas ordningsföreskrifter (pdf)",
+          "url": "https://tomelilla.se/download/18.398b0c521900fce4d5762d94/1719491301909/A%201601%20Reglemente%20med%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tomelilla%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton och valborgsmässoafton, från klockan 22.00 till 02.00.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Tomelillas ordningsföreskrifter (pdf)",
+          "url": "https://tomelilla.se/download/18.398b0c521900fce4d5762d94/1719491301909/A%201601%20Reglemente%20med%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tomelilla%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Tomelillas ordningsföreskrifter (pdf)",
+          "url": "https://tomelilla.se/download/18.398b0c521900fce4d5762d94/1719491301909/A%201601%20Reglemente%20med%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Tomelilla%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

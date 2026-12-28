@@ -1,0 +1,75 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Svedala.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Svedalas ordningsföreskrifter",
+          "url": "https://rut.svedala.se/artikel/allmanna-lokala-ordningsforeskrifter-for-svedala-kommun/"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja",
+      "kort": "Ja. Kommunens ordningsföreskrifter har inget förbud mot att dricka alkohol på offentlig plats.",
+      "villkor": [
+        "Vid evenemang kan arrangören ha egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Svedalas ordningsföreskrifter",
+          "url": "https://rut.svedala.se/artikel/allmanna-lokala-ordningsforeskrifter-for-svedala-kommun/"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på lekplatser eller i stora folksamlingar.",
+      "villkor": [
+        "Koppel gäller till exempel vid marknader och konserter.",
+        "Hundar får inte vara på badplatser 1 maj–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Svedalas ordningsföreskrifter",
+          "url": "https://rut.svedala.se/artikel/allmanna-lokala-ordningsforeskrifter-for-svedala-kommun/"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 18.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Alltid förbjudet vid Toftaängen, Holmagården, Stella, Solgården, begravningsplatser och kyrkogårdar.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Svedalas ordningsföreskrifter",
+          "url": "https://rut.svedala.se/artikel/allmanna-lokala-ordningsforeskrifter-for-svedala-kommun/"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Svedalas ordningsföreskrifter",
+          "url": "https://rut.svedala.se/artikel/allmanna-lokala-ordningsforeskrifter-for-svedala-kommun/"
+        }
+      ]
+    }
+  }
+}

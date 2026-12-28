@@ -1,0 +1,80 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sjöbo.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte grillning.",
+        "Fråga kommunen om du vill vara säker."
+      ],
+      "kallor": [
+        {
+          "namn": "Sjöbos ordningsföreskrifter (pdf)",
+          "url": "https://www.sjobo.se/download/18.465cb0361a29926bc872bcb/1797936353491/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sj%C3%B6bo%20kommun.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte på många platser i Sjöbo tätort.",
+      "villkor": [
+        "Drycker över 3,5 procent är förbjudna bland annat vid trafikterminalen, på Gamla torget och Nya Torg, i Aktivitetsparken och Malenas park, och vid flera affärer.",
+        "Hela listan finns i 12 § och kartan i bilaga 1."
+      ],
+      "kallor": [
+        {
+          "namn": "Sjöbos ordningsföreskrifter (pdf)",
+          "url": "https://www.sjobo.se/download/18.465cb0361a29926bc872bcb/1797936353491/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sj%C3%B6bo%20kommun.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på vissa platser.",
+      "villkor": [
+        "Koppel gäller i centrala Sjöbo, vid Möllers mosse, på Orebackens camping och Sövdesjöns badplats.",
+        "Koppel gäller också på vissa platser i Vollsjö, Lövestad, Blentarp och Bjärsjölagård.",
+        "Hundar får inte vara på en del av Sövdesjöns badplats 1 maj–30 september."
+      ],
+      "kallor": [
+        {
+          "namn": "Sjöbos ordningsföreskrifter (pdf)",
+          "url": "https://www.sjobo.se/download/18.465cb0361a29926bc872bcb/1797936353491/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sj%C3%B6bo%20kommun.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 23.30 till 00.30 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Kommunen skärpte reglerna i december 2026.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Sjöbo kommun om fyrverkerier",
+          "url": "https://www.sjobo.se/trafik-och-gator/regler-for-fyrverkerier.html"
+        },
+        {
+          "namn": "Sjöbos ordningsföreskrifter (pdf)",
+          "url": "https://www.sjobo.se/download/18.465cb0361a29926bc872bcb/1797936353491/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sj%C3%B6bo%20kommun.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i Sjöbo centrum eller på marknadsplatsen.",
+      "villkor": [
+        "Förbudet gäller också grönområdena runt omkring, utom där kommunen har tillåtit camping. Kartan finns i bilaga 3."
+      ],
+      "kallor": [
+        {
+          "namn": "Sjöbos ordningsföreskrifter (pdf)",
+          "url": "https://www.sjobo.se/download/18.465cb0361a29926bc872bcb/1797936353491/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Sj%C3%B6bo%20kommun.pdf"
+        }
+      ]
+    }
+  }
+}

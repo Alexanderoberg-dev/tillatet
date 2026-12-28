@@ -1,0 +1,77 @@
+{
+  "kontrollerad": "2026-12-28",
+  "regler": {
+    "grilla": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på kommunens grillplatser.",
+      "villkor": [
+        "Där får du använda den fasta grillen eller en egen grill, men aldrig grilla direkt på marken.",
+        "Regeln gäller de områden som visas i bilaga 1."
+      ],
+      "kallor": [
+        {
+          "namn": "Åstorps ordningsföreskrifter (pdf)",
+          "url": "https://astorp.se/download/18.387ba42e19e632898c7da50/1779964920775/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%85storps%20kommun%20antagna%202026-05-25.pdf"
+        }
+      ]
+    },
+    "alkohol": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i centrum av Åstorp, Hyllinge, Kvidinge och Nyvång.",
+      "villkor": [
+        "Drycker över 3,5 procent är också förbjudna på Bjärshögs, Hyllinge och Kvidinge idrottsplatser, och på skolgårdar och förskolegårdar.",
+        "På midsommarafton klockan 13.00–17.00 är det tillåtet inom vissa områden som visas i bilaga 2."
+      ],
+      "kallor": [
+        {
+          "namn": "Åstorps ordningsföreskrifter (pdf)",
+          "url": "https://astorp.se/download/18.387ba42e19e632898c7da50/1779964920775/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%85storps%20kommun%20antagna%202026-05-25.pdf"
+        }
+      ]
+    },
+    "hund": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i tätorterna.",
+      "villkor": [
+        "Koppel gäller på gator, gångbanor och torg och i parker i Åstorp, Hyllinge, Kvidinge och Nyvång.",
+        "Koppel gäller också på idrottsplatser, skolgårdar, kyrkogårdar och Kvidinge friluftsbad.",
+        "I kommunens hundrastgårdar får hunden vara lös."
+      ],
+      "kallor": [
+        {
+          "namn": "Åstorps ordningsföreskrifter (pdf)",
+          "url": "https://astorp.se/download/18.387ba42e19e632898c7da50/1779964920775/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%85storps%20kommun%20antagna%202026-05-25.pdf"
+        }
+      ]
+    },
+    "fyrverkerier": {
+      "status": "ja-men",
+      "kort": "Bara på nyårsafton från klockan 22.00 till 02.00 på nyårsdagen.",
+      "villkor": [
+        "Andra tider krävs polisens tillstånd på offentlig plats.",
+        "Alltid förbjudet inom 30 meter från vård- och omsorgsboenden.",
+        "Du måste ha fyllt 18 år. Raketer med styrpinne kräver utbildning och tillstånd."
+      ],
+      "kallor": [
+        {
+          "namn": "Åstorps ordningsföreskrifter (pdf)",
+          "url": "https://astorp.se/download/18.387ba42e19e632898c7da50/1779964920775/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%85storps%20kommun%20antagna%202026-05-25.pdf"
+        }
+      ]
+    },
+    "talta": {
+      "status": "ja-men",
+      "kort": "Ja, men inom allemansrättens gränser.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter nämner inte camping.",
+        "Allemansrätten gäller inte på andras tomter eller nära bostadshus, och naturreservat har egna regler."
+      ],
+      "kallor": [
+        {
+          "namn": "Åstorps ordningsföreskrifter (pdf)",
+          "url": "https://astorp.se/download/18.387ba42e19e632898c7da50/1779964920775/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20%C3%85storps%20kommun%20antagna%202026-05-25.pdf"
+        }
+      ]
+    }
+  }
+}

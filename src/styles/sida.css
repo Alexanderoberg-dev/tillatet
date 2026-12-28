@@ -26,7 +26,7 @@ a { color: var(--bla); text-underline-offset: 0.15em; }
 
 /* Färgen på en kartbit och dess kant. Utan filter är alla ifyllda gula. */
 .ifylld, .prov { --fyll: var(--gul); --sida: var(--gulsida); }
-[data-status='ja'] { --fyll: var(--bla); --sida: #073e70; }
+[data-status='ja'] { --fyll: #1f7a3d; --sida: #124d26; }
 [data-status='nej'] { --fyll: var(--rod); --sida: #7e0c10; }
 [data-status='oklart'] { --fyll: #5d7078; --sida: #3b4a50; }
 
@@ -127,7 +127,7 @@ details li, .landet li { margin-bottom: 0.5rem; }
 #filter label:hover span { background: var(--land); }
 #filter input:checked + span { font-weight: 700; color: #fff; background: var(--black); }
 #filter input:focus-visible + span { outline: 3px solid var(--bla); outline-offset: 2px; }
-.med-filter, [data-filter] .utan-filter { display: none; }
+body:not([data-filter]) .med-filter, [data-filter] .utan-filter { display: none; }
 [data-filter] .med-filter { display: flex; }
 .regler > li.aktuell { margin-inline: -28px; padding-inline: 28px; background: #fff5d0; }
 

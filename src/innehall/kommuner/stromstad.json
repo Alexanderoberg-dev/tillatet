@@ -86,6 +86,53 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, upp till fem höns utan tillstånd.",
+      "villkor": [
+        "Gränsen gäller i områden med detaljplan, alltså i de flesta tätorter. Vill du ha fler söker du tillstånd hos kommunen.",
+        "Tupp är inte tillåten där."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur (pdf)",
+          "url": "https://www.stromstad.se/download/18.1a146875170f459f958245f/1584697144870/Lokala%20f%C3%B6reskrifter%20f%C3%B6r%20att%20skydda%20m%C3%A4nniskors%20h%C3%A4lsa%20och%20milj%C3%B6%2020200213.pdf"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i områden med detaljplan.",
+      "villkor": [
+        "Detaljplan finns i de flesta tätorter.",
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall (pdf)",
+          "url": "https://www.stromstad.se/download/18.178b2aa0182e97835b44273/1662705686425/Avfallsf%C3%B6reskrifter%202022-06-21.pdf"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Det gäller tält, husvagn, husbil, bil och att övernatta utomhus.",
+        "Undantag är campingplatser och andra platser som är till för det."
+      ],
+      "kallor": [
+        {
+          "namn": "Strömstads ordningsföreskrifter (pdf)",
+          "url": "https://www.stromstad.se/download/18.685b4cb418c8af0b8105a8a7/1704785961409/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Strömstad.",

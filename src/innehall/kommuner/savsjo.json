@@ -86,6 +86,53 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, men i områden med detaljplan krävs tillstånd.",
+      "villkor": [
+        "Detaljplan finns i de flesta tätorter. Du söker tillståndet hos kommunen."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur (pdf)",
+          "url": "https://www.savsjo.se/download/18.2fd7fce3166a4c2f44e5266/1540982991856/Lokala%20h%C3%A4lsoskyddsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men inte i områden med detaljplan.",
+      "villkor": [
+        "Detaljplan finns i de flesta tätorter.",
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Regeln står i kommunens hälsoskyddsföreskrifter. Sådana regler ska numera finnas i avfallsföreskrifterna, så fråga kommunen om den fortfarande gäller.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall (pdf)",
+          "url": "https://www.savsjo.se/download/18.2fd7fce3166a4c2f44e5266/1540982991856/Lokala%20h%C3%A4lsoskyddsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera och camping är tillåtet.",
+      "villkor": [
+        "Camping är inte tillåtet vid Eksjöhovgårds slottsruin.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Sävsjös ordningsföreskrifter (pdf)",
+          "url": "https://www.savsjo.se/download/18.6776d6701a25b81939b897e/1797328728281/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20S%C3%A4vsj%C3%B6%20kommun.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Sävsjö.",

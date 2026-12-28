@@ -88,6 +88,52 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, upp till fem höns utan tillstånd.",
+      "villkor": [
+        "Gränsen gäller i områden med detaljplan, alltså i de flesta tätorter. Vill du ha fler söker du tillstånd hos kommunen.",
+        "En tupp kräver alltid tillstånd där."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur",
+          "url": "https://www.kristianstad.se/byggaboochmiljo/djurochlantbruk/husdjurochdjurhallning.5697.html"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja",
+      "kort": "Ja, i liten mängd och om det inte stör grannarna.",
+      "villkor": [
+        "Elda bara torrt trädgårdsavfall från din egen tomt.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://www.kristianstad.se/byggaboochmiljo/brandskyddsotning/eldautomhus.5770.html"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Det gäller också att sova i fordon.",
+        "Undantag är campingplatser och andra platser som är till för det."
+      ],
+      "kallor": [
+        {
+          "namn": "Kristianstads ordningsföreskrifter (pdf)",
+          "url": "https://www.kristianstad.se/download/18.706672e318c624472852105/1734503443128/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Kristianstads%20kommun%20KF%202023-04-11.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kristianstad.",

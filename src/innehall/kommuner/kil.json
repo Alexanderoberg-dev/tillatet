@@ -88,6 +88,51 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, men i områden med detaljplan krävs tillstånd.",
+      "villkor": [
+        "Detaljplan finns i de flesta tätorter. Du söker tillståndet hos kommunen."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur (pdf)",
+          "url": "https://kil.se/download/18.3ff0275418f3840b5e831a2/1714741445944/lokala_halsoskyddsforeskrifter.pdf"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja",
+      "kort": "Ja, i liten mängd och om det inte stör grannarna.",
+      "villkor": [
+        "Elda bara torrt trädgårdsavfall från din egen tomt.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://kil.se/bygga-bo-och-miljo/avfall-och-atervinning/tradgardsavfall"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter har inget förbud mot camping.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Kils ordningsföreskrifter (pdf)",
+          "url": "https://kil.se/download/18.28161b9e18f38463483107ec/1715347596824/lokala_ordningsforeskrifter_kil_forf_627.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Kil.",

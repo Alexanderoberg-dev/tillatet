@@ -87,6 +87,50 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, upp till fem höns utan tillstånd.",
+      "villkor": [
+        "Gränsen gäller i områden med detaljplan, alltså i de flesta tätorter. Vill du ha fler söker du tillstånd hos kommunen.",
+        "En tupp kräver alltid tillstånd där."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur (pdf)",
+          "url": "https://www.ulricehamn.se/innehall/2024/12/Lokala-foreskrifter-for-att-skydda-manniskors-halsa-och-miljon.pdf"
+        }
+      ]
+    },
+    "elda": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat vad som gäller för eldning av trädgårdsavfall i Ulricehamn.",
+      "villkor": [
+        "I vissa fall får du elda avfall från din egen tomt, men kommunen kan ha förbjudit eller begränsat det. Fråga kommunen innan du eldar."
+      ],
+      "kallor": [
+        {
+          "namn": "Naturvårdsverket",
+          "url": "https://www.naturvardsverket.se/vagledning-och-stod/avfall/krav-pa-separat-insamling-av-bioavfall"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "oklart",
+      "kort": "Camping är förbjudet på offentlig plats, men reglerna säger inte om det gäller att sova i bilen.",
+      "villkor": [
+        "Fråga kommunen innan du sover i bilen på en gata eller parkering. På campingplatser och ställplatser går det bra."
+      ],
+      "kallor": [
+        {
+          "namn": "Ulricehamns ordningsföreskrifter (pdf)",
+          "url": "https://www.ulricehamn.se/download/18.4b24d4e19753bee473d515/1741851777845/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Ulricehamn.",

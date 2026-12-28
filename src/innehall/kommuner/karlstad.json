@@ -110,6 +110,50 @@
         }
       ]
     },
+    "hons": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om höns i Karlstad.",
+      "villkor": [
+        "I områden med detaljplan kräver många kommuner tillstånd. Fråga kommunen innan du skaffar höns."
+      ],
+      "kallor": [
+        {
+          "namn": "Länsstyrelsen om höns",
+          "url": "https://www.lansstyrelsen.se/vastmanland/djur/skota-visa-behandla-eller-transportera-djur/hons-i-hobbybesattning.html"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja",
+      "kort": "Ja, i liten mängd och om det inte stör grannarna.",
+      "villkor": [
+        "Elda bara torrt trädgårdsavfall från din egen tomt.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://karlstad.se/bygga-bo-och-leva-hallbart/bostader-och-boendemiljo/avfall-och-atervinning/eldning-av-avfall"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "oklart",
+      "kort": "Vi vet inte vilka regler om camping som gäller i Karlstad.",
+      "villkor": [
+        "Följ skyltarna på platsen, eller fråga kommunen."
+      ],
+      "kallor": [
+        {
+          "namn": "Karlstads kommun om lokala föreskrifter",
+          "url": "https://karlstad.se/kommun-och-politik/lagar-och-regler/lokala-foreskrifter-ordningsregler-reglementen-och-avgifter"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Karlstad.",

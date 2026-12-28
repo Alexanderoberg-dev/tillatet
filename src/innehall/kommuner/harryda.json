@@ -88,6 +88,50 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, men i områden med detaljplan krävs tillstånd.",
+      "villkor": [
+        "Detaljplan finns i de flesta tätorter. Du söker tillståndet hos kommunen."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur",
+          "url": "https://www.harryda.se/byggaboochmiljo/djur/lantbruksdjur.4.7a6ddd5e196b0206d37fa0a.html"
+        }
+      ]
+    },
+    "elda": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat vad som gäller för eldning av trädgårdsavfall i Härryda.",
+      "villkor": [
+        "I vissa fall får du elda avfall från din egen tomt, men kommunen kan ha förbjudit eller begränsat det. Fråga kommunen innan du eldar."
+      ],
+      "kallor": [
+        {
+          "namn": "Naturvårdsverket",
+          "url": "https://www.naturvardsverket.se/vagledning-och-stod/avfall/krav-pa-separat-insamling-av-bioavfall"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera och camping är tillåtet.",
+      "villkor": [
+        "Camping är inte tillåtet på kommunens friluftsbad.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Härrydas ordningsföreskrifter (pdf)",
+          "url": "https://www.harryda.se/download/18.7cb052ad182e93dee7ed58b/1781252767039/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Härryda.",

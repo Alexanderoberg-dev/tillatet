@@ -86,6 +86,50 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, men i områden med detaljplan krävs tillstånd.",
+      "villkor": [
+        "Detaljplan finns i de flesta tätorter. Du söker tillståndet hos kommunen.",
+        "Du kan få tillstånd till högst sex höns, men inte till tupp."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur (pdf)",
+          "url": "https://www.jarfalla.se/download/18.3913bc1813296639adf80004301/1570023157095/foreskrifter-halsoskydd.pdf"
+        }
+      ]
+    },
+    "elda": {
+      "status": "nej",
+      "kort": "Nej, du får inte elda trädgårdsavfall.",
+      "villkor": [
+        "Kompostera det eller lämna det på återvinningscentralen."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://www.jarfalla.se/byggaboochmiljo/naturochmiljo/eldning.4.640dac6b1300db73e7c80007255.html"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "oklart",
+      "kort": "Camping är förbjudet på offentlig plats, men reglerna säger inte om det gäller att sova i bilen.",
+      "villkor": [
+        "Fråga kommunen innan du sover i bilen på en gata eller parkering. På campingplatser och ställplatser går det bra."
+      ],
+      "kallor": [
+        {
+          "namn": "Järfällas ordningsföreskrifter (pdf)",
+          "url": "https://www.jarfalla.se/download/18.3145e4e9197a1e4c8a729daa/1751022943163/lokala-ordningsforeskrifter-for-jarfalla-kommun.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "nej",
       "kort": "Nej, bara på platser som är iordningställda för grillning.",

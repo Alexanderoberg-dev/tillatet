@@ -89,6 +89,52 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, men i områden med detaljplan krävs tillstånd.",
+      "villkor": [
+        "Detaljplan finns i de flesta tätorter. Du söker tillståndet hos kommunen."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur (pdf)",
+          "url": "https://www.taby.se/download/18.536d6e2e1a0423a966b73286/1788769803749/Lokala%20f%C3%B6reskrifter%20f%C3%B6r%20att%20skydda%20m%C3%A4nniskors%20h%C3%A4lsa%20och%20milj%C3%B6n.pdf"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men bara 1 oktober–30 april.",
+      "villkor": [
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://www.taby.se/bygga-bo-och-miljo/avfall-och-atervinning/vara-avfallstjanster/tradgardsavfall"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera och camping är tillåtet.",
+      "villkor": [
+        "Camping är inte tillåtet på vissa platser.",
+        "Camping är förbjuden på de platser som står i 3 § i föreskrifterna.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Täbys ordningsföreskrifter (pdf)",
+          "url": "https://www.taby.se/download/18.6e9443de19c985b90eb18b1d/1772532936753/lokala-ordningsforeskrifter-gallande-from-1-feb-2026.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Täby.",

@@ -84,6 +84,50 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, men i områden med detaljplan krävs tillstånd.",
+      "villkor": [
+        "Detaljplan finns i de flesta tätorter. Du söker tillståndet hos kommunen.",
+        "Kommunen brukar tillåta fem hönor, men ingen tupp."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur",
+          "url": "https://www.lidingo.se/natur-miljo/djur-och-vaxter/djurhallning/"
+        }
+      ]
+    },
+    "elda": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat vad som gäller för eldning av trädgårdsavfall i Lidingö.",
+      "villkor": [
+        "I vissa fall får du elda avfall från din egen tomt, men kommunen kan ha förbjudit eller begränsat det. Fråga kommunen innan du eldar."
+      ],
+      "kallor": [
+        {
+          "namn": "Naturvårdsverket",
+          "url": "https://www.naturvardsverket.se/vagledning-och-stod/avfall/krav-pa-separat-insamling-av-bioavfall"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "oklart",
+      "kort": "Camping är förbjudet på offentlig plats, men reglerna säger inte om det gäller att sova i bilen.",
+      "villkor": [
+        "Fråga kommunen innan du sover i bilen på en gata eller parkering. På campingplatser och ställplatser går det bra."
+      ],
+      "kallor": [
+        {
+          "namn": "Lidingös ordningsföreskrifter (pdf)",
+          "url": "https://docweb.evolution.lidingo.se/api/download/dbb8f08d-5f17-4ca7-8061-b666e68e9446/db351e4a-67c0-4c27-889a-1280378e072c"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Lidingö.",

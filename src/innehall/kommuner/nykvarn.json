@@ -89,6 +89,54 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, upp till fyra höns utan tillstånd.",
+      "villkor": [
+        "Gränsen gäller i områden med detaljplan, alltså i de flesta tätorter. Vill du ha fler söker du tillstånd hos kommunen.",
+        "En tupp kräver alltid tillstånd där."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur (pdf)",
+          "url": "https://nykvarn.se/download/18.15bda3d418dd00548c81db38/1708944214432/Lokala%20f%C3%B6reskrifter%20f%C3%B6r%20att%20skydda%20m%C3%A4nniskors%20h%C3%A4lsa%20och%20milj%C3%B6n,%20fastst%C3%A4lld%20KF%202024-02-08%20%C2%A7%2018.pdf"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men i områden med detaljplan bara vecka 15–17 och vecka 39–41.",
+      "villkor": [
+        "Utanför detaljplanerade områden gäller inte tidsgränsen.",
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Regeln står i kommunens hälsoskyddsföreskrifter. Sådana regler ska numera finnas i avfallsföreskrifterna, så fråga kommunen om den fortfarande gäller.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall (pdf)",
+          "url": "https://nykvarn.se/download/18.15bda3d418dd00548c81db38/1708944214432/Lokala%20f%C3%B6reskrifter%20f%C3%B6r%20att%20skydda%20m%C3%A4nniskors%20h%C3%A4lsa%20och%20milj%C3%B6n,%20fastst%C3%A4lld%20KF%202024-02-08%20%C2%A7%2018.pdf"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera och camping är tillåtet.",
+      "villkor": [
+        "Camping är förbjuden på torg, begravningsplatser, kyrkogårdar och badplatser och i parker.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Nykvarns ordningsföreskrifter (pdf)",
+          "url": "https://nykvarn.se/download/18.237ec65c19ed477c6247ceab/1782811589403/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter,%20beslutad%202026-06-17.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nykvarn.",

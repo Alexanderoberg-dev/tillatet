@@ -89,6 +89,52 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, upp till fem höns utan tillstånd.",
+      "villkor": [
+        "Gränsen gäller i områden med detaljplan, alltså i de flesta tätorter. Vill du ha fler söker du tillstånd hos kommunen.",
+        "En tupp kräver alltid tillstånd där."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur (pdf)",
+          "url": "https://www.vaxjo.se/download/18.313cf36515d1bde9ee3225f5/1709720746727/Lokala%20f%C3%B6reskrifter%20f%C3%B6r%20att%20skydda%20m%C3%A4nniskors%20h%C3%A4lsa%20och%20milj%C3%B6n.pdf"
+        }
+      ]
+    },
+    "elda": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat vad som gäller för eldning av trädgårdsavfall i Växjö.",
+      "villkor": [
+        "I vissa fall får du elda avfall från din egen tomt, men kommunen kan ha förbjudit eller begränsat det. Fråga kommunen innan du eldar."
+      ],
+      "kallor": [
+        {
+          "namn": "Naturvårdsverket",
+          "url": "https://www.naturvardsverket.se/vagledning-och-stod/avfall/krav-pa-separat-insamling-av-bioavfall"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera och camping är tillåtet.",
+      "villkor": [
+        "Camping är inte tillåtet på badplatser och i vissa parker.",
+        "Förbudet gäller Linnéparken, Strandbjörket, Teleborgs slottspark, Arabyparken, Museiparken och Spetsamossen, och även att sova i bil.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Växjös ordningsföreskrifter (pdf)",
+          "url": "https://www.vaxjo.se/download/18.313cf36515d1bde9ee3225f3/1726840385997/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20V%C3%A4xj%C3%B6%20kommun.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Växjö.",

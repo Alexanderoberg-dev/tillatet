@@ -88,6 +88,51 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, men i områden med detaljplan krävs tillstånd.",
+      "villkor": [
+        "Detaljplan finns i de flesta tätorter. Du söker tillståndet hos kommunen."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur (pdf)",
+          "url": "https://www.bjuv.se/download/18.427fbbd4189e3b9b4bcba4/1691749554957/Lokala%20f%C3%B6reskrifter%20f%C3%B6r%20milj%C3%B6farlig%20verksamhet%20och%20h%C3%A4lsoskydd%20f%C3%B6r%20Bjuvs%20kommun,%20antagna%20PDF.pdf"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men i områden med detaljplan bara i mars och oktober.",
+      "villkor": [
+        "Utanför detaljplanerade områden gäller inte tidsgränsen.",
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://www.bjuv.se/bygga-bo-och-miljo/elda-tradgardsavfall-och-ris.html"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "oklart",
+      "kort": "Camping är förbjudet på offentlig plats, men reglerna säger inte om det gäller att sova i bilen.",
+      "villkor": [
+        "Fråga kommunen innan du sover i bilen på en gata eller parkering. På campingplatser och ställplatser går det bra."
+      ],
+      "kallor": [
+        {
+          "namn": "Bjuvs ordningsföreskrifter (pdf)",
+          "url": "https://www.bjuv.se/download/18.6cd7bc3418d82a68fb7b94d/1707408420767/Lokala%20ordningsf%C3%B6reskrifter%2020231211.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Bjuv.",

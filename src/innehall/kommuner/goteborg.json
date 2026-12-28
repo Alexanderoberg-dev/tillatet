@@ -108,6 +108,49 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja",
+      "kort": "Ja, du behöver inget tillstånd av kommunen.",
+      "villkor": [
+        "Hönsen får inte störa grannarna med ljud eller lukt."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur",
+          "url": "https://goteborg.se/wps/portal/start/bygga-bo-och-leva-hallbart/boendemiljo-buller-och-luftkvalitet/problem-med-djur-i-staden/ansvar-for-husdjur"
+        }
+      ]
+    },
+    "elda": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat vad som gäller för eldning av trädgårdsavfall i Göteborg.",
+      "villkor": [
+        "I vissa fall får du elda avfall från din egen tomt, men kommunen kan ha förbjudit eller begränsat det. Fråga kommunen innan du eldar."
+      ],
+      "kallor": [
+        {
+          "namn": "Naturvårdsverket",
+          "url": "https://www.naturvardsverket.se/vagledning-och-stod/avfall/krav-pa-separat-insamling-av-bioavfall"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "oklart",
+      "kort": "Vi vet inte vilka regler om camping som gäller i Göteborg.",
+      "villkor": [
+        "Följ skyltarna på platsen, eller fråga kommunen."
+      ],
+      "kallor": [
+        {
+          "namn": "Göteborgs Stad om överklagandet (pdf)",
+          "url": "https://www4.goteborg.se/prod/intraservice/namndhandlingar/samrumportal.nsf/1B534A1D6A165D30C1258C5E003E4314/$File/14_20250409.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "ja-men",
       "kort": "Ja, men underlaget får inte skadas.",

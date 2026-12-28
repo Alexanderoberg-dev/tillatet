@@ -92,6 +92,50 @@
         }
       ]
     },
+    "hons": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om höns i Rättvik.",
+      "villkor": [
+        "I områden med detaljplan kräver många kommuner tillstånd. Fråga kommunen innan du skaffar höns."
+      ],
+      "kallor": [
+        {
+          "namn": "Länsstyrelsen om höns",
+          "url": "https://www.lansstyrelsen.se/vastmanland/djur/skota-visa-behandla-eller-transportera-djur/hons-i-hobbybesattning.html"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja",
+      "kort": "Ja, i liten mängd och om det inte stör grannarna.",
+      "villkor": [
+        "Elda bara torrt trädgårdsavfall från din egen tomt.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://www.rattvik.se/bygga-bo-och-miljo/brandskydd-och-sotning/eldning-av-avfall.html"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "oklart",
+      "kort": "Vi vet inte vilka regler om camping som gäller i Rättvik.",
+      "villkor": [
+        "Följ skyltarna på platsen, eller fråga kommunen."
+      ],
+      "kallor": [
+        {
+          "namn": "Rättviks ordningsföreskrifter",
+          "url": "https://www.rattvik.se/kommun-och-politik/kommunfakta/regler-och-styrande-dokument/ordningsregler.html"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Rättvik.",

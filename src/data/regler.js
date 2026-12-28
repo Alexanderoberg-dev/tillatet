@@ -71,6 +71,42 @@ export const regler = [
     },
   },
   {
+    id: 'hons',
+    filter: 'ha höns',
+    fraga: 'Får man ha höns i trädgården?',
+    landet: {
+      text: 'Alla som har höns måste anmäla dem till Jordbruksverket, även om de bara har några få.',
+      kalla: {
+        namn: 'Länsstyrelsen',
+        url: 'https://www.lansstyrelsen.se/vastmanland/djur/skota-visa-behandla-eller-transportera-djur/hons-i-hobbybesattning.html',
+      },
+    },
+  },
+  {
+    id: 'elda',
+    filter: 'elda löv och ris',
+    fraga: 'Får man elda löv och ris på tomten?',
+    landet: {
+      text: 'I vissa fall får du elda trädgårdsavfall. Men kommunen får begränsa eller förbjuda det.',
+      kalla: {
+        namn: 'Naturvårdsverket',
+        url: 'https://www.naturvardsverket.se/vagledning-och-stod/avfall/krav-pa-separat-insamling-av-bioavfall',
+      },
+    },
+  },
+  {
+    id: 'bilsova',
+    filter: 'sova i bilen',
+    fraga: 'Får man sova i bilen eller husbilen?',
+    landet: {
+      text: 'Allemansrätten gäller inte bilar och husbilar. På rastplatser får du oftast stå i högst 24 timmar på vardagar.',
+      kalla: {
+        namn: 'Naturvårdsverket',
+        url: 'https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/',
+      },
+    },
+  },
+  {
     id: 'grilla',
     filter: 'grilla',
     fraga: 'Får man grilla i parken?',

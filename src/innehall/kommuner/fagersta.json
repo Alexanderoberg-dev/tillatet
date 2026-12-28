@@ -83,6 +83,51 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja",
+      "kort": "Ja, kommunens lokala regler kräver inget tillstånd för höns.",
+      "villkor": [
+        "Hönsen får inte störa grannarna med ljud eller lukt."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur (pdf)",
+          "url": "https://fagersta.se/download/18.7f0158e4176840aa3311b7db/1608706077910/H%C3%A4lsoskyddsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja",
+      "kort": "Ja, i liten mängd och om det inte stör grannarna.",
+      "villkor": [
+        "Elda bara torrt trädgårdsavfall från din egen tomt.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Avfallsföreskrifter från Vafabmiljö (pdf)",
+          "url": "https://kungsor.se/download/18.6440460b19f715e0895d0db5/1784707966624/Avfallsf%C3%B6reskrifter_Vafabmilj%C3%B6%20kommunalf%C3%B6rbund.pdf"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter har inget förbud mot camping.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Fagerstas ordningsföreskrifter (pdf)",
+          "url": "https://fagersta.se/download/18.7f0158e4176840aa3311b7dd/1608706077941/Ordningsf%C3%B6reskrifter.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Fagersta.",

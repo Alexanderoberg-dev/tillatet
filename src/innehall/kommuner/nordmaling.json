@@ -91,6 +91,54 @@
         }
       ]
     },
+    "hons": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om höns i Nordmaling.",
+      "villkor": [
+        "I områden med detaljplan kräver många kommuner tillstånd. Fråga kommunen innan du skaffar höns."
+      ],
+      "kallor": [
+        {
+          "namn": "Länsstyrelsen om höns",
+          "url": "https://www.lansstyrelsen.se/vastmanland/djur/skota-visa-behandla-eller-transportera-djur/hons-i-hobbybesattning.html"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–30 september i områden med detaljplan.",
+      "villkor": [
+        "Förbudet gäller inte utanför detaljplanerade områden.",
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://nordmaling.se/omsorg/krisinformation-och-beredskap/raddningstjansten-i-nordmaling/eldning-utomhus"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera och camping är tillåtet.",
+      "villkor": [
+        "Camping är inte tillåtet på offentlig plats i tätorterna.",
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "Camping är också förbjuden på torg, begravningsplatser och kyrkogårdar och i parker.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Nordmalings ordningsföreskrifter (pdf)",
+          "url": "https://nordmaling.se/download/18.475be63c1797613112670f/1622193646612/ALLM%C3%84NNA%20LOKALA%20ORDNINGSF%C3%96RESKRIFTER.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Nordmaling.",

@@ -89,6 +89,51 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja",
+      "kort": "Ja, kommunens lokala regler kräver inget tillstånd för höns.",
+      "villkor": [
+        "Hönsen får inte störa grannarna med ljud eller lukt."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur (pdf)",
+          "url": "https://www.smedjebacken.se/download/18.690782b3192bd6c62f98313/1730972162546/Lokala%20h%C3%A4lsoskyddsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men bara på fastigheter som ligger enskilt.",
+      "villkor": [
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall (pdf)",
+          "url": "https://www.smedjebacken.se/download/18.37905b4619bf237343a134d2/1769670636019/Avfallsf%C3%B6reskrift%20-%20Ludvika%20och%20Smedjebacken%20-%202026.pdf"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter har inget förbud mot camping.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Smedjebackens ordningsföreskrifter (pdf)",
+          "url": "https://www.smedjebacken.se/download/18.1e96e78f16fa84a5d14a393/1579616884337/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Smedjebacken.",

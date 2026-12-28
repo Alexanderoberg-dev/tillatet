@@ -87,6 +87,51 @@
         }
       ]
     },
+    "hons": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om höns i Olofström.",
+      "villkor": [
+        "I områden med detaljplan kräver många kommuner tillstånd. Fråga kommunen innan du skaffar höns."
+      ],
+      "kallor": [
+        {
+          "namn": "Länsstyrelsen om höns",
+          "url": "https://www.lansstyrelsen.se/vastmanland/djur/skota-visa-behandla-eller-transportera-djur/hons-i-hobbybesattning.html"
+        }
+      ]
+    },
+    "elda": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat vad som gäller för eldning av trädgårdsavfall i Olofström.",
+      "villkor": [
+        "I vissa fall får du elda avfall från din egen tomt, men kommunen kan ha förbjudit eller begränsat det. Fråga kommunen innan du eldar."
+      ],
+      "kallor": [
+        {
+          "namn": "Naturvårdsverket",
+          "url": "https://www.naturvardsverket.se/vagledning-och-stod/avfall/krav-pa-separat-insamling-av-bioavfall"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera och camping är tillåtet.",
+      "villkor": [
+        "Camping är inte tillåtet vid kommunens badplatser.",
+        "Förbudet gäller Oredsjön, Södersjön, Orlunden, Abborrsjön, Slagesnässjön och Halen, utom på ställplatser och campingplatser.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Olofströms ordningsföreskrifter (pdf)",
+          "url": "https://olofstrom.se/download/18.64a05af218d872499d7b098/1708950191633/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Olofstr%C3%B6ms%20kommun.PDF"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "För parker har vi inte hittat någon regel. Längs kanot- och vandringslederna finns en.",

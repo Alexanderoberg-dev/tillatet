@@ -84,6 +84,53 @@
         }
       ]
     },
+    "hons": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om höns i Nacka.",
+      "villkor": [
+        "I områden med detaljplan kräver många kommuner tillstånd. Fråga kommunen innan du skaffar höns."
+      ],
+      "kallor": [
+        {
+          "namn": "Länsstyrelsen om höns",
+          "url": "https://www.lansstyrelsen.se/vastmanland/djur/skota-visa-behandla-eller-transportera-djur/hons-i-hobbybesattning.html"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men bara två veckor på våren och två veckor på hösten.",
+      "villkor": [
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://www.nacka.se/nackavattenavfall/avfall/sophamtning/tradgardsavfall/"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera och camping är tillåtet.",
+      "villkor": [
+        "Camping är tillåtet i högst tre dygn och utom synhåll från bostadshus.",
+        "I parker, på torg, badplatser och lekplatser krävs polisens tillstånd.",
+        "Naturreservat har egna regler.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Nackas ordningsföreskrifter (pdf)",
+          "url": "https://www.nacka.se/4a7beb/globalassets/kommun-politik/dokument/styrdokument/foreskrifter/lokala-ordningsforeskrifter-for-nacka-kommun.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "ja-men",
       "kort": "Ja, på kommunens grillplatser och där allemansrätten gäller.",

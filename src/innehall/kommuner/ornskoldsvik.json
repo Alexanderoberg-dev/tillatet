@@ -88,6 +88,52 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, men i områden med detaljplan krävs tillstånd.",
+      "villkor": [
+        "Detaljplan finns i de flesta tätorter. Du söker tillståndet hos kommunen."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur",
+          "url": "https://www.ornskoldsvik.se/bo-miljo-och-trafik/miljo--och-halsoskydd/djur-och-lantbruk"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 10 maj–10 oktober i tätorterna.",
+      "villkor": [
+        "Förbudet gäller inte utanför tätorterna.",
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://www.ornskoldsvik.se/bo-miljo-och-trafik/aga-bostad-och-fastighet/elda-utomhus"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera.",
+      "villkor": [
+        "Kommunens ordningsföreskrifter har inget förbud mot camping.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Örnsköldsviks ordningsföreskrifter (pdf)",
+          "url": "https://www.ornskoldsvik.se/download/18.23eda783196f62aaa2a6b039/1585816579526/Ordningsf%C3%B6reskrifter%20%C3%96rnsk%C3%B6ldsviks%20kommun.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Örnsköldsvik.",

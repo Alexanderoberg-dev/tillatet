@@ -84,6 +84,51 @@
         }
       ]
     },
+    "hons": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om höns i Perstorp.",
+      "villkor": [
+        "I områden med detaljplan kräver många kommuner tillstånd. Fråga kommunen innan du skaffar höns."
+      ],
+      "kallor": [
+        {
+          "namn": "Länsstyrelsen om höns",
+          "url": "https://www.lansstyrelsen.se/vastmanland/djur/skota-visa-behandla-eller-transportera-djur/hons-i-hobbybesattning.html"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 april–30 september i områden med detaljplan.",
+      "villkor": [
+        "Förbudet gäller inte utanför detaljplanerade områden.",
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://www.perstorp.se/kommundemokrati/krisberedskapochsakerhet/raddningstjanst/ardeteldningsforbud.4.61780eb015c1403d6342ae1.html"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "oklart",
+      "kort": "Camping är förbjudet på offentlig plats, men reglerna säger inte om det gäller att sova i bilen.",
+      "villkor": [
+        "Fråga kommunen innan du sover i bilen på en gata eller parkering. På campingplatser och ställplatser går det bra."
+      ],
+      "kallor": [
+        {
+          "namn": "Perstorps ordningsföreskrifter (pdf)",
+          "url": "https://www.perstorp.se/download/18.bbcdfa172274bb5b463a1/1609248509406/Ordningsf%C3%B6reskrifter%20Perstorps%20kommun20.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Perstorp.",

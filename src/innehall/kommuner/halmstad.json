@@ -88,6 +88,52 @@
         }
       ]
     },
+    "hons": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat någon tydlig regel om höns i Halmstad.",
+      "villkor": [
+        "I områden med detaljplan kräver många kommuner tillstånd. Fråga kommunen innan du skaffar höns."
+      ],
+      "kallor": [
+        {
+          "namn": "Länsstyrelsen om höns",
+          "url": "https://www.lansstyrelsen.se/vastmanland/djur/skota-visa-behandla-eller-transportera-djur/hons-i-hobbybesattning.html"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 april–30 september i områden med detaljplan.",
+      "villkor": [
+        "Förbudet gäller inte utanför detaljplanerade områden.",
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall (pdf)",
+          "url": "https://www.halmstad.se/download/18.129249ca19be4f0999f813aa/1769415445772/Riktlinje-avfallshantering-avfallsforeskrifter-KF.pdf"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Det gäller också att sova i bil eller husbil.",
+        "Undantag är campingplatser och andra platser som är till för det."
+      ],
+      "kallor": [
+        {
+          "namn": "Halmstads ordningsföreskrifter (pdf)",
+          "url": "https://www.halmstad.se/download/18.54625899197ca9071d41afa9/1782314637752/Lokala-ordningsforeskrifter-Halmstads-kommun.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "ja-men",
       "kort": "Ja, men aldrig direkt på marken i tätbebyggt område eller på stränderna.",

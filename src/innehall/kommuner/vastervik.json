@@ -96,6 +96,52 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, upp till tio höns utan tillstånd.",
+      "villkor": [
+        "Gränsen gäller i områden med detaljplan, alltså i de flesta tätorter. Vill du ha fler söker du tillstånd hos kommunen.",
+        "En tupp kräver alltid tillstånd där."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur (pdf)",
+          "url": "https://www.vastervik.se/globalassets/bygga-bo-och-miljo/lantbruk-och-djur/lokala_halsoskyddsforeskrifter.pdf"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 2 maj–29 september i områden med detaljplan.",
+      "villkor": [
+        "Förbudet gäller inte utanför detaljplanerade områden.",
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://www.vastervik.se/Bygga-bo-och-miljo/Brandskydd-sotning/Elda-utomhus/eldningsforbud/"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "oklart",
+      "kort": "Vi vet inte vilka regler om camping som gäller i Västervik.",
+      "villkor": [
+        "Följ skyltarna på platsen, eller fråga kommunen."
+      ],
+      "kallor": [
+        {
+          "namn": "Västerviks kommun om ordningsregler",
+          "url": "https://www.vastervik.se/Kommun-och-politik/Kommunfakta/Regler-och-styrande-dokument/Ordningsregler/"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Västervik.",

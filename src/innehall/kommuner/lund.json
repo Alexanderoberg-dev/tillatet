@@ -101,6 +101,53 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja",
+      "kort": "Ja, du behöver inget tillstånd av kommunen.",
+      "villkor": [
+        "Hönsen får inte störa grannarna med ljud eller lukt."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur",
+          "url": "https://lund.se/bygga-och-bo/min-bostad/sallskapsdjur"
+        }
+      ]
+    },
+    "elda": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat vad som gäller för eldning av trädgårdsavfall i Lund.",
+      "villkor": [
+        "I vissa fall får du elda avfall från din egen tomt, men kommunen kan ha förbjudit eller begränsat det. Fråga kommunen innan du eldar."
+      ],
+      "kallor": [
+        {
+          "namn": "Naturvårdsverket",
+          "url": "https://www.naturvardsverket.se/vagledning-och-stod/avfall/krav-pa-separat-insamling-av-bioavfall"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera och camping är tillåtet.",
+      "villkor": [
+        "Camping är tillåtet i Skrylle och andra fritidsområden bara på platser som kommunen anvisar.",
+        "I Skrylle anvisas platserna genom Skryllegården.",
+        "Detsamma gäller andra områden som är upplåtna för fritid eller för allmänheten.",
+        "Naturreservat och nationalparker har egna regler.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Lunds ordningsföreskrifter (pdf)",
+          "url": "https://lund.se/download/18.27a83861a04205000a5c1/1788167705058/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Lunds%20kommun.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i Lunds parker.",

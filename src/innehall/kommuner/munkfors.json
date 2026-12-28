@@ -90,6 +90,51 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja",
+      "kort": "Ja, du behöver inget tillstånd av kommunen.",
+      "villkor": [
+        "Hönsen får inte störa grannarna med ljud eller lukt."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur",
+          "url": "https://www.forshaga.se/byggaboochmiljo/djurochlantbruk/husdjur/djursomintearsallskapsdjur/honsochtuppar.4.7924f8b91a162ff28748f8b5.html"
+        }
+      ]
+    },
+    "elda": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat vad som gäller för eldning av trädgårdsavfall i Munkfors.",
+      "villkor": [
+        "I vissa fall får du elda avfall från din egen tomt, men kommunen kan ha förbjudit eller begränsat det. Fråga kommunen innan du eldar."
+      ],
+      "kallor": [
+        {
+          "namn": "Naturvårdsverket",
+          "url": "https://www.naturvardsverket.se/vagledning-och-stod/avfall/krav-pa-separat-insamling-av-bioavfall"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera och camping är tillåtet.",
+      "villkor": [
+        "Camping är inte tillåtet på vissa platser.",
+        "Platserna står i bilaga 1 till föreskrifterna.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Munkfors ordningsföreskrifter (pdf)",
+          "url": "https://www.munkfors.se/wp-content/uploads/2020/05/allmanna-lokala-ordningsforeskrifter-for-munkfors-kommun.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Munkfors.",

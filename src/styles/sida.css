@@ -201,3 +201,9 @@ body:not([data-filter]) .med-filter, [data-filter] .utan-filter { display: none;
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
+
+/* Låga skärmar: tätare filter så att det inte hamnar under färgförklaringen */
+@media (min-width: 1181px) and (max-height: 720px) {
+  #filter { padding-top: 10px; padding-bottom: 6px; }
+  #filter label span { padding: 6px 10px 3px; }
+}

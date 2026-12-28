@@ -90,6 +90,51 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, upp till fyra höns utan tillstånd.",
+      "villkor": [
+        "Gränsen gäller i områden med detaljplan, alltså i de flesta tätorter. Vill du ha fler söker du tillstånd hos kommunen.",
+        "Fråga kommunen om du vill ha en tupp."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur (pdf)",
+          "url": "https://www.sodertalje.se/globalassets/styrande-dokument/lokala_foreskrifter_for_halsa_och_miljo.pdf"
+        }
+      ]
+    },
+    "elda": {
+      "status": "oklart",
+      "kort": "Vi har inte hittat vad som gäller för eldning av trädgårdsavfall i Södertälje.",
+      "villkor": [
+        "I vissa fall får du elda avfall från din egen tomt, men kommunen kan ha förbjudit eller begränsat det. Fråga kommunen innan du eldar."
+      ],
+      "kallor": [
+        {
+          "namn": "Naturvårdsverket",
+          "url": "https://www.naturvardsverket.se/vagledning-och-stod/avfall/krav-pa-separat-insamling-av-bioavfall"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Det gäller tält, husvagn och husbil, och även kommunens friluftsområden och badplatser.",
+        "Undantag är campingplatser och andra platser som är till för det."
+      ],
+      "kallor": [
+        {
+          "namn": "Södertäljes ordningsföreskrifter (pdf)",
+          "url": "https://www.sodertalje.se/contentassets/c47a2d24514342788d11c20d4b34f31c/lokalaordnforeskrifter.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "På badplatser får du bara grilla på kommunens grillplatser. För parker har vi inte hittat någon regel.",

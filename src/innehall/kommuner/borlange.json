@@ -88,6 +88,53 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja",
+      "kort": "Ja, du behöver inget tillstånd för hönor.",
+      "villkor": [
+        "En tupp kräver tillstånd i områden med detaljplan, alltså i de flesta tätorter.",
+        "Hönsen får inte störa grannarna med ljud eller lukt."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur",
+          "url": "https://www.borlange.se/bygga-bo-och-miljo/djur/tupp-och-hons"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja",
+      "kort": "Ja, i liten mängd och om det inte stör grannarna.",
+      "villkor": [
+        "Elda bara torrt trädgårdsavfall från din egen tomt.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://www.borlange.se/bygga-bo-och-miljo/avfall-och-atervinning/tradgardsavfall"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera och camping är tillåtet.",
+      "villkor": [
+        "Camping är inte tillåtet på offentlig plats i tätorterna.",
+        "Förbudet gäller inom detaljplanerat område, utom på platser för camping.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Borlänges ordningsföreskrifter (pdf)",
+          "url": "https://www.borlange.se/download/18.20aacbc18f164239df2a270/1715598839714/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20inom%20Borl%C3%A4nge%20kommun%202024-04-23.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Borlänge.",

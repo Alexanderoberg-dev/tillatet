@@ -90,6 +90,52 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, men i områden med detaljplan krävs tillstånd.",
+      "villkor": [
+        "Detaljplan finns i de flesta tätorter. Du söker tillståndet hos kommunen."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur (pdf)",
+          "url": "https://www.umea.se/download/18.12bac94e18fbccbc40f2e2a/1717156095431/Lokala%20h%C3%A4lsoskyddsf%C3%B6reskrifter.pdf"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja",
+      "kort": "Ja, i liten mängd och om det inte stör grannarna.",
+      "villkor": [
+        "Elda bara torrt trädgårdsavfall från din egen tomt.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://www.umea.se/byggaboochmiljo/brandskyddochforebyggaolycka/eldningutomhus/eldningavfallochris.4.27a2de8b172da059ace365.html"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera och camping är tillåtet.",
+      "villkor": [
+        "Camping är inte tillåtet vid Nydalasjön, Norrmjöle och Bettnessand.",
+        "Förbudet gäller de områden som är markerade på kartorna i bilaga 8.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Umeås ordningsföreskrifter (pdf)",
+          "url": "https://www.umea.se/download/18.65a72e98193d271e31ea1b2/1750837500628/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20Ume%C3%A5%20kommun.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "ja-men",
       "kort": "Ja, om det kan ske säkert och det inte är eldningsförbud.",

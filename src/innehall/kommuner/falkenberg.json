@@ -93,6 +93,52 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja",
+      "kort": "Ja, du behöver inget tillstånd av kommunen.",
+      "villkor": [
+        "Hönsen får inte störa grannarna med ljud eller lukt."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur",
+          "url": "https://kommun.falkenberg.se/bygga-bo-och-miljo/djur-och-djurhallning/djur-inom-detaljplanelagt-omrade"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 15 maj–15 september i områden med detaljplan.",
+      "villkor": [
+        "Förbudet gäller inte utanför detaljplanerade områden.",
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall (pdf)",
+          "url": "https://kommun.falkenberg.se/images/sv/files/Lokala%20ha%CC%88lsoskyddsfo%CC%88reskrifter.pdf"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Det gäller tält, bil, husvagn, husbil och att sova under bar himmel.",
+        "Undantag är campingplatser och andra platser som är till för det."
+      ],
+      "kallor": [
+        {
+          "namn": "Falkenbergs kommun om regler på stränder",
+          "url": "https://kommun.falkenberg.se/kultur-och-fritid/idrott-motion-och-friluftsliv/strander-och-badplatser/ordningsregler-for-strander-och-insjobad"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Falkenberg.",

@@ -89,6 +89,53 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja",
+      "kort": "Ja, kommunens lokala regler kräver inget tillstånd för höns.",
+      "villkor": [
+        "Hönsen får inte störa grannarna med ljud eller lukt."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur",
+          "url": "https://www.arvika.se/byggaboochmiljo/djurochlantbruk/ormarochdjursomintearsallskapsdjur.2374.html"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men bara om du bor långt från återvinningscentralen.",
+      "villkor": [
+        "Avfallet ska också vara svårt att kompostera.",
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://www.arvika.se/byggaboochmiljo/brandskyddsotning/eldautomhus.2356.html"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera och camping är tillåtet.",
+      "villkor": [
+        "Camping är inte tillåtet inom det markerade området.",
+        "Området visas i bilaga 4 till föreskrifterna.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Arvikas ordningsföreskrifter",
+          "url": "https://www.arvika.se/kommunochpolitik/planerochstyrandedokument/forfattningssamling/bestammelser/ordningsforeskrifter.2482.html"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Arvika.",

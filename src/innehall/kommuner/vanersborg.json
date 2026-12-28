@@ -88,6 +88,53 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja-men",
+      "kort": "Ja, men i områden med detaljplan krävs tillstånd.",
+      "villkor": [
+        "Detaljplan finns i de flesta tätorter. Du söker tillståndet hos kommunen.",
+        "Kommunen ger normalt inte tillstånd för tupp."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur",
+          "url": "https://vanersborg.se/bygga-bo-och-miljo/miljo-och-halsa/halsoskydd/djurhallning-och-sallskapsdjur/tillstand-for-djur"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men inte 1 maj–30 september i områden med detaljplan.",
+      "villkor": [
+        "Förbudet gäller inte utanför detaljplanerade områden.",
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Regeln står i kommunens hälsoskyddsföreskrifter. Sådana regler ska numera finnas i avfallsföreskrifterna, så fråga kommunen om den fortfarande gäller.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall (pdf)",
+          "url": "https://vanersborg.se/download/18.616f7e701860d8473d738d4d/1676463868195/Lokala%20f%C3%B6reskrifter%20f%C3%B6r%20att%20skydda%20m%C3%A4nniskors%20h%C3%A4lsa%20och%20milj%C3%B6n.pdf"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "nej",
+      "kort": "Nej, inte på offentlig plats.",
+      "villkor": [
+        "Husbilar får bara stå på campingplatser och särskilt anvisade platser."
+      ],
+      "kallor": [
+        {
+          "namn": "Vänersborgs ordningsföreskrifter (pdf)",
+          "url": "https://vanersborg.se/download/18.2dd6c761182cd70c41fa291e/1663311582898/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "oklart",
       "kort": "Vi har inte hittat någon tydlig regel för egen grill i parker i Vänersborg.",

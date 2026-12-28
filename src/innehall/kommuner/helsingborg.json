@@ -104,6 +104,55 @@
         }
       ]
     },
+    "hons": {
+      "status": "ja",
+      "kort": "Ja, du behöver inget tillstånd för hönor.",
+      "villkor": [
+        "En tupp kräver tillstånd i områden med detaljplan, alltså i de flesta tätorter.",
+        "Hönsen får inte störa grannarna med ljud eller lukt."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om höns och andra djur",
+          "url": "https://helsingborg.se/bo-bygga-och-miljo/klimat-och-miljo/lokala-miljo-och-halsoskyddsforeskrifter/"
+        }
+      ]
+    },
+    "elda": {
+      "status": "ja-men",
+      "kort": "Ja, men bara vecka 16, 17, 40 och 41.",
+      "villkor": [
+        "Elda bara torrt trädgårdsavfall, i liten mängd och så att röken inte stör grannarna.",
+        "Elda aldrig när det råder eldningsförbud."
+      ],
+      "kallor": [
+        {
+          "namn": "Kommunen om eldning av trädgårdsavfall",
+          "url": "https://helsingborg.se/bo-bygga-och-miljo/klimat-och-miljo/lokala-miljo-och-halsoskyddsforeskrifter/"
+        }
+      ]
+    },
+    "bilsova": {
+      "status": "ja-men",
+      "kort": "Ja, men bara där du får parkera och camping är tillåtet.",
+      "villkor": [
+        "Camping är inte tillåtet i parker, på stränder eller på andra offentliga platser i staden.",
+        "Inom detaljplanerat område är camping förbjuden i parker, på parkeringar, badplatser, torg och kyrkogårdar.",
+        "Utanför staden är det också förbjudet i Pålsjö skog, Bruces skog och på flera badplatser.",
+        "Kommunen hänvisar till Råå Vallar och Stenbrogårdens camping.",
+        "Du får inte köra eller ställa bilen i naturen. Följ skyltarna om parkeringstid."
+      ],
+      "kallor": [
+        {
+          "namn": "Helsingborgs ordningsföreskrifter (pdf)",
+          "url": "https://media.helsingborg.se/uploads/networks/4/sites/141/2024/12/allm-lok-ordn-foreskr-m-bilaga-1_4.pdf"
+        },
+        {
+          "namn": "Naturvårdsverket om husbil och husvagn",
+          "url": "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
+        }
+      ]
+    },
     "grilla": {
       "status": "ja-men",
       "kort": "Ja, egen grill är tillåten på stadens mark om det inte är eldningsförbud.",

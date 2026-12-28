@@ -20,6 +20,32 @@ const LAN = {
   '23': 'Jämtlands län', '24': 'Västerbottens län', '25': 'Norrbottens län',
 };
 
+// Städer som skrivs ut på Sverigekartan: [namn, länskod, longitud, latitud].
+// De viktigaste ligger först. Får två namn inte plats bredvid varandra vinner det som ligger högst upp.
+const STADER = [
+  ['Stockholm', '01', 18.0686, 59.3293], ['Göteborg', '14', 11.9746, 57.7089],
+  ['Malmö', '12', 13.0038, 55.6050], ['Uppsala', '03', 17.6389, 59.8586],
+  ['Linköping', '05', 15.6214, 58.4108], ['Norrköping', '05', 16.1924, 58.5877],
+  ['Örebro', '18', 15.2134, 59.2753], ['Västerås', '19', 16.5448, 59.6099],
+  ['Umeå', '24', 20.2630, 63.8258], ['Jönköping', '06', 14.1618, 57.7826],
+  ['Helsingborg', '12', 12.6945, 56.0465], ['Borås', '14', 12.9401, 57.7210],
+  ['Eskilstuna', '04', 16.5077, 59.3666], ['Luleå', '25', 22.1547, 65.5848],
+  ['Sundsvall', '22', 17.3069, 62.3908], ['Östersund', '23', 14.6357, 63.1792],
+  ['Gävle', '21', 17.1413, 60.6749], ['Karlstad', '17', 13.5115, 59.3793],
+  ['Visby', '09', 18.2948, 57.6348], ['Kiruna', '25', 20.2251, 67.8558],
+  ['Växjö', '07', 14.8059, 56.8777], ['Falun', '20', 15.6355, 60.6065],
+  ['Kalmar', '08', 16.3568, 56.6634], ['Karlskrona', '10', 15.5869, 56.1612],
+  ['Halmstad', '13', 12.8578, 56.6745],
+];
+// Visas först när man har zoomat in lite
+const MINDRE_STADER = [
+  ['Skellefteå', '24', 20.9528, 64.7507], ['Nyköping', '04', 17.0086, 58.7530],
+  ['Örnsköldsvik', '22', 18.7156, 63.2909], ['Lund', '12', 13.1910, 55.7047],
+  ['Södertälje', '01', 17.6253, 59.1955], ['Kristianstad', '12', 14.1567, 56.0294],
+  ['Trollhättan', '14', 12.2886, 58.2837], ['Skövde', '14', 13.8453, 58.3903],
+  ['Västervik', '08', 16.6373, 57.7584],
+];
+
 const slug = (namn) =>
   namn.toLowerCase().replace(/[åä]/g, 'a').replace(/ö/g, 'o').replace(/é/g, 'e')
     .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -39,6 +65,16 @@ const lasIn = (fil) => JSON.parse(readFileSync(join(mapp, fil), 'utf8')).feature
 mapshaper('-o', join(mapp, 'kommuner.json'), 'format=geojson');
 mapshaper('-points', 'inner', '-o', join(mapp, 'punkter.json'), 'format=geojson');
 mapshaper('-dissolve', 'lan_code', '-o', join(mapp, 'lan.json'), 'format=geojson');
+
+const stadsfil = join(mapp, 'stader-in.json');
+writeFileSync(stadsfil, JSON.stringify({
+  type: 'FeatureCollection',
+  features: [...STADER, ...MINDRE_STADER].map(([namn, lan, ...coordinates]) => ({
+    type: 'Feature', properties: { namn, lan }, geometry: { type: 'Point', coordinates },
+  })),
+}));
+execFileSync('npx', ['--yes', 'mapshaper', stadsfil, '-proj', 'EPSG:3006',
+  '-o', join(mapp, 'stader.json'), 'format=geojson'], { stdio: 'inherit', shell: process.platform === 'win32' });
 
 const kommuner = lasIn('kommuner.json');
 const punkter = new Map(lasIn('punkter.json').map((f) => [f.properties.id, f.geometry.coordinates]));
@@ -82,4 +118,8 @@ writeFileSync(join(UT, 'lan.json'), JSON.stringify({
   storlek: [BREDD, Math.ceil((maxY - minY) * skala)], lan,
 }));
 writeFileSync(join(UT, 'kommuner.json'), JSON.stringify(lista));
+writeFileSync(join(UT, 'stader.json'), JSON.stringify(lasIn('stader.json').map((f) => ({
+  namn: f.properties.namn, lan: lanSlug(LAN[f.properties.lan]), punkt: punkt(f.geometry.coordinates),
+  mindre: MINDRE_STADER.some(([namn]) => namn === f.properties.namn),
+}))));
 console.log(`${lan.length} län och ${lista.length} kommuner sparade i ${UT}`);

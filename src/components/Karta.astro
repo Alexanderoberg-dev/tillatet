@@ -1,10 +1,19 @@
 ---
 import { lan as allaLan, svarFor } from '../data/karta.js';
 import { regler, statusText } from '../data/regler.js';
+import stader from '../data/karta/stader.json';
 const { lan, start } = Astro.props;
 ---
 <div class="karta">
   <svg id="karta" viewBox={start} aria-label="Karta över Sveriges län och kommuner">
+    <defs>
+      <linearGradient id="ljus" x1="0.2" y1="0" x2="0.6" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity="0.3" />
+        <stop offset="0.5" stop-color="#fff" stop-opacity="0" />
+        <stop offset="1" stop-color="#12303c" stop-opacity="0.12" />
+      </linearGradient>
+    </defs>
+    <g id="kust" aria-hidden="true"></g>
     <g id="sockel" aria-hidden="true"></g>
     <g id="lan">
       {allaLan.map((l) => (
@@ -20,10 +29,15 @@ const { lan, start } = Astro.props;
         </a>
       ))}
     </g>
+    <path id="dager" aria-hidden="true" />
+    <path id="lansram" aria-hidden="true" />
     <g id="lyft" aria-hidden="true"></g>
   </svg>
   <div id="namn" aria-hidden="true">
     {lan?.kommuner.map((k) => <span data-x={k.punkt[0]} data-y={k.punkt[1]} data-bredd={k.ruta[2]} data-namn={k.namn} hidden>{k.namn}</span>)}
+  </div>
+  <div id="stader" aria-hidden="true">
+    {stader.map((s) => <span data-x={s.punkt[0]} data-y={s.punkt[1]} data-lan={s.lan} data-mindre={s.mindre}><b>{s.namn}</b></span>)}
   </div>
   <div class="zoom">
     <button type="button" id="zooma-in" aria-label="Zooma in"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14" /></svg></button>
@@ -39,7 +53,6 @@ const { lan, start } = Astro.props;
       </div>
     </fieldset>
   </form>
-  <p class="forklaring utan-filter"><span><i class="prov"></i>Regler finns</span><span><i class="prov tom"></i>Kommer senare</span></p>
   <p class="forklaring med-filter">
     {Object.entries(statusText).map(([status, text]) => <span><i class="prov" data-status={status} data-text={text}></i>{text}</span>)}
     <span><i class="prov tom"></i>Inte kontrollerat</span>

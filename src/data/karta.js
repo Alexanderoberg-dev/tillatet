@@ -3,6 +3,7 @@ import lanfil from './karta/lan.json';
 import kommunfil from './karta/kommuner.json';
 import { regler } from './regler.js';
 
+// Habo och Håbo har samma adress, så deras filer heter habo-jonkoping.json och habo-uppsala.json
 const ifyllda = new Map((await getCollection('kommuner')).map((k) => [k.id, k.data]));
 
 export const [bredd, hojd] = lanfil.storlek;
@@ -10,7 +11,7 @@ export const [bredd, hojd] = lanfil.storlek;
 export const kommuner = kommunfil.map((k) => ({
   ...k,
   adress: `/${k.lan}/${k.slug}/`,
-  innehall: ifyllda.get(k.slug) ?? null,
+  innehall: ifyllda.get(`${k.slug}-${k.lan}`) ?? ifyllda.get(k.slug) ?? null,
 }));
 
 // Svaren som kartans filter behöver: { grilla: { 'ja-men': 2, oklart: 1 }, ... }
